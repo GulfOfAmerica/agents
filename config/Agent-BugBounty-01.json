@@ -1,0 +1,12 @@
+{
+  "agent_id": "kali-Agent-BugBounty-01-20260517190924",
+  "agent_name": "Agent-BugBounty-01",
+  "type": "BugBounty",
+  "hub": "kali",
+  "spawned_at": "2026-05-17 19:09:24",
+  "status": "active",
+  "capabilities": {"skills": ["web_testing", "api_fuzzing", "exploit_verification"], "tools": ["burp", "sqlmap", "wpscan"]},
+  "message_queue_in": "/mnt/windows-hub/AgentQueue/Outgoing/Agent-BugBounty-01",
+  "message_queue_out": "/mnt/windows-hub/AgentQueue/Incoming",
+  "log_file": "/home/x/logs/agents/Agent-BugBounty-01.log"
+}

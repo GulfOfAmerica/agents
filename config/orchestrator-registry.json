@@ -1,0 +1,8 @@
+{
+  "orchestrator_id": "kali-orchestrator-20260517",
+  "hub": "kali",
+  "ip": "192.168.0.62",
+  "started_at": "2026-05-17 19:09:24",
+  "active_agents": ["Agent-Hancock-01"],
+  "capabilities": ["nmap_scanning", "bug_bounty", "file_indexing", "ai_ml_training", "security_analysis", "penetration_testing", "soc_analysis", "incident_response"]
+}

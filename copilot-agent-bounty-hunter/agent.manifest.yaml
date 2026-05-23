@@ -1,0 +1,38 @@
+name: copilot-agent-bounty-hunter
+description: >
+  Specialized bug bounty research agent for GitHub Copilot Coding Agent vulnerability discovery.
+  Leverages Azure AI for threat intelligence, code analysis, and PoC generation.
+metadata:
+  tags:
+    - Bug Bounty Research
+    - Security Testing
+    - GitHub Copilot
+    - IDOR Detection
+    - Vulnerability Analysis
+    - Agent Framework
+    - AI Agent Hosting
+    - Azure AI AgentServer
+    - Responses Protocol
+    - Streaming
+template:
+  name: copilot-agent-bounty-hunter
+  kind: hosted
+  protocols:
+    - protocol: responses
+      version: 1.0.0
+  environment_variables:
+    - name: AZURE_AI_MODEL_DEPLOYMENT_NAME
+      value: "{{AZURE_AI_MODEL_DEPLOYMENT_NAME}}"
+    - name: TOOLBOX_NAME
+      value: "bounty-research-toolbox"
+resources:
+  - kind: model
+    id: gpt-4.1
+    name: AZURE_AI_MODEL_DEPLOYMENT_NAME
+  - kind: toolbox
+    name: bounty-research-toolbox
+    tools:
+      - type: web_search
+        name: web_search_threat_intel
+      - type: code_interpreter
+        name: poc_executor

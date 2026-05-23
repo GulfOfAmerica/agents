@@ -1,0 +1,12 @@
+{
+  "agent_id": "kali-Agent-Nmap-01-20260517190924",
+  "agent_name": "Agent-Nmap-01",
+  "type": "Nmap",
+  "hub": "kali",
+  "spawned_at": "2026-05-17 19:09:24",
+  "status": "active",
+  "capabilities": {"skills": ["network_scan", "nse_scripts", "vuln_detection"], "tools": ["nmap", "masscan"]},
+  "message_queue_in": "/mnt/windows-hub/AgentQueue/Outgoing/Agent-Nmap-01",
+  "message_queue_out": "/mnt/windows-hub/AgentQueue/Incoming",
+  "log_file": "/home/x/logs/agents/Agent-Nmap-01.log"
+}

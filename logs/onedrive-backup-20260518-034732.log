@@ -1,0 +1,3179 @@
+[2026-05-18 03:47:32] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2026-05-18 03:47:32] OneDrive Automated Backup - hackinsacks@proton.me
+[2026-05-18 03:47:32] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2026-05-18 03:47:32] 
+[2026-05-18 03:47:32] Testing OneDrive connection...
+[2026-05-18 03:47:32] ✅ Connected to OneDrive
+[2026-05-18 03:47:32] 
+[2026-05-18 03:47:32] 📁 Backing up Security Research...
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Elapsed time:         0.5sTransferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Elapsed time:         0.7s
+[2026-05-18 03:47:36] ✅ Security research backed up
+[2026-05-18 03:47:36] 
+[2026-05-18 03:47:36] 📁 Backing up Active Projects...
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Elapsed time:         0.5s
+2026/05/18 03:47:39 NOTICE: glasseye-venv/lib64: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 43.722 KiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 10, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+2026/05/18 03:47:39 NOTICE: venv/lib64: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.113 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 40, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+2026/05/18 03:47:39 NOTICE: venv/bin/python3.13: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.312 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 81, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferring
+2026/05/18 03:47:39 NOTICE: venv/bin/python: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.352 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 92, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferring
+2026/05/18 03:47:39 NOTICE: glasseye-venv/bin/python3.13: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.352 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 93, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferring
+2026/05/18 03:47:39 NOTICE: venv/bin/python3: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.383 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 105, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferring
+2026/05/18 03:47:39 NOTICE: glasseye-venv/bin/python: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.383 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 105, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferring
+2026/05/18 03:47:39 NOTICE: glasseye-venv/bin/python3: Can't follow symlink without -L/--copy-links
+Transferred:   	          0 B / 2.398 MiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 117, 0%
+Elapsed time:         0.7s
+Transferring:
+ *                                    .gitignore: transferring
+ *                                     AGENTS.md: transferring
+ *                   Dockerfile.openmythos-build: transferring
+ *                                    example.py: transferringTransferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 10012, 0%
+Elapsed time:         1.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                   Dockerfile.openmythos-build:  0% /585, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 10012, 0%
+Elapsed time:         1.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                   Dockerfile.openmythos-build:  0% /585, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 10012, 0%
+Elapsed time:         2.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                   Dockerfile.openmythos-build:  0% /585, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Transferred:            0 / 10012, 0%
+Elapsed time:         2.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                   Dockerfile.openmythos-build:  0% /585, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+2026/05/18 03:47:40 ERROR : Dockerfile.openmythos-build: Failed to copy: failed to make directory: itemNotFound: Item not found
+Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         2.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                   Dockerfile.openmythos-build:  0% /585, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         3.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         3.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         4.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         4.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         5.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         5.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         6.0s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	          0 B / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         6.5s
+Transferring:
+ *                                    .gitignore:  0% /7.682Ki, 0/s, -
+ *                                     AGENTS.md:  0% /12.090Ki, 0/s, -
+ *                                    example.py:  0% /1.184Ki, 0/s, -
+ *                            glasseye_server.py:  0% /7.426Ki, 0/s, -Transferred:   	   28.381 KiB / 4.639 GiB, 0%, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         7.0s
+Transferring:
+ *                                    .gitignore:100% /7.682Ki, 1.280Ki/s, 0s
+ *                                     AGENTS.md:100% /12.090Ki, 2.015Ki/s, 0s
+ *                                    example.py:100% /1.184Ki, 202/s, 0s
+ *                            glasseye_server.py:100% /7.426Ki, 0/s, -Transferred:   	   28.381 KiB / 4.639 GiB, 0%, 4.054 KiB/s, ETA 1w6d21h
+Errors:                 1 (retrying may help)
+Transferred:            0 / 10012, 0%
+Elapsed time:         7.5s
+Transferring:
+ *                                    .gitignore:100% /7.682Ki, 1.280Ki/s, 0s
+ *                                     AGENTS.md:100% /12.090Ki, 2.015Ki/s, 0s
+ *                                    example.py:100% /1.184Ki, 202/s, 0s
+ *                            glasseye_server.py:100% /7.426Ki, 0/s, -Transferred:   	   28.381 KiB / 4.639 GiB, 0%, 4.054 KiB/s, ETA 1w6d21h
+Errors:                 1 (retrying may help)
+Transferred:            4 / 10016, 0%
+Elapsed time:         8.0s
+Transferring:
+ *                                       LICENSE:  0% /1.041Ki, 0/s, -
+ *                        OpenMythos_Colab.ipynb:  0% /9.639Ki, 0/s, -
+ *                                pyproject.toml:  0% /2.104Ki, 0/s, -
+ *                                     README.md:  0% /21.589Ki, 0/s, -Transferred:   	   28.381 KiB / 4.639 GiB, 0%, 3.547 KiB/s, ETA 2w1d20h
+Errors:                 1 (retrying may help)
+Transferred:            4 / 10016, 0%
+Elapsed time:         8.5s
+Transferring:
+ *                                       LICENSE:  0% /1.041Ki, 0/s, -
+ *                        OpenMythos_Colab.ipynb:  0% /9.639Ki, 0/s, -
+ *                                pyproject.toml:  0% /2.104Ki, 0/s, -
+ *                                     README.md:  0% /21.589Ki, 0/s, -Transferred:   	   31.526 KiB / 4.639 GiB, 0%, 3.502 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:            4 / 10016, 0%
+Elapsed time:         9.0s
+Transferring:
+ *                                       LICENSE:100% /1.041Ki, 1.040Ki/s, 0s
+ *                        OpenMythos_Colab.ipynb:  0% /9.639Ki, 0/s, -
+ *                                pyproject.toml:100% /2.104Ki, 2.104Ki/s, 0s
+ *                                     README.md:  0% /21.589Ki, 0/s, -Transferred:   	   41.165 KiB / 4.639 GiB, 0%, 3.502 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:            6 / 10018, 0%
+Elapsed time:         9.5s
+Transferring:
+ *                        OpenMythos_Colab.ipynb:100% /9.639Ki, 0/s, -
+ *                                     README.md:  0% /21.589Ki, 0/s, -
+ *                              requirements.txt:  0% /172, 0/s, -
+ *                      glasseye-venv/.gitignore:  0% /69, 0/s, -Transferred:   	   41.165 KiB / 4.639 GiB, 0%, 3.502 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:            7 / 10019, 0%
+Elapsed time:        10.0s
+Transferring:
+ *                                     README.md:  0% /21.589Ki, 0/s, -
+ *                              requirements.txt:  0% /172, 0/s, -
+ *                      glasseye-venv/.gitignore:  0% /69, 0/s, -
+ *                      examples/moda_example.py:  0% /2.452Ki, 0/s, -Transferred:   	   62.922 KiB / 4.639 GiB, 0%, 4.116 KiB/s, ETA 1w6d16h
+Errors:                 1 (retrying may help)
+Transferred:            7 / 10019, 0%
+Elapsed time:        10.5s
+Transferring:
+ *                                     README.md:100% /21.589Ki, 0/s, -
+ *                              requirements.txt:100% /172, 171/s, 0s
+ *                      glasseye-venv/.gitignore:  0% /69, 0/s, -
+ *                      examples/moda_example.py:  0% /2.452Ki, 0/s, -Transferred:   	   62.922 KiB / 4.639 GiB, 0%, 4.116 KiB/s, ETA 1w6d16h
+Errors:                 1 (retrying may help)
+Transferred:            8 / 10020, 0%
+Elapsed time:        11.0s
+Transferring:
+ *                                     README.md:100% /21.589Ki, 7.196Ki/s, 0s
+ *                      glasseye-venv/.gitignore:  0% /69, 0/s, -
+ *                      examples/moda_example.py:  0% /2.452Ki, 0/s, -
+ *                      glasseye-venv/pyvenv.cfg:  0% /178, 0/s, -Transferred:   	   62.922 KiB / 4.639 GiB, 0%, 5.720 KiB/s, ETA 1w2d20h
+Errors:                 1 (retrying may help)
+Transferred:            9 / 10021, 0%
+Elapsed time:        11.5s
+Transferring:
+ *                      glasseye-venv/.gitignore:  0% /69, 0/s, -
+ *                      examples/moda_example.py:  0% /2.452Ki, 0/s, -
+ *                      glasseye-venv/pyvenv.cfg:  0% /178, 0/s, -
+ *                  examples/variants_example.py:  0% /186, 0/s, -Transferred:   	   62.989 KiB / 4.639 GiB, 0%, 5.720 KiB/s, ETA 1w2d20h
+Errors:                 1 (retrying may help)
+Transferred:            9 / 10021, 0%
+Elapsed time:        12.0s
+Transferring:
+ *                      glasseye-venv/.gitignore:100% /69, 0/s, -
+ *                      examples/moda_example.py:  0% /2.452Ki, 0/s, -
+ *                      glasseye-venv/pyvenv.cfg:  0% /178, 0/s, -
+ *                  examples/variants_example.py:  0% /186, 0/s, -Transferred:   	   65.623 KiB / 4.639 GiB, 0%, 5.249 KiB/s, ETA 1w3d17h
+Errors:                 1 (retrying may help)
+Transferred:           10 / 10022, 0%
+Elapsed time:        12.5s
+Transferring:
+ *                      examples/moda_example.py:100% /2.452Ki, 0/s, -
+ *                      glasseye-venv/pyvenv.cfg:  0% /178, 0/s, -
+ *                  examples/variants_example.py:100% /186, 0/s, -
+ *           artifacts/openmythos_0ai_cpu_dev.pt:  0% /1.929Mi, 0/s, -Transferred:   	   65.797 KiB / 4.639 GiB, 0%, 5.249 KiB/s, ETA 1w3d17h
+Errors:                 1 (retrying may help)
+Transferred:           10 / 10022, 0%
+Elapsed time:        13.0s
+Transferring:
+ *                      examples/moda_example.py:100% /2.452Ki, 837/s, 0s
+ *                      glasseye-venv/pyvenv.cfg:100% /178, 89/s, 0s
+ *                  examples/variants_example.py:100% /186, 0/s, -
+ *           artifacts/openmythos_0ai_cpu_dev.pt:  0% /1.929Mi, 0/s, -Transferred:   	   65.797 KiB / 4.639 GiB, 0%, 5.061 KiB/s, ETA 1w4d2h
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        13.5s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:  0% /1.929Mi, 0/s, -
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	   65.797 KiB / 4.639 GiB, 0%, 4.699 KiB/s, ETA 1w4d23h
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        14.0s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:  0% /1.929Mi, 0/s, -
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	   65.797 KiB / 4.639 GiB, 0%, 4.699 KiB/s, ETA 1w4d23h
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        14.5s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:  0% /1.929Mi, 0/s, -
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	    1.994 MiB / 4.639 GiB, 0%, 136.091 KiB/s, ETA 9h55m27s
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        15.0s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:100% /1.929Mi, 0/s, -
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	    1.994 MiB / 4.639 GiB, 0%, 136.091 KiB/s, ETA 9h55m27s
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        15.5s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:100% /1.929Mi, 658.520Ki/s, 0s
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	    1.994 MiB / 4.639 GiB, 0%, 127.585 KiB/s, ETA 10h35m9s
+Errors:                 1 (retrying may help)
+Transferred:           13 / 10025, 0%
+Elapsed time:        16.0s
+Transferring:
+ *           artifacts/openmythos_0ai_cpu_dev.pt:100% /1.929Mi, 658.520Ki/s, 0s
+ *                   mythos_glasseye/__init__.py:  0% /31, 0/s, -
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:  0% /8.306Ki, 0/s, -Transferred:   	    2.002 MiB / 4.639 GiB, 0%, 127.585 KiB/s, ETA 10h35m9s
+Errors:                 1 (retrying may help)
+Transferred:           14 / 10026, 0%
+Elapsed time:        16.5s
+Transferring:
+ *                   mythos_glasseye/__init__.py:100% /31, 10/s, 0s
+ *                        mythos_glasseye/cli.py:  0% /5.796Ki, 0/s, -
+ *         mythos_glasseye/gemini_integration.py:100% /8.306Ki, 2.769Ki/s, 0s
+ *                      mythos_glasseye/loops.py:  0% /2.903Ki, 0/s, -Transferred:   	    2.007 MiB / 4.639 GiB, 0%, 120.494 KiB/s, ETA 11h12m32s
+Errors:                 1 (retrying may help)
+Transferred:           16 / 10028, 0%
+Elapsed time:        17.0s
+Transferring:
+ *                        mythos_glasseye/cli.py:100% /5.796Ki, 0/s, -
+ *                      mythos_glasseye/loops.py:  0% /2.903Ki, 0/s, -
+ *            mythos_glasseye/pipeline_runner.py:  0% /2.818Ki, 0/s, -
+ *                     mythos_glasseye/README.md:  0% /6.493Ki, 0/s, -Transferred:   	    2.007 MiB / 4.639 GiB, 0%, 120.494 KiB/s, ETA 11h12m32s
+Errors:                 1 (retrying may help)
+Transferred:           17 / 10029, 0%
+Elapsed time:        17.5s
+Transferring:
+ *                      mythos_glasseye/loops.py:  0% /2.903Ki, 0/s, -
+ *            mythos_glasseye/pipeline_runner.py:  0% /2.818Ki, 0/s, -
+ *                     mythos_glasseye/README.md:  0% /6.493Ki, 0/s, -
+ *                   mythos_glasseye/registry.py:  0% /1.630Ki, 0/s, -Transferred:   	    2.019 MiB / 4.639 GiB, 0%, 113.727 KiB/s, ETA 11h52m33s
+Errors:                 1 (retrying may help)
+Transferred:           17 / 10029, 0%
+Elapsed time:        18.0s
+Transferring:
+ *                      mythos_glasseye/loops.py:100% /2.903Ki, 0/s, -
+ *            mythos_glasseye/pipeline_runner.py:100% /2.818Ki, 2.817Ki/s, 0s
+ *                     mythos_glasseye/README.md:100% /6.493Ki, 6.492Ki/s, 0s
+ *                   mythos_glasseye/registry.py:  0% /1.630Ki, 0/s, -Transferred:   	    2.021 MiB / 4.639 GiB, 0%, 113.727 KiB/s, ETA 11h52m34s
+Errors:                 1 (retrying may help)
+Transferred:           20 / 10032, 0%
+Elapsed time:        18.5s
+Transferring:
+ *                   mythos_glasseye/registry.py:100% /1.630Ki, 1.629Ki/s, 0s
+ *                         lab/OPERATOR_GUIDE.md:  0% /3.471Ki, 0/s, -
+ *                                 lab/README.md:  0% /472, 0/s, -
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -Transferred:   	    2.021 MiB / 4.639 GiB, 0%, 106.721 KiB/s, ETA 12h39m21s
+Errors:                 1 (retrying may help)
+Transferred:           21 / 10033, 0%
+Elapsed time:        19.0s
+Transferring:
+ *                         lab/OPERATOR_GUIDE.md:  0% /3.471Ki, 0/s, -
+ *                                 lab/README.md:  0% /472, 0/s, -
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -Transferred:   	    2.021 MiB / 4.639 GiB, 0%, 106.721 KiB/s, ETA 12h39m21s
+Errors:                 1 (retrying may help)
+Transferred:           21 / 10033, 0%
+Elapsed time:        19.5s
+Transferring:
+ *                         lab/OPERATOR_GUIDE.md:  0% /3.471Ki, 0/s, -
+ *                                 lab/README.md:  0% /472, 0/s, -
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -Transferred:   	    2.021 MiB / 4.639 GiB, 0%, 100.051 KiB/s, ETA 13h29m59s
+Errors:                 1 (retrying may help)
+Transferred:           21 / 10033, 0%
+Elapsed time:        20.0s
+Transferring:
+ *                         lab/OPERATOR_GUIDE.md:  0% /3.471Ki, 0/s, -
+ *                                 lab/README.md:  0% /472, 0/s, -
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -Transferred:   	    2.025 MiB / 4.639 GiB, 0%, 100.051 KiB/s, ETA 13h29m59s
+Errors:                 1 (retrying may help)
+Transferred:           21 / 10033, 0%
+Elapsed time:        20.5s
+Transferring:
+ *                         lab/OPERATOR_GUIDE.md:100% /3.471Ki, 1.734Ki/s, 0s
+ *                                 lab/README.md:100% /472, 236/s, 0s
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -Transferred:   	    2.025 MiB / 4.639 GiB, 0%, 100.051 KiB/s, ETA 13h30m2s
+Errors:                 1 (retrying may help)
+Transferred:           23 / 10035, 0%
+Elapsed time:        21.0s
+Transferring:
+ *               pipelines/maintenance_loop.yaml:  0% /222, 0/s, -
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -
+ *                   pipelines/sample_build.yaml:  0% /382, 0/s, -
+ *                  pipelines/security_loop.yaml:  0% /144, 0/s, -Transferred:   	    2.025 MiB / 4.639 GiB, 0%, 94.043 KiB/s, ETA 14h21m46s
+Errors:                 1 (retrying may help)
+Transferred:           23 / 10035, 0%
+Elapsed time:        21.5s
+Transferring:
+ *               pipelines/maintenance_loop.yaml:100% /222, 74/s, 0s
+ *              pipelines/optimization_loop.yaml:  0% /429, 0/s, -
+ *                   pipelines/sample_build.yaml:  0% /382, 0/s, -
+ *                  pipelines/security_loop.yaml:  0% /144, 0/s, -Transferred:   	    2.026 MiB / 4.639 GiB, 0%, 94.043 KiB/s, ETA 14h21m46s
+Errors:                 1 (retrying may help)
+Transferred:           23 / 10035, 0%
+Elapsed time:        22.0s
+Transferring:
+ *               pipelines/maintenance_loop.yaml:100% /222, 74/s, 0s
+ *              pipelines/optimization_loop.yaml:100% /429, 143/s, 0s
+ *                   pipelines/sample_build.yaml:100% /382, 381/s, 0s
+ *                  pipelines/security_loop.yaml:100% /144, 143/s, 0sTransferred:   	    2.026 MiB / 4.639 GiB, 0%, 88.237 KiB/s, ETA 15h18m28s
+Errors:                 1 (retrying may help)
+Transferred:           26 / 10038, 0%
+Elapsed time:        22.5s
+Transferring:
+ *                  pipelines/security_loop.yaml:100% /144, 143/s, 0s
+ *                       open_mythos/__init__.py:  0% /1002, 0/s, -
+ *                            open_mythos/cli.py:  0% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:  0% /42.945Ki, 0/s, -Transferred:   	    2.026 MiB / 4.639 GiB, 0%, 88.237 KiB/s, ETA 15h18m28s
+Errors:                 1 (retrying may help)
+Transferred:           27 / 10039, 0%
+Elapsed time:        23.0s
+Transferring:
+ *                       open_mythos/__init__.py:  0% /1002, 0/s, -
+ *                            open_mythos/cli.py:  0% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:  0% /42.945Ki, 0/s, -
+ *                           open_mythos/moda.py:  0% /41.084Ki, 0/s, -Transferred:   	    2.026 MiB / 4.639 GiB, 0%, 82.723 KiB/s, ETA 16h19m42s
+Errors:                 1 (retrying may help)
+Transferred:           27 / 10039, 0%
+Elapsed time:        23.5s
+Transferring:
+ *                       open_mythos/__init__.py:  0% /1002, 0/s, -
+ *                            open_mythos/cli.py:  0% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:  0% /42.945Ki, 0/s, -
+ *                           open_mythos/moda.py:  0% /41.084Ki, 0/s, -Transferred:   	    2.026 MiB / 4.639 GiB, 0%, 82.723 KiB/s, ETA 16h19m42s
+Errors:                 1 (retrying may help)
+Transferred:           27 / 10039, 0%
+Elapsed time:        24.0s
+Transferring:
+ *                       open_mythos/__init__.py:  0% /1002, 0/s, -
+ *                            open_mythos/cli.py:  0% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:  0% /42.945Ki, 0/s, -
+ *                           open_mythos/moda.py:  0% /41.084Ki, 0/s, -Transferred:   	    2.074 MiB / 4.639 GiB, 0%, 77.552 KiB/s, ETA 17h25m1s
+Errors:                 1 (retrying may help)
+Transferred:           27 / 10039, 0%
+Elapsed time:        24.5s
+Transferring:
+ *                       open_mythos/__init__.py:100% /1002, 0/s, -
+ *                            open_mythos/cli.py:100% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:  0% /42.945Ki, 0/s, -
+ *                           open_mythos/moda.py:100% /41.084Ki, 0/s, -Transferred:   	    2.116 MiB / 4.639 GiB, 0%, 77.552 KiB/s, ETA 17h25m
+Errors:                 1 (retrying may help)
+Transferred:           27 / 10039, 0%
+Elapsed time:        25.0s
+Transferring:
+ *                       open_mythos/__init__.py:100% /1002, 0/s, -
+ *                            open_mythos/cli.py:100% /7.609Ki, 0/s, -
+ *                           open_mythos/main.py:100% /42.945Ki, 0/s, -
+ *                           open_mythos/moda.py:100% /41.084Ki, 20.541Ki/s, 0sTransferred:   	    2.116 MiB / 4.639 GiB, 0%, 78.494 KiB/s, ETA 17h12m28s
+Errors:                 1 (retrying may help)
+Transferred:           31 / 10043, 0%
+Elapsed time:        25.5s
+Transferring:
+ *             scripts/build_openmythos_model.py:  0% /5.248Ki, 0/s, -
+ *                      open_mythos/tokenizer.py:  0% /1.766Ki, 0/s, -
+ *                        scripts/openmythos-run:  0% /827, 0/s, -
+ *                       open_mythos/variants.py:  0% /5.267Ki, 0/s, -Transferred:   	    2.116 MiB / 4.639 GiB, 0%, 78.494 KiB/s, ETA 17h12m28s
+Errors:                 1 (retrying may help)
+Transferred:           31 / 10043, 0%
+Elapsed time:        26.0s
+Transferring:
+ *             scripts/build_openmythos_model.py:  0% /5.248Ki, 0/s, -
+ *                      open_mythos/tokenizer.py:  0% /1.766Ki, 0/s, -
+ *                        scripts/openmythos-run:  0% /827, 0/s, -
+ *                       open_mythos/variants.py:  0% /5.267Ki, 0/s, -Transferred:   	    2.116 MiB / 4.639 GiB, 0%, 73.588 KiB/s, ETA 18h21m18s
+Errors:                 1 (retrying may help)
+Transferred:           31 / 10043, 0%
+Elapsed time:        26.5s
+Transferring:
+ *             scripts/build_openmythos_model.py:  0% /5.248Ki, 0/s, -
+ *                      open_mythos/tokenizer.py:  0% /1.766Ki, 0/s, -
+ *                        scripts/openmythos-run:  0% /827, 0/s, -
+ *                       open_mythos/variants.py:  0% /5.267Ki, 0/s, -Transferred:   	    2.129 MiB / 4.639 GiB, 0%, 69.807 KiB/s, ETA 19h20m57s
+Errors:                 1 (retrying may help)
+Transferred:           31 / 10043, 0%
+Elapsed time:        27.0s
+Transferring:
+ *             scripts/build_openmythos_model.py:100% /5.248Ki, 0/s, -
+ *                      open_mythos/tokenizer.py:100% /1.766Ki, 0/s, -
+ *                        scripts/openmythos-run:100% /827, 0/s, -
+ *                       open_mythos/variants.py:100% /5.267Ki, 0/s, -Transferred:   	    2.129 MiB / 4.639 GiB, 0%, 69.807 KiB/s, ETA 19h20m57s
+Errors:                 1 (retrying may help)
+Transferred:           31 / 10043, 0%
+Elapsed time:        27.5s
+Transferring:
+ *             scripts/build_openmythos_model.py:100% /5.248Ki, 2.624Ki/s, 0s
+ *                      open_mythos/tokenizer.py:100% /1.766Ki, 904/s, 0s
+ *                        scripts/openmythos-run:100% /827, 413/s, 0s
+ *                       open_mythos/variants.py:100% /5.267Ki, 2.633Ki/s, 0sTransferred:   	    2.129 MiB / 4.639 GiB, 0%, 69.807 KiB/s, ETA 19h20m57s
+Errors:                 1 (retrying may help)
+Transferred:           35 / 10047, 0%
+Elapsed time:        28.0s
+Transferring:
+ *                          scripts/run_loops.py:  0% /1.799Ki, 0/s, -
+ *                       scripts/run_pipeline.py:  0% /675, 0/s, -
+ *                  scripts/test_agent_system.py:  0% /837, 0/s, -
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -Transferred:   	    2.129 MiB / 4.639 GiB, 0%, 65.443 KiB/s, ETA 20h38m21s
+Errors:                 1 (retrying may help)
+Transferred:           35 / 10047, 0%
+Elapsed time:        28.5s
+Transferring:
+ *                          scripts/run_loops.py:  0% /1.799Ki, 0/s, -
+ *                       scripts/run_pipeline.py:  0% /675, 0/s, -
+ *                  scripts/test_agent_system.py:  0% /837, 0/s, -
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -Transferred:   	    2.132 MiB / 4.639 GiB, 0%, 61.558 KiB/s, ETA 21h56m31s
+Errors:                 1 (retrying may help)
+Transferred:           35 / 10047, 0%
+Elapsed time:        29.0s
+Transferring:
+ *                          scripts/run_loops.py:100% /1.799Ki, 1.798Ki/s, 0s
+ *                       scripts/run_pipeline.py:100% /675, 674/s, 0s
+ *                  scripts/test_agent_system.py:100% /837, 836/s, 0s
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -Transferred:   	    2.132 MiB / 4.640 GiB, 0%, 61.558 KiB/s, ETA 21h56m33s
+Errors:                 1 (retrying may help)
+Transferred:           38 / 10050, 0%
+Elapsed time:        29.5s
+Transferring:
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -Transferred:   	    2.132 MiB / 4.640 GiB, 0%, 61.558 KiB/s, ETA 21h56m33s
+Errors:                 1 (retrying may help)
+Transferred:           38 / 10050, 0%
+Elapsed time:        30.0s
+Transferring:
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -Transferred:   	    2.132 MiB / 4.640 GiB, 0%, 57.711 KiB/s, ETA 23h24m19s
+Errors:                 1 (retrying may help)
+Transferred:           38 / 10050, 0%
+Elapsed time:        30.5s
+Transferring:
+ *     lab_audit/policies/local_only_policy.json:  0% /550, 0/s, -
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -Transferred:   	    2.133 MiB / 4.640 GiB, 0%, 54.138 KiB/s, ETA 1d57m
+Errors:                 1 (retrying may help)
+Transferred:           38 / 10050, 0%
+Elapsed time:        31.0s
+Transferring:
+ *     lab_audit/policies/local_only_policy.json:100% /550, 183/s, 0s
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -Transferred:   	    2.133 MiB / 4.640 GiB, 0%, 54.138 KiB/s, ETA 1d57m
+Errors:                 1 (retrying may help)
+Transferred:           38 / 10050, 0%
+Elapsed time:        31.5s
+Transferring:
+ *     lab_audit/policies/local_only_policy.json:100% /550, 183/s, 0s
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -Transferred:   	    2.133 MiB / 4.640 GiB, 0%, 50.754 KiB/s, ETA 1d2h36m
+Errors:                 1 (retrying may help)
+Transferred:           39 / 10051, 0%
+Elapsed time:        32.0s
+Transferring:
+ *                   training/3b_fine_web_edu.py:  0% /20.514Ki, 0/s, -
+ *                     training/requirements.txt:  0% /55, 0/s, -
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -
+ *     mythos_glasseye/pipelines/deployment.yaml:  0% /470, 0/s, -Transferred:   	    2.153 MiB / 4.640 GiB, 0%, 50.754 KiB/s, ETA 1d2h36m
+Errors:                 1 (retrying may help)
+Transferred:           39 / 10051, 0%
+Elapsed time:        32.5s
+Transferring:
+ *                   training/3b_fine_web_edu.py:100% /20.514Ki, 6.838Ki/s, 0s
+ *                     training/requirements.txt:100% /55, 18/s, 0s
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -
+ *     mythos_glasseye/pipelines/deployment.yaml:  0% /470, 0/s, -Transferred:   	    2.153 MiB / 4.640 GiB, 0%, 48.867 KiB/s, ETA 1d3h38m
+Errors:                 1 (retrying may help)
+Transferred:           41 / 10053, 0%
+Elapsed time:        33.0s
+Transferring:
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:  0% /527, 0/s, -
+ *     mythos_glasseye/pipelines/deployment.yaml:  0% /470, 0/s, -
+ *       mythos_glasseye/pipelines/training.yaml:  0% /684, 0/s, -
+ *                               venv/.gitignore:  0% /69, 0/s, -Transferred:   	    2.153 MiB / 4.640 GiB, 0%, 48.867 KiB/s, ETA 1d3h38m
+Errors:                 1 (retrying may help)
+Transferred:           41 / 10053, 0%
+Elapsed time:        33.5s
+Transferring:
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:100% /527, 0/s, -
+ *     mythos_glasseye/pipelines/deployment.yaml:  0% /470, 0/s, -
+ *       mythos_glasseye/pipelines/training.yaml:  0% /684, 0/s, -
+ *                               venv/.gitignore:  0% /69, 0/s, -Transferred:   	    2.154 MiB / 4.640 GiB, 0%, 45.915 KiB/s, ETA 1d5h25m
+Errors:                 1 (retrying may help)
+Transferred:           41 / 10053, 0%
+Elapsed time:        34.0s
+Transferring:
+ * mythos_glasseye/pipeli…/build_checkpoint.yaml:100% /527, 0/s, -
+ *     mythos_glasseye/pipelines/deployment.yaml:100% /470, 235/s, 0s
+ *       mythos_glasseye/pipelines/training.yaml:100% /684, 683/s, 0s
+ *                               venv/.gitignore:  0% /69, 0/s, -Transferred:   	    2.154 MiB / 4.640 GiB, 0%, 45.915 KiB/s, ETA 1d5h25m
+Errors:                 1 (retrying may help)
+Transferred:           44 / 10056, 0%
+Elapsed time:        34.5s
+Transferring:
+ *                               venv/.gitignore:  0% /69, 0/s, -
+ *                               venv/pyvenv.cfg:  0% /169, 0/s, -
+ *              lab/docker/compose.localhost.yml:  0% /586, 0/s, -
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 43.050 KiB/s, ETA 1d7h22m
+Errors:                 1 (retrying may help)
+Transferred:           44 / 10056, 0%
+Elapsed time:        35.0s
+Transferring:
+ *                               venv/.gitignore:100% /69, 34/s, 0s
+ *                               venv/pyvenv.cfg:  0% /169, 0/s, -
+ *              lab/docker/compose.localhost.yml:  0% /586, 0/s, -
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 43.050 KiB/s, ETA 1d7h22m
+Errors:                 1 (retrying may help)
+Transferred:           45 / 10057, 0%
+Elapsed time:        35.5s
+Transferring:
+ *                               venv/pyvenv.cfg:100% /169, 168/s, 0s
+ *              lab/docker/compose.localhost.yml:  0% /586, 0/s, -
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:  0% /1.091Ki, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 40.369 KiB/s, ETA 1d9h27m
+Errors:                 1 (retrying may help)
+Transferred:           46 / 10058, 0%
+Elapsed time:        36.0s
+Transferring:
+ *              lab/docker/compose.localhost.yml:  0% /586, 0/s, -
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:  0% /1.091Ki, 0/s, -
+ *       mythos_glasseye/agents/data_preparer.py:  0% /1.517Ki, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 40.369 KiB/s, ETA 1d9h27m
+Errors:                 1 (retrying may help)
+Transferred:           46 / 10058, 0%
+Elapsed time:        36.5s
+Transferring:
+ *              lab/docker/compose.localhost.yml:100% /586, 292/s, 0s
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:  0% /1.091Ki, 0/s, -
+ *       mythos_glasseye/agents/data_preparer.py:  0% /1.517Ki, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 37.882 KiB/s, ETA 1d11h39m
+Errors:                 1 (retrying may help)
+Transferred:           47 / 10059, 0%
+Elapsed time:        37.0s
+Transferring:
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:  0% /1.091Ki, 0/s, -
+ *       mythos_glasseye/agents/data_preparer.py:  0% /1.517Ki, 0/s, -
+ *            mythos_glasseye/agents/deployer.py:  0% /2.405Ki, 0/s, -Transferred:   	    2.155 MiB / 4.640 GiB, 0%, 37.882 KiB/s, ETA 1d11h39m
+Errors:                 1 (retrying may help)
+Transferred:           47 / 10059, 0%
+Elapsed time:        37.5s
+Transferring:
+ *            mythos_glasseye/agents/__init__.py:  0% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:  0% /1.091Ki, 0/s, -
+ *       mythos_glasseye/agents/data_preparer.py:  0% /1.517Ki, 0/s, -
+ *            mythos_glasseye/agents/deployer.py:  0% /2.405Ki, 0/s, -Transferred:   	    2.160 MiB / 4.640 GiB, 0%, 35.830 KiB/s, ETA 1d13h42m
+Errors:                 1 (retrying may help)
+Transferred:           47 / 10059, 0%
+Elapsed time:        38.0s
+Transferring:
+ *            mythos_glasseye/agents/__init__.py:100% /30, 0/s, -
+ *                mythos_glasseye/agents/base.py:100% /1.091Ki, 0/s, -
+ *       mythos_glasseye/agents/data_preparer.py:100% /1.517Ki, 776/s, 0s
+ *            mythos_glasseye/agents/deployer.py:100% /2.405Ki, 2.404Ki/s, 0sTransferred:   	    2.160 MiB / 4.640 GiB, 0%, 35.830 KiB/s, ETA 1d13h42m
+Errors:                 1 (retrying may help)
+Transferred:           51 / 10063, 1%
+Elapsed time:        38.5s
+Transferring:
+ *       mythos_glasseye/agents/model_builder.py:  0% /1.789Ki, 0/s, -
+ *             mythos_glasseye/agents/monitor.py:  0% /2.701Ki, 0/s, -
+ *    mythos_glasseye/agents/security_auditor.py:  0% /3.826Ki, 0/s, -
+ *             mythos_glasseye/agents/trainer.py:  0% /2.719Ki, 0/s, -Transferred:   	    2.160 MiB / 4.640 GiB, 0%, 35.830 KiB/s, ETA 1d13h42m
+Errors:                 1 (retrying may help)
+Transferred:           51 / 10063, 1%
+Elapsed time:        39.0s
+Transferring:
+ *       mythos_glasseye/agents/model_builder.py:  0% /1.789Ki, 0/s, -
+ *             mythos_glasseye/agents/monitor.py:  0% /2.701Ki, 0/s, -
+ *    mythos_glasseye/agents/security_auditor.py:  0% /3.826Ki, 0/s, -
+ *             mythos_glasseye/agents/trainer.py:  0% /2.719Ki, 0/s, -Transferred:   	    2.171 MiB / 4.640 GiB, 0%, 33.590 KiB/s, ETA 1d16h12m
+Errors:                 1 (retrying may help)
+Transferred:           51 / 10063, 1%
+Elapsed time:        39.5s
+Transferring:
+ *       mythos_glasseye/agents/model_builder.py:100% /1.789Ki, 1.788Ki/s, 0s
+ *             mythos_glasseye/agents/monitor.py:100% /2.701Ki, 2.700Ki/s, 0s
+ *    mythos_glasseye/agents/security_auditor.py:100% /3.826Ki, 3.825Ki/s, 0s
+ *             mythos_glasseye/agents/trainer.py:100% /2.719Ki, 2.718Ki/s, 0sTransferred:   	    2.171 MiB / 4.640 GiB, 0%, 32.181 KiB/s, ETA 1d17h58m
+Errors:                 1 (retrying may help)
+Transferred:           55 / 10067, 1%
+Elapsed time:        40.0s
+Transferring:
+ *                             tests/__init__.py:  0% /0, 0/s, -
+ *                 tests/bench_vs_transformer.py:  0% /15.101Ki, 0/s, -
+ *                      tests/small_benchmark.py:  0% /20.109Ki, 0/s, -
+ *                 tests/test_active_controls.py:  0% /1.356Ki, 0/s, -Transferred:   	    2.171 MiB / 4.640 GiB, 0%, 32.181 KiB/s, ETA 1d17h58m
+Errors:                 1 (retrying may help)
+Transferred:           55 / 10067, 1%
+Elapsed time:        40.5s
+Transferring:
+ *                             tests/__init__.py:  0% /0, 0/s, -
+ *                 tests/bench_vs_transformer.py:  0% /15.101Ki, 0/s, -
+ *                      tests/small_benchmark.py:  0% /20.109Ki, 0/s, -
+ *                 tests/test_active_controls.py:  0% /1.356Ki, 0/s, -Transferred:   	    2.171 MiB / 4.640 GiB, 0%, 30.169 KiB/s, ETA 1d20h46m
+Errors:                 1 (retrying may help)
+Transferred:           55 / 10067, 1%
+Elapsed time:        41.0s
+Transferring:
+ *                             tests/__init__.py:  0% /0, 0/s, -
+ *                 tests/bench_vs_transformer.py:  0% /15.101Ki, 0/s, -
+ *                      tests/small_benchmark.py:  0% /20.109Ki, 0/s, -
+ *                 tests/test_active_controls.py:  0% /1.356Ki, 0/s, -Transferred:   	    2.171 MiB / 4.640 GiB, 0%, 30.169 KiB/s, ETA 1d20h46m
+Errors:                 1 (retrying may help)
+Transferred:           55 / 10067, 1%
+Elapsed time:        41.5s
+Transferring:
+ *                             tests/__init__.py:  0% /0, 0/s, -
+ *                 tests/bench_vs_transformer.py:  0% /15.101Ki, 0/s, -
+ *                      tests/small_benchmark.py:  0% /20.109Ki, 0/s, -
+ *                 tests/test_active_controls.py:  0% /1.356Ki, 0/s, -Transferred:   	    2.207 MiB / 4.640 GiB, 0%, 30.169 KiB/s, ETA 1d20h46m
+Errors:                 1 (retrying may help)
+Transferred:           55 / 10067, 1%
+Elapsed time:        42.0s
+Transferring:
+ *                             tests/__init__.py:  0% /0, 0/s, -
+ *                 tests/bench_vs_transformer.py:100% /15.101Ki, 7.550Ki/s, 0s
+ *                      tests/small_benchmark.py:100% /20.109Ki, 10.055Ki/s, 0s
+ *                 tests/test_active_controls.py:100% /1.356Ki, 694/s, 0sTransferred:   	    2.207 MiB / 4.640 GiB, 0%, 30.569 KiB/s, ETA 1d20h11m
+Errors:                 1 (retrying may help)
+Transferred:           59 / 10071, 1%
+Elapsed time:        42.5s
+Transferring:
+ *                  tests/test_active_dry_run.py:  0% /1.627Ki, 0/s, -
+ *         tests/test_active_lab_threat_model.py:  0% /2.763Ki, 0/s, -
+ *           tests/test_active_testing_policy.py:  0% /1.542Ki, 0/s, -
+ *                          tests/test_agents.py:  0% /2.435Ki, 0/s, -Transferred:   	    2.207 MiB / 4.640 GiB, 0%, 28.658 KiB/s, ETA 1d23h8m
+Errors:                 1 (retrying may help)
+Transferred:           59 / 10071, 1%
+Elapsed time:        43.0s
+Transferring:
+ *                  tests/test_active_dry_run.py:  0% /1.627Ki, 0/s, -
+ *         tests/test_active_lab_threat_model.py:  0% /2.763Ki, 0/s, -
+ *           tests/test_active_testing_policy.py:  0% /1.542Ki, 0/s, -
+ *                          tests/test_agents.py:  0% /2.435Ki, 0/s, -Transferred:   	    2.211 MiB / 4.640 GiB, 0%, 28.658 KiB/s, ETA 1d23h8m
+Errors:                 1 (retrying may help)
+Transferred:           59 / 10071, 1%
+Elapsed time:        43.5s
+Transferring:
+ *                  tests/test_active_dry_run.py:100% /1.627Ki, 0/s, -
+ *         tests/test_active_lab_threat_model.py:100% /2.763Ki, 2.762Ki/s, 0s
+ *           tests/test_active_testing_policy.py:  0% /1.542Ki, 0/s, -
+ *                          tests/test_agents.py:  0% /2.435Ki, 0/s, -Transferred:   	    2.215 MiB / 4.640 GiB, 0%, 28.658 KiB/s, ETA 1d23h8m
+Errors:                 1 (retrying may help)
+Transferred:           61 / 10073, 1%
+Elapsed time:        44.0s
+Transferring:
+ *           tests/test_active_testing_policy.py:100% /1.542Ki, 0/s, -
+ *                          tests/test_agents.py:100% /2.435Ki, 0/s, -
+ *          tests/test_bounded_fuzzing_policy.py:  0% /2.088Ki, 0/s, -
+ *                             tests/test_cli.py:  0% /205, 0/s, -Transferred:   	    2.215 MiB / 4.641 GiB, 0%, 27.390 KiB/s, ETA 2d1h19m
+Errors:                 1 (retrying may help)
+Transferred:           63 / 10075, 1%
+Elapsed time:        44.5s
+Transferring:
+ *          tests/test_bounded_fuzzing_policy.py:  0% /2.088Ki, 0/s, -
+ *                             tests/test_cli.py:  0% /205, 0/s, -
+ *          tests/test_dryrun_evidence_report.py:  0% /1.005Ki, 0/s, -
+ *                  tests/test_execution_lock.py:  0% /3.266Ki, 0/s, -Transferred:   	    2.217 MiB / 4.641 GiB, 0%, 27.390 KiB/s, ETA 2d1h19m
+Errors:                 1 (retrying may help)
+Transferred:           63 / 10075, 1%
+Elapsed time:        45.0s
+Transferring:
+ *          tests/test_bounded_fuzzing_policy.py:100% /2.088Ki, 2.087Ki/s, 0s
+ *                             tests/test_cli.py:100% /205, 204/s, 0s
+ *          tests/test_dryrun_evidence_report.py:  0% /1.005Ki, 0/s, -
+ *                  tests/test_execution_lock.py:  0% /3.266Ki, 0/s, -Transferred:   	    2.221 MiB / 4.641 GiB, 0%, 25.821 KiB/s, ETA 2d4h19m
+Errors:                 1 (retrying may help)
+Transferred:           65 / 10077, 1%
+Elapsed time:        45.5s
+Transferring:
+ *          tests/test_dryrun_evidence_report.py:100% /1.005Ki, 0/s, -
+ *                  tests/test_execution_lock.py:100% /3.266Ki, 3.265Ki/s, 0s
+ *                    tests/test_fuzz_dry_run.py:  0% /2.264Ki, 0/s, -
+ *                     tests/test_lab_schemas.py:  0% /1.001Ki, 0/s, -Transferred:   	    2.221 MiB / 4.641 GiB, 0%, 25.821 KiB/s, ETA 2d4h19m
+Errors:                 1 (retrying may help)
+Transferred:           66 / 10078, 1%
+Elapsed time:        46.0s
+Transferring:
+ *          tests/test_dryrun_evidence_report.py:100% /1.005Ki, 0/s, -
+ *                    tests/test_fuzz_dry_run.py:  0% /2.264Ki, 0/s, -
+ *                     tests/test_lab_schemas.py:  0% /1.001Ki, 0/s, -
+ *                            tests/test_main.py:  0% /24.072Ki, 0/s, -Transferred:   	    2.223 MiB / 4.641 GiB, 0%, 24.475 KiB/s, ETA 2d7h12m
+Errors:                 1 (retrying may help)
+Transferred:           67 / 10079, 1%
+Elapsed time:        46.5s
+Transferring:
+ *                    tests/test_fuzz_dry_run.py:100% /2.264Ki, 2.263Ki/s, 0s
+ *                     tests/test_lab_schemas.py:  0% /1.001Ki, 0/s, -
+ *                            tests/test_main.py:  0% /24.072Ki, 0/s, -
+ *              tests/test_mcp_lab_guardrails.py:  0% /3.244Ki, 0/s, -Transferred:   	    2.251 MiB / 4.641 GiB, 0%, 24.855 KiB/s, ETA 2d6h21m
+Errors:                 1 (retrying may help)
+Transferred:           68 / 10080, 1%
+Elapsed time:        47.0s
+Transferring:
+ *                     tests/test_lab_schemas.py:100% /1.001Ki, 0/s, -
+ *                            tests/test_main.py:100% /24.072Ki, 24.070Ki/s, 0s
+ *              tests/test_mcp_lab_guardrails.py:100% /3.244Ki, 0/s, -
+ *                  tests/test_operator_guide.py:  0% /1.440Ki, 0/s, -Transferred:   	    2.251 MiB / 4.641 GiB, 0%, 24.855 KiB/s, ETA 2d6h21m
+Errors:                 1 (retrying may help)
+Transferred:           71 / 10083, 1%
+Elapsed time:        47.5s
+Transferring:
+ *                  tests/test_operator_guide.py:  0% /1.440Ki, 0/s, -
+ *                 tests/test_readiness_check.py:  0% /1.182Ki, 0/s, -
+ *                tests/test_release_manifest.py:  0% /1.007Ki, 0/s, -
+ *                      tests/test_rope_debug.py:  0% /6.715Ki, 0/s, -Transferred:   	    2.252 MiB / 4.641 GiB, 0%, 24.855 KiB/s, ETA 2d6h21m
+Errors:                 1 (retrying may help)
+Transferred:           71 / 10083, 1%
+Elapsed time:        48.0s
+Transferring:
+ *                  tests/test_operator_guide.py:100% /1.440Ki, 0/s, -
+ *                 tests/test_readiness_check.py:  0% /1.182Ki, 0/s, -
+ *                tests/test_release_manifest.py:  0% /1.007Ki, 0/s, -
+ *                      tests/test_rope_debug.py:  0% /6.715Ki, 0/s, -Transferred:   	    2.261 MiB / 4.641 GiB, 0%, 23.393 KiB/s, ETA 2d9h45m
+Errors:                 1 (retrying may help)
+Transferred:           71 / 10083, 1%
+Elapsed time:        48.5s
+Transferring:
+ *                  tests/test_operator_guide.py:100% /1.440Ki, 0/s, -
+ *                 tests/test_readiness_check.py:100% /1.182Ki, 0/s, -
+ *                tests/test_release_manifest.py:100% /1.007Ki, 0/s, -
+ *                      tests/test_rope_debug.py:100% /6.715Ki, 6.714Ki/s, 0sTransferred:   	    2.261 MiB / 4.641 GiB, 0%, 23.393 KiB/s, ETA 2d9h45m
+Errors:                 1 (retrying may help)
+Transferred:           74 / 10086, 1%
+Elapsed time:        49.0s
+Transferring:
+ *                      tests/test_rope_debug.py:100% /6.715Ki, 6.714Ki/s, 0s
+ *                       tests/test_tokenizer.py:  0% /2.032Ki, 0/s, -
+ *                     mcp/openmythos_0ai_mcp.py:  0% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -Transferred:   	    2.263 MiB / 4.641 GiB, 0%, 22.486 KiB/s, ETA 2d12h5m
+Errors:                 1 (retrying may help)
+Transferred:           75 / 10087, 1%
+Elapsed time:        49.5s
+Transferring:
+ *                       tests/test_tokenizer.py:100% /2.032Ki, 0/s, -
+ *                     mcp/openmythos_0ai_mcp.py:  0% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -Transferred:   	    2.263 MiB / 4.641 GiB, 0%, 21.208 KiB/s, ETA 2d15h42m
+Errors:                 1 (retrying may help)
+Transferred:           75 / 10087, 1%
+Elapsed time:        50.0s
+Transferring:
+ *                       tests/test_tokenizer.py:100% /2.032Ki, 2.031Ki/s, 0s
+ *                     mcp/openmythos_0ai_mcp.py:  0% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -Transferred:   	    2.263 MiB / 4.641 GiB, 0%, 21.208 KiB/s, ETA 2d15h42m
+Errors:                 1 (retrying may help)
+Transferred:           76 / 10088, 1%
+Elapsed time:        50.5s
+Transferring:
+ *                     mcp/openmythos_0ai_mcp.py:  0% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -
+ *                           docs/open_mythos.md:  0% /19.939Ki, 0/s, -Transferred:   	    2.263 MiB / 4.641 GiB, 0%, 19.883 KiB/s, ETA 2d19h57m
+Errors:                 1 (retrying may help)
+Transferred:           76 / 10088, 1%
+Elapsed time:        51.0s
+Transferring:
+ *                     mcp/openmythos_0ai_mcp.py:  0% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -
+ *                           docs/open_mythos.md:  0% /19.939Ki, 0/s, -Transferred:   	    2.310 MiB / 4.641 GiB, 0%, 19.883 KiB/s, ETA 2d19h57m
+Errors:                 1 (retrying may help)
+Transferred:           76 / 10088, 1%
+Elapsed time:        51.5s
+Transferring:
+ *                     mcp/openmythos_0ai_mcp.py:100% /48.304Ki, 0/s, -
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -
+ *                           docs/open_mythos.md:  0% /19.939Ki, 0/s, -Transferred:   	    2.310 MiB / 4.641 GiB, 0%, 19.883 KiB/s, ETA 2d19h57m
+Errors:                 1 (retrying may help)
+Transferred:           76 / 10088, 1%
+Elapsed time:        52.0s
+Transferring:
+ *                     mcp/openmythos_0ai_mcp.py:100% /48.304Ki, 16.101Ki/s, 0s
+ *                              docs/datasets.md:  0% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:  0% /392, 0/s, -
+ *                           docs/open_mythos.md:  0% /19.939Ki, 0/s, -Transferred:   	    2.332 MiB / 4.641 GiB, 0%, 21.659 KiB/s, ETA 2d14h22m
+Errors:                 1 (retrying may help)
+Transferred:           77 / 10089, 1%
+Elapsed time:        52.5s
+Transferring:
+ *                              docs/datasets.md:100% /2.113Ki, 0/s, -
+ *                         docs/local_cpu_run.md:100% /392, 0/s, -
+ *                           docs/open_mythos.md:100% /19.939Ki, 0/s, -
+ *                    lab/scripts/active-dry-run:  0% /3.532Ki, 0/s, -Transferred:   	    2.332 MiB / 4.641 GiB, 0%, 21.708 KiB/s, ETA 2d14h14m
+Errors:                 1 (retrying may help)
+Transferred:           78 / 10090, 1%
+Elapsed time:        53.0s
+Transferring:
+ *                         docs/local_cpu_run.md:100% /392, 0/s, -
+ *                           docs/open_mythos.md:100% /19.939Ki, 0/s, -
+ *                    lab/scripts/active-dry-run:  0% /3.532Ki, 0/s, -
+ *            lab/scripts/dryrun-evidence-report:  0% /5.250Ki, 0/s, -Transferred:   	    2.332 MiB / 4.641 GiB, 0%, 21.708 KiB/s, ETA 2d14h14m
+Errors:                 1 (retrying may help)
+Transferred:           80 / 10092, 1%
+Elapsed time:        53.5s
+Transferring:
+ *                    lab/scripts/active-dry-run:  0% /3.532Ki, 0/s, -
+ *            lab/scripts/dryrun-evidence-report:  0% /5.250Ki, 0/s, -
+ *                   lab/scripts/evidence-bundle:  0% /1.011Ki, 0/s, -
+ *                      lab/scripts/fuzz-dry-run:  0% /6.472Ki, 0/s, -Transferred:   	    2.332 MiB / 4.641 GiB, 0%, 21.708 KiB/s, ETA 2d14h14m
+Errors:                 1 (retrying may help)
+Transferred:           80 / 10092, 1%
+Elapsed time:        54.0s
+Transferring:
+ *                    lab/scripts/active-dry-run:  0% /3.532Ki, 0/s, -
+ *            lab/scripts/dryrun-evidence-report:  0% /5.250Ki, 0/s, -
+ *                   lab/scripts/evidence-bundle:  0% /1.011Ki, 0/s, -
+ *                      lab/scripts/fuzz-dry-run:  0% /6.472Ki, 0/s, -Transferred:   	    2.348 MiB / 4.641 GiB, 0%, 20.351 KiB/s, ETA 2d18h23m
+Errors:                 1 (retrying may help)
+Transferred:           80 / 10092, 1%
+Elapsed time:        54.5s
+Transferring:
+ *                    lab/scripts/active-dry-run:100% /3.532Ki, 0/s, -
+ *            lab/scripts/dryrun-evidence-report:100% /5.250Ki, 0/s, -
+ *                   lab/scripts/evidence-bundle:100% /1.011Ki, 1.010Ki/s, 0s
+ *                      lab/scripts/fuzz-dry-run:100% /6.472Ki, 6.471Ki/s, 0sTransferred:   	    2.348 MiB / 4.641 GiB, 0%, 20.351 KiB/s, ETA 2d18h23m
+Errors:                 1 (retrying may help)
+Transferred:           84 / 10096, 1%
+Elapsed time:        55.0s
+Transferring:
+ *                            lab/scripts/labctl:  0% /901, 0/s, -
+ *                     lab/scripts/passive-audit:  0% /1.197Ki, 0/s, -
+ *                   lab/scripts/readiness-check:  0% /8.854Ki, 0/s, -
+ *                  lab/scripts/release-manifest:  0% /4.760Ki, 0/s, -Transferred:   	    2.348 MiB / 4.641 GiB, 0%, 20.096 KiB/s, ETA 2d19h14m
+Errors:                 1 (retrying may help)
+Transferred:           84 / 10096, 1%
+Elapsed time:        55.5s
+Transferring:
+ *                            lab/scripts/labctl:  0% /901, 0/s, -
+ *                     lab/scripts/passive-audit:  0% /1.197Ki, 0/s, -
+ *                   lab/scripts/readiness-check:  0% /8.854Ki, 0/s, -
+ *                  lab/scripts/release-manifest:  0% /4.760Ki, 0/s, -Transferred:   	    2.362 MiB / 4.641 GiB, 0%, 20.096 KiB/s, ETA 2d19h14m
+Errors:                 1 (retrying may help)
+Transferred:           84 / 10096, 1%
+Elapsed time:        56.0s
+Transferring:
+ *                            lab/scripts/labctl:100% /901, 900/s, 0s
+ *                     lab/scripts/passive-audit:  0% /1.197Ki, 0/s, -
+ *                   lab/scripts/readiness-check:100% /8.854Ki, 8.853Ki/s, 0s
+ *                  lab/scripts/release-manifest:100% /4.760Ki, 4.759Ki/s, 0sTransferred:   	    2.363 MiB / 4.641 GiB, 0%, 19.745 KiB/s, ETA 2d20h25m
+Errors:                 1 (retrying may help)
+Transferred:           87 / 10099, 1%
+Elapsed time:        56.5s
+Transferring:
+ *                     lab/scripts/passive-audit:100% /1.197Ki, 0/s, -
+ *               lab/scripts/validate-lab-report:  0% /943, 0/s, -
+ *                       .github/ACTIVITY_LOG.md:  0% /726, 0/s, -
+ *               .github/copilot-instructions.md:  0% /7.166Ki, 0/s, -Transferred:   	    2.364 MiB / 4.641 GiB, 0%, 18.644 KiB/s, ETA 3d28m28s
+Errors:                 1 (retrying may help)
+Transferred:           88 / 10100, 1%
+Elapsed time:        57.0s
+Transferring:
+ *               lab/scripts/validate-lab-report:100% /943, 0/s, -
+ *                       .github/ACTIVITY_LOG.md:  0% /726, 0/s, -
+ *               .github/copilot-instructions.md:  0% /7.166Ki, 0/s, -
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -Transferred:   	    2.364 MiB / 4.641 GiB, 0%, 18.644 KiB/s, ETA 3d28m28s
+Errors:                 1 (retrying may help)
+Transferred:           88 / 10100, 1%
+Elapsed time:        57.5s
+Transferring:
+ *               lab/scripts/validate-lab-report:100% /943, 942/s, 0s
+ *                       .github/ACTIVITY_LOG.md:  0% /726, 0/s, -
+ *               .github/copilot-instructions.md:  0% /7.166Ki, 0/s, -
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -Transferred:   	    2.364 MiB / 4.641 GiB, 0%, 17.479 KiB/s, ETA 3d5h18m
+Errors:                 1 (retrying may help)
+Transferred:           89 / 10101, 1%
+Elapsed time:        58.0s
+Transferring:
+ *                       .github/ACTIVITY_LOG.md:  0% /726, 0/s, -
+ *               .github/copilot-instructions.md:  0% /7.166Ki, 0/s, -
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -
+ *       lab/schemas/mcp_audit_event.schema.json:  0% /417, 0/s, -Transferred:   	    2.364 MiB / 4.641 GiB, 0%, 17.479 KiB/s, ETA 3d5h18m
+Errors:                 1 (retrying may help)
+Transferred:           89 / 10101, 1%
+Elapsed time:        58.5s
+Transferring:
+ *                       .github/ACTIVITY_LOG.md:  0% /726, 0/s, -
+ *               .github/copilot-instructions.md:  0% /7.166Ki, 0/s, -
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -
+ *       lab/schemas/mcp_audit_event.schema.json:  0% /417, 0/s, -Transferred:   	    2.372 MiB / 4.641 GiB, 0%, 17.479 KiB/s, ETA 3d5h18m
+Errors:                 1 (retrying may help)
+Transferred:           89 / 10101, 1%
+Elapsed time:        59.0s
+Transferring:
+ *                       .github/ACTIVITY_LOG.md:100% /726, 0/s, -
+ *               .github/copilot-instructions.md:100% /7.166Ki, 0/s, -
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -
+ *       lab/schemas/mcp_audit_event.schema.json:  0% /417, 0/s, -Transferred:   	    2.372 MiB / 4.642 GiB, 0%, 16.878 KiB/s, ETA 3d8h3m
+Errors:                 1 (retrying may help)
+Transferred:           91 / 10103, 1%
+Elapsed time:        59.5s
+Transferring:
+ *            lab/schemas/lab_report.schema.json:  0% /919, 0/s, -
+ *       lab/schemas/mcp_audit_event.schema.json:  0% /417, 0/s, -
+ *             lab/policies/active_controls.json:  0% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:  0% /3.967Ki, 0/s, -Transferred:   	    2.373 MiB / 4.642 GiB, 0%, 16.878 KiB/s, ETA 3d8h3m
+Errors:                 1 (retrying may help)
+Transferred:           91 / 10103, 1%
+Elapsed time:       1m0.0s
+Transferring:
+ *            lab/schemas/lab_report.schema.json:100% /919, 0/s, -
+ *       lab/schemas/mcp_audit_event.schema.json:100% /417, 0/s, -
+ *             lab/policies/active_controls.json:  0% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:  0% /3.967Ki, 0/s, -Transferred:   	    2.373 MiB / 4.642 GiB, 0%, 15.904 KiB/s, ETA 3d12h57m
+Errors:                 1 (retrying may help)
+Transferred:           93 / 10105, 1%
+Elapsed time:       1m0.5s
+Transferring:
+ *             lab/policies/active_controls.json:  0% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:  0% /3.967Ki, 0/s, -
+ *       lab/policies/active_lab_threat_model.md:  0% /4.071Ki, 0/s, -
+ *       lab/policies/active_testing_policy.json:  0% /1.205Ki, 0/s, -Transferred:   	    2.373 MiB / 4.642 GiB, 0%, 14.910 KiB/s, ETA 3d18h37m
+Errors:                 1 (retrying may help)
+Transferred:           93 / 10105, 1%
+Elapsed time:       1m1.0s
+Transferring:
+ *             lab/policies/active_controls.json:  0% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:  0% /3.967Ki, 0/s, -
+ *       lab/policies/active_lab_threat_model.md:  0% /4.071Ki, 0/s, -
+ *       lab/policies/active_testing_policy.json:  0% /1.205Ki, 0/s, -Transferred:   	    2.382 MiB / 4.642 GiB, 0%, 14.910 KiB/s, ETA 3d18h37m
+Errors:                 1 (retrying may help)
+Transferred:           93 / 10105, 1%
+Elapsed time:       1m1.5s
+Transferring:
+ *             lab/policies/active_controls.json:  0% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:100% /3.967Ki, 0/s, -
+ *       lab/policies/active_lab_threat_model.md:100% /4.071Ki, 0/s, -
+ *       lab/policies/active_testing_policy.json:100% /1.205Ki, 1.204Ki/s, 0sTransferred:   	    2.383 MiB / 4.642 GiB, 0%, 14.596 KiB/s, ETA 3d20h34m
+Errors:                 1 (retrying may help)
+Transferred:           93 / 10105, 1%
+Elapsed time:       1m2.0s
+Transferring:
+ *             lab/policies/active_controls.json:100% /641, 0/s, -
+ *     lab/policies/active_lab_threat_model.json:100% /3.967Ki, 0/s, -
+ *       lab/policies/active_lab_threat_model.md:100% /4.071Ki, 0/s, -
+ *       lab/policies/active_testing_policy.json:100% /1.205Ki, 1.204Ki/s, 0sTransferred:   	    2.383 MiB / 4.642 GiB, 0%, 14.596 KiB/s, ETA 3d20h35m
+Errors:                 1 (retrying may help)
+Transferred:           97 / 10109, 1%
+Elapsed time:       1m2.5s
+Transferring:
+ *         lab/policies/active_testing_policy.md:  0% /1.118Ki, 0/s, -
+ *      lab/policies/bounded_fuzzing_policy.json:  0% /2.057Ki, 0/s, -
+ *        lab/policies/bounded_fuzzing_policy.md:  0% /372, 0/s, -
+ *              lab/policies/execution_lock.json:  0% /1.160Ki, 0/s, -Transferred:   	    2.383 MiB / 4.642 GiB, 0%, 14.596 KiB/s, ETA 3d20h35m
+Errors:                 1 (retrying may help)
+Transferred:           97 / 10109, 1%
+Elapsed time:       1m3.0s
+Transferring:
+ *         lab/policies/active_testing_policy.md:  0% /1.118Ki, 0/s, -
+ *      lab/policies/bounded_fuzzing_policy.json:  0% /2.057Ki, 0/s, -
+ *        lab/policies/bounded_fuzzing_policy.md:100% /372, 0/s, -
+ *              lab/policies/execution_lock.json:  0% /1.160Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 13.706 KiB/s, ETA 4d2h35m
+Errors:                 1 (retrying may help)
+Transferred:           97 / 10109, 1%
+Elapsed time:       1m3.5s
+Transferring:
+ *         lab/policies/active_testing_policy.md:100% /1.118Ki, 1.117Ki/s, 0s
+ *      lab/policies/bounded_fuzzing_policy.json:100% /2.057Ki, 0/s, -
+ *        lab/policies/bounded_fuzzing_policy.md:100% /372, 371/s, 0s
+ *              lab/policies/execution_lock.json:100% /1.160Ki, 1.159Ki/s, 0sTransferred:   	    2.388 MiB / 4.642 GiB, 0%, 13.706 KiB/s, ETA 4d2h35m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m4.0s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 13.120 KiB/s, ETA 4d7h
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m4.5s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 13.120 KiB/s, ETA 4d7h
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m5.0s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 12.300 KiB/s, ETA 4d13h52m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m5.5s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 12.300 KiB/s, ETA 4d13h52m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m6.0s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 11.531 KiB/s, ETA 4d21h11m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m6.5s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 10.811 KiB/s, ETA 5d5h14s
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m7.0s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.388 MiB / 4.642 GiB, 0%, 10.811 KiB/s, ETA 5d5h14s
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m7.5s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.394 MiB / 4.642 GiB, 0%, 10.541 KiB/s, ETA 5d8h11m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m8.0s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:100% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.394 MiB / 4.642 GiB, 0%, 10.541 KiB/s, ETA 5d8h11m
+Errors:                 1 (retrying may help)
+Transferred:          101 / 10113, 1%
+Elapsed time:       1m8.5s
+Transferring:
+ *         glasseye-venv/share/man/man1/isympy.1:100% /6.503Ki, 0/s, -
+ *                      .github/workflows/ci.yml:  0% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 10.541 KiB/s, ETA 5d8h11m
+Errors:                 1 (retrying may help)
+Transferred:          102 / 10114, 1%
+Elapsed time:       1m9.0s
+Transferring:
+ *                      .github/workflows/ci.yml:100% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 10.073 KiB/s, ETA 5d14h9m
+Errors:                 1 (retrying may help)
+Transferred:          102 / 10114, 1%
+Elapsed time:       1m9.5s
+Transferring:
+ *                      .github/workflows/ci.yml:100% /3.049Ki, 0/s, -
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 10.073 KiB/s, ETA 5d14h9m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m10.0s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 9.443 KiB/s, ETA 5d23h6m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m10.5s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 9.443 KiB/s, ETA 5d23h6m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m11.0s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 8.854 KiB/s, ETA 6d8h38m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m11.5s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.397 MiB / 4.642 GiB, 0%, 8.854 KiB/s, ETA 6d8h38m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m12.0s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:  0% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.403 MiB / 4.642 GiB, 0%, 8.300 KiB/s, ETA 6d18h48m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m12.5s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:100% /6.503Ki, 0/s, -
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.403 MiB / 4.642 GiB, 0%, 8.300 KiB/s, ETA 6d18h48m
+Errors:                 1 (retrying may help)
+Transferred:          103 / 10115, 1%
+Elapsed time:      1m13.0s
+Transferring:
+ *                  venv/share/man/man1/isympy.1:100% /6.503Ki, 739/s, 0s
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -Transferred:   	    2.403 MiB / 4.642 GiB, 0%, 8.188 KiB/s, ETA 6d21h3m
+Errors:                 1 (retrying may help)
+Transferred:          104 / 10116, 1%
+Elapsed time:      1m13.5s
+Transferring:
+ *                             venv/bin/activate:  0% /2.117Ki, 0/s, -
+ *                         venv/bin/activate.csh:  0% /918, 0/s, -
+ *                        venv/bin/activate.fish:  0% /2.138Ki, 0/s, -
+ *                         venv/bin/Activate.ps1:  0% /8.819Ki, 0/s, -Transferred:   	    2.417 MiB / 4.642 GiB, 0%, 8.188 KiB/s, ETA 6d21h3m
+Errors:                 1 (retrying may help)
+Transferred:          104 / 10116, 1%
+Elapsed time:      1m14.0s
+Transferring:
+ *                             venv/bin/activate:100% /2.117Ki, 216/s, 0s
+ *                         venv/bin/activate.csh:100% /918, 183/s, 0s
+ *                        venv/bin/activate.fish:100% /2.138Ki, 0/s, -
+ *                         venv/bin/Activate.ps1:100% /8.819Ki, 0/s, -Transferred:   	    2.417 MiB / 4.642 GiB, 0%, 8.549 KiB/s, ETA 6d14h4m
+Errors:                 1 (retrying may help)
+Transferred:          108 / 10120, 1%
+Elapsed time:      1m14.5s
+Transferring:
+ *                               venv/bin/isympy:  0% /178, 0/s, -
+ *                                  venv/bin/pip:  0% /194, 0/s, -
+ *                                 venv/bin/pip3:  0% /194, 0/s, -
+ *                              venv/bin/pip3.13:  0% /194, 0/s, -Transferred:   	    2.417 MiB / 4.642 GiB, 0%, 8.015 KiB/s, ETA 1w36m40s
+Errors:                 1 (retrying may help)
+Transferred:          108 / 10120, 1%
+Elapsed time:      1m15.0s
+Transferring:
+ *                               venv/bin/isympy:  0% /178, 0/s, -
+ *                                  venv/bin/pip:  0% /194, 0/s, -
+ *                                 venv/bin/pip3:  0% /194, 0/s, -
+ *                              venv/bin/pip3.13:  0% /194, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 8.015 KiB/s, ETA 1w36m40s
+Errors:                 1 (retrying may help)
+Transferred:          108 / 10120, 1%
+Elapsed time:      1m15.5s
+Transferring:
+ *                               venv/bin/isympy:100% /178, 177/s, 0s
+ *                                  venv/bin/pip:100% /194, 193/s, 0s
+ *                                 venv/bin/pip3:100% /194, 193/s, 0s
+ *                              venv/bin/pip3.13:100% /194, 193/s, 0sTransferred:   	    2.418 MiB / 4.642 GiB, 0%, 7.560 KiB/s, ETA 1w10h44m
+Errors:                 1 (retrying may help)
+Transferred:          110 / 10122, 1%
+Elapsed time:      1m16.0s
+Transferring:
+ *                                 venv/bin/pip3:100% /194, 193/s, 0s
+ *                              venv/bin/pip3.13:100% /194, 193/s, 0s
+ *                               venv/bin/proton:  0% /194, 0/s, -
+ *                        venv/bin/proton-viewer:  0% /194, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 7.560 KiB/s, ETA 1w10h45m
+Errors:                 1 (retrying may help)
+Transferred:          112 / 10124, 1%
+Elapsed time:      1m16.5s
+Transferring:
+ *                               venv/bin/proton:  0% /194, 0/s, -
+ *                        venv/bin/proton-viewer:  0% /194, 0/s, -
+ *                           venv/bin/pygmentize:  0% /188, 0/s, -
+ *                                 venv/bin/tqdm:  0% /180, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 7.123 KiB/s, ETA 1w21h43m
+Errors:                 1 (retrying may help)
+Transferred:          112 / 10124, 1%
+Elapsed time:      1m17.0s
+Transferring:
+ *                               venv/bin/proton:100% /194, 193/s, 0s
+ *                        venv/bin/proton-viewer:100% /194, 193/s, 0s
+ *                           venv/bin/pygmentize:100% /188, 0/s, -
+ *                                 venv/bin/tqdm:  0% /180, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 7.123 KiB/s, ETA 1w21h43m
+Errors:                 1 (retrying may help)
+Transferred:          114 / 10126, 1%
+Elapsed time:      1m17.5s
+Transferring:
+ *                           venv/bin/pygmentize:100% /188, 187/s, 0s
+ *                                 venv/bin/tqdm:100% /180, 179/s, 0s
+ *                    glasseye-venv/bin/activate:  0% /2.152Ki, 0/s, -
+ *                glasseye-venv/bin/activate.csh:  0% /945, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 7.123 KiB/s, ETA 1w21h43m
+Errors:                 1 (retrying may help)
+Transferred:          116 / 10128, 1%
+Elapsed time:      1m18.0s
+Transferring:
+ *                    glasseye-venv/bin/activate:  0% /2.152Ki, 0/s, -
+ *                glasseye-venv/bin/activate.csh:  0% /945, 0/s, -
+ *               glasseye-venv/bin/activate.fish:  0% /2.164Ki, 0/s, -
+ *                glasseye-venv/bin/Activate.ps1:  0% /8.819Ki, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 6.688 KiB/s, ETA 1w1d10h
+Errors:                 1 (retrying may help)
+Transferred:          116 / 10128, 1%
+Elapsed time:      1m18.5s
+Transferring:
+ *                    glasseye-venv/bin/activate:  0% /2.152Ki, 0/s, -
+ *                glasseye-venv/bin/activate.csh:  0% /945, 0/s, -
+ *               glasseye-venv/bin/activate.fish:  0% /2.164Ki, 0/s, -
+ *                glasseye-venv/bin/Activate.ps1:  0% /8.819Ki, 0/s, -Transferred:   	    2.418 MiB / 4.642 GiB, 0%, 6.688 KiB/s, ETA 1w1d10h
+Errors:                 1 (retrying may help)
+Transferred:          116 / 10128, 1%
+Elapsed time:      1m19.0s
+Transferring:
+ *                    glasseye-venv/bin/activate:  0% /2.152Ki, 0/s, -
+ *                glasseye-venv/bin/activate.csh:  0% /945, 0/s, -
+ *               glasseye-venv/bin/activate.fish:  0% /2.164Ki, 0/s, -
+ *                glasseye-venv/bin/Activate.ps1:  0% /8.819Ki, 0/s, -Transferred:   	    2.432 MiB / 4.642 GiB, 0%, 6.271 KiB/s, ETA 1w1d23h
+Errors:                 1 (retrying may help)
+Transferred:          116 / 10128, 1%
+Elapsed time:      1m19.5s
+Transferring:
+ *                    glasseye-venv/bin/activate:100% /2.152Ki, 1.076Ki/s, 0s
+ *                glasseye-venv/bin/activate.csh:100% /945, 0/s, -
+ *               glasseye-venv/bin/activate.fish:100% /2.164Ki, 0/s, -
+ *                glasseye-venv/bin/Activate.ps1:100% /8.819Ki, 0/s, -Transferred:   	    2.432 MiB / 4.642 GiB, 0%, 6.271 KiB/s, ETA 1w1d23h
+Errors:                 1 (retrying may help)
+Transferred:          120 / 10132, 1%
+Elapsed time:      1m20.0s
+Transferring:
+ *                glasseye-venv/bin/datasets-cli:  0% /211, 0/s, -
+ *                        glasseye-venv/bin/f2py:  0% /198, 0/s, -
+ *                     glasseye-venv/bin/fastapi:  0% /192, 0/s, -
+ *                   glasseye-venv/bin/get_gprof:  0% /2.433Ki, 0/s, -Transferred:   	    2.432 MiB / 4.642 GiB, 0%, 6.757 KiB/s, ETA 1w1d7h
+Errors:                 1 (retrying may help)
+Transferred:          120 / 10132, 1%
+Elapsed time:      1m20.5s
+Transferring:
+ *                glasseye-venv/bin/datasets-cli:  0% /211, 0/s, -
+ *                        glasseye-venv/bin/f2py:  0% /198, 0/s, -
+ *                     glasseye-venv/bin/fastapi:  0% /192, 0/s, -
+ *                   glasseye-venv/bin/get_gprof:  0% /2.433Ki, 0/s, -Transferred:   	    2.435 MiB / 4.642 GiB, 0%, 6.757 KiB/s, ETA 1w1d7h
+Errors:                 1 (retrying may help)
+Transferred:          120 / 10132, 1%
+Elapsed time:      1m21.0s
+Transferring:
+ *                glasseye-venv/bin/datasets-cli:100% /211, 210/s, 0s
+ *                        glasseye-venv/bin/f2py:100% /198, 197/s, 0s
+ *                     glasseye-venv/bin/fastapi:100% /192, 191/s, 0s
+ *                   glasseye-venv/bin/get_gprof:100% /2.433Ki, 2.432Ki/s, 0sTransferred:   	    2.435 MiB / 4.642 GiB, 0%, 6.523 KiB/s, ETA 1w1d15h
+Errors:                 1 (retrying may help)
+Transferred:          123 / 10135, 1%
+Elapsed time:      1m21.5s
+Transferring:
+ *                   glasseye-venv/bin/get_gprof:100% /2.433Ki, 2.432Ki/s, 0s
+ *                glasseye-venv/bin/get_objgraph:  0% /1.646Ki, 0/s, -
+ *                    glasseye-venv/bin/glasseye:  0% /198, 0/s, -
+ *                          glasseye-venv/bin/hf:  0% /203, 0/s, -Transferred:   	    2.435 MiB / 4.642 GiB, 0%, 6.523 KiB/s, ETA 1w1d15h
+Errors:                 1 (retrying may help)
+Transferred:          124 / 10136, 1%
+Elapsed time:      1m22.0s
+Transferring:
+ *                glasseye-venv/bin/get_objgraph:  0% /1.646Ki, 0/s, -
+ *                    glasseye-venv/bin/glasseye:  0% /198, 0/s, -
+ *                          glasseye-venv/bin/hf:  0% /203, 0/s, -
+ *                       glasseye-venv/bin/httpx:  0% /186, 0/s, -Transferred:   	    2.437 MiB / 4.642 GiB, 0%, 6.116 KiB/s, ETA 1w2d4h
+Errors:                 1 (retrying may help)
+Transferred:          124 / 10136, 1%
+Elapsed time:      1m22.5s
+Transferring:
+ *                glasseye-venv/bin/get_objgraph:100% /1.646Ki, 1.645Ki/s, 0s
+ *                    glasseye-venv/bin/glasseye:100% /198, 0/s, -
+ *                          glasseye-venv/bin/hf:100% /203, 202/s, 0s
+ *                       glasseye-venv/bin/httpx:  0% /186, 0/s, -Transferred:   	    2.437 MiB / 4.642 GiB, 0%, 6.116 KiB/s, ETA 1w2d4h
+Errors:                 1 (retrying may help)
+Transferred:          126 / 10138, 1%
+Elapsed time:      1m23.0s
+Transferring:
+ *                          glasseye-venv/bin/hf:100% /203, 202/s, 0s
+ *                       glasseye-venv/bin/httpx:100% /186, 185/s, 0s
+ *             glasseye-venv/bin/huggingface-cli:  0% /215, 0/s, -
+ *                      glasseye-venv/bin/isympy:  0% /187, 0/s, -Transferred:   	    2.437 MiB / 4.642 GiB, 0%, 5.872 KiB/s, ETA 1w2d14h
+Errors:                 1 (retrying may help)
+Transferred:          128 / 10140, 1%
+Elapsed time:      1m23.5s
+Transferring:
+ *             glasseye-venv/bin/huggingface-cli:  0% /215, 0/s, -
+ *                      glasseye-venv/bin/isympy:  0% /187, 0/s, -
+ *                 glasseye-venv/bin/markdown-it:  0% /202, 0/s, -
+ *                  glasseye-venv/bin/normalizer:  0% /215, 0/s, -Transferred:   	    2.438 MiB / 4.642 GiB, 0%, 5.529 KiB/s, ETA 1w3d4h
+Errors:                 1 (retrying may help)
+Transferred:          128 / 10140, 1%
+Elapsed time:      1m24.0s
+Transferring:
+ *             glasseye-venv/bin/huggingface-cli:100% /215, 214/s, 0s
+ *                      glasseye-venv/bin/isympy:100% /187, 186/s, 0s
+ *                 glasseye-venv/bin/markdown-it:  0% /202, 0/s, -
+ *                  glasseye-venv/bin/normalizer:  0% /215, 0/s, -Transferred:   	    2.438 MiB / 4.642 GiB, 0%, 5.529 KiB/s, ETA 1w3d4h
+Errors:                 1 (retrying may help)
+Transferred:          129 / 10141, 1%
+Elapsed time:      1m24.5s
+Transferring:
+ *                      glasseye-venv/bin/isympy:100% /187, 186/s, 0s
+ *                 glasseye-venv/bin/markdown-it:100% /202, 0/s, -
+ *                  glasseye-venv/bin/normalizer:100% /215, 214/s, 0s
+ *                glasseye-venv/bin/numpy-config:  0% /198, 0/s, -Transferred:   	    2.438 MiB / 4.642 GiB, 0%, 5.529 KiB/s, ETA 1w3d4h
+Errors:                 1 (retrying may help)
+Transferred:          132 / 10144, 1%
+Elapsed time:      1m25.0s
+Transferring:
+ *                glasseye-venv/bin/numpy-config:  0% /198, 0/s, -
+ *                  glasseye-venv/bin/openmythos:  0% /196, 0/s, -
+ *                         glasseye-venv/bin/pip:  0% /203, 0/s, -
+ *                        glasseye-venv/bin/pip3:  0% /203, 0/s, -Transferred:   	    2.438 MiB / 4.642 GiB, 0%, 5.209 KiB/s, ETA 1w3d19h
+Errors:                 1 (retrying may help)
+Transferred:          132 / 10144, 1%
+Elapsed time:      1m25.5s
+Transferring:
+ *                glasseye-venv/bin/numpy-config:100% /198, 197/s, 0s
+ *                  glasseye-venv/bin/openmythos:100% /196, 0/s, -
+ *                         glasseye-venv/bin/pip:  0% /203, 0/s, -
+ *                        glasseye-venv/bin/pip3:  0% /203, 0/s, -Transferred:   	    2.439 MiB / 4.642 GiB, 0%, 4.933 KiB/s, ETA 1w4d9h
+Errors:                 1 (retrying may help)
+Transferred:          133 / 10145, 1%
+Elapsed time:      1m26.0s
+Transferring:
+ *                  glasseye-venv/bin/openmythos:100% /196, 195/s, 0s
+ *                         glasseye-venv/bin/pip:100% /203, 0/s, -
+ *                        glasseye-venv/bin/pip3:100% /203, 202/s, 0s
+ *                     glasseye-venv/bin/pip3.13:  0% /203, 0/s, -Transferred:   	    2.439 MiB / 4.643 GiB, 0%, 4.933 KiB/s, ETA 1w4d10h
+Errors:                 1 (retrying may help)
+Transferred:          136 / 10148, 1%
+Elapsed time:      1m26.5s
+Transferring:
+ *                     glasseye-venv/bin/pip3.13:  0% /203, 0/s, -
+ *                      glasseye-venv/bin/proton:  0% /203, 0/s, -
+ *               glasseye-venv/bin/proton-viewer:  0% /203, 0/s, -
+ *                  glasseye-venv/bin/pygmentize:  0% /197, 0/s, -Transferred:   	    2.439 MiB / 4.643 GiB, 0%, 4.649 KiB/s, ETA 1w5d2h
+Errors:                 1 (retrying may help)
+Transferred:          136 / 10148, 1%
+Elapsed time:      1m27.0s
+Transferring:
+ *                     glasseye-venv/bin/pip3.13:100% /203, 202/s, 0s
+ *                      glasseye-venv/bin/proton:100% /203, 0/s, -
+ *               glasseye-venv/bin/proton-viewer:  0% /203, 0/s, -
+ *                  glasseye-venv/bin/pygmentize:  0% /197, 0/s, -Transferred:   	    2.439 MiB / 4.643 GiB, 0%, 4.649 KiB/s, ETA 1w5d2h
+Errors:                 1 (retrying may help)
+Transferred:          137 / 10149, 1%
+Elapsed time:      1m27.5s
+Transferring:
+ *                      glasseye-venv/bin/proton:100% /203, 202/s, 0s
+ *               glasseye-venv/bin/proton-viewer:100% /203, 202/s, 0s
+ *                  glasseye-venv/bin/pygmentize:100% /197, 196/s, 0s
+ *                 glasseye-venv/bin/tiny-agents:  0% /213, 0/s, -Transferred:   	    2.439 MiB / 4.643 GiB, 0%, 4.383 KiB/s, ETA 1w5d20h
+Errors:                 1 (retrying may help)
+Transferred:          140 / 10152, 1%
+Elapsed time:      1m28.0s
+Transferring:
+ *                 glasseye-venv/bin/tiny-agents:  0% /213, 0/s, -
+ *                glasseye-venv/bin/torchfrtrace:  0% /223, 0/s, -
+ *                    glasseye-venv/bin/torchrun:  0% /202, 0/s, -
+ *                        glasseye-venv/bin/tqdm:  0% /189, 0/s, -Transferred:   	    2.440 MiB / 4.643 GiB, 0%, 4.383 KiB/s, ETA 1w5d20h
+Errors:                 1 (retrying may help)
+Transferred:          140 / 10152, 1%
+Elapsed time:      1m28.5s
+Transferring:
+ *                 glasseye-venv/bin/tiny-agents:100% /213, 0/s, -
+ *                glasseye-venv/bin/torchfrtrace:  0% /223, 0/s, -
+ *                    glasseye-venv/bin/torchrun:  0% /202, 0/s, -
+ *                        glasseye-venv/bin/tqdm:  0% /189, 0/s, -Transferred:   	    2.440 MiB / 4.643 GiB, 0%, 4.383 KiB/s, ETA 1w5d20h
+Errors:                 1 (retrying may help)
+Transferred:          140 / 10152, 1%
+Elapsed time:      1m29.0s
+Transferring:
+ *                 glasseye-venv/bin/tiny-agents:100% /213, 0/s, -
+ *                glasseye-venv/bin/torchfrtrace:100% /223, 222/s, 0s
+ *                    glasseye-venv/bin/torchrun:100% /202, 201/s, 0s
+ *                        glasseye-venv/bin/tqdm:100% /189, 188/s, 0sTransferred:   	    2.440 MiB / 4.643 GiB, 0%, 4.159 KiB/s, ETA 1w6d12h
+Errors:                 1 (retrying may help)
+Transferred:          144 / 10156, 1%
+Elapsed time:      1m29.5s
+Transferring:
+ *                glasseye-venv/bin/transformers:  0% /210, 0/s, -
+ *                       glasseye-venv/bin/typer:  0% /190, 0/s, -
+ *                      glasseye-venv/bin/undill:  0% /621, 0/s, -
+ *                     glasseye-venv/bin/uvicorn:  0% /193, 0/s, -Transferred:   	    2.441 MiB / 4.643 GiB, 0%, 4.159 KiB/s, ETA 1w6d12h
+Errors:                 1 (retrying may help)
+Transferred:          144 / 10156, 1%
+Elapsed time:      1m30.0s
+Transferring:
+ *                glasseye-venv/bin/transformers:100% /210, 0/s, -
+ *                       glasseye-venv/bin/typer:100% /190, 0/s, -
+ *                      glasseye-venv/bin/undill:  0% /621, 0/s, -
+ *                     glasseye-venv/bin/uvicorn:  0% /193, 0/s, -Transferred:   	    2.441 MiB / 4.643 GiB, 0%, 3.924 KiB/s, ETA 2w8h28m
+Errors:                 1 (retrying may help)
+Transferred:          144 / 10156, 1%
+Elapsed time:      1m30.5s
+Transferring:
+ *                glasseye-venv/bin/transformers:100% /210, 209/s, 0s
+ *                       glasseye-venv/bin/typer:100% /190, 189/s, 0s
+ *                      glasseye-venv/bin/undill:100% /621, 620/s, 0s
+ *                     glasseye-venv/bin/uvicorn:  0% /193, 0/s, -Transferred:   	    2.441 MiB / 4.644 GiB, 0%, 3.924 KiB/s, ETA 2w8h28m
+Errors:                 1 (retrying may help)
+Transferred:          147 / 10159, 1%
+Elapsed time:      1m31.0s
+Transferring:
+ *                     glasseye-venv/bin/uvicorn:100% /193, 0/s, -
+ *                       glasseye-venv/bin/wheel:  0% /196, 0/s, -
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.729 KiB/s, ETA 2w1d2h
+Errors:                 1 (retrying may help)
+Transferred:          148 / 10160, 1%
+Elapsed time:      1m31.5s
+Transferring:
+ *                       glasseye-venv/bin/wheel:100% /196, 0/s, -
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.507 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:          148 / 10160, 1%
+Elapsed time:      1m32.0s
+Transferring:
+ *                       glasseye-venv/bin/wheel:100% /196, 195/s, 0s
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.507 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m32.5s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:  0% /156.669Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.507 KiB/s, ETA 2w2d1h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m33.0s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:  0% /156.669Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.288 KiB/s, ETA 2w3d3h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m33.5s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:  0% /156.669Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.288 KiB/s, ETA 2w3d3h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m34.0s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:  0% /156.669Ki, 0/s, -Transferred:   	    2.442 MiB / 4.644 GiB, 0%, 3.082 KiB/s, ETA 2w4d6h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m34.5s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:  0% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:  0% /156.669Ki, 0/s, -Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 3.082 KiB/s, ETA 2w4d6h
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m35.0s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:100% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:100% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:100% /33.890Ki, 0/s, -
+ * venv/lib/python3.13/si…s/typing_extensions.py:100% /156.669Ki, 0/s, -Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 15.494 KiB/s, ETA 3d15h14m
+Errors:                 1 (retrying may help)
+Transferred:          149 / 10161, 1%
+Elapsed time:      1m35.5s
+Transferring:
+ * venv/lib/python3.13/si…stutils-precedence.pth:100% /151, 0/s, -
+ *   venv/lib/python3.13/site-packages/isympy.py:100% /10.957Ki, 0/s, -
+ *      venv/lib/python3.13/site-packages/six.py:100% /33.890Ki, 8.472Ki/s, 0s
+ * venv/lib/python3.13/si…s/typing_extensions.py:100% /156.669Ki, 52.223Ki/s, Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 15.494 KiB/s, ETA 3d15h14m
+Errors:                 1 (retrying may help)
+Transferred:          153 / 10165, 2%
+Elapsed time:      1m36.0s
+Transferring:
+ * venv/lib/python3.13/si…96.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….96.dist-info/METADATA:  0% /1.653Ki, 0/s, -
+ * venv/lib/python3.13/si….0.96.dist-info/RECORD:  0% /9.666Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 14.525 KiB/s, ETA 3d21h3m
+Errors:                 1 (retrying may help)
+Transferred:          153 / 10165, 2%
+Elapsed time:      1m36.5s
+Transferring:
+ * venv/lib/python3.13/si…96.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….96.dist-info/METADATA:  0% /1.653Ki, 0/s, -
+ * venv/lib/python3.13/si….0.96.dist-info/RECORD:  0% /9.666Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 14.525 KiB/s, ETA 3d21h3m
+Errors:                 1 (retrying may help)
+Transferred:          153 / 10165, 2%
+Elapsed time:      1m37.0s
+Transferring:
+ * venv/lib/python3.13/si…96.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….96.dist-info/METADATA:  0% /1.653Ki, 0/s, -
+ * venv/lib/python3.13/si….0.96.dist-info/RECORD:  0% /9.666Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.639 MiB / 4.644 GiB, 0%, 13.617 KiB/s, ETA 4d3h16m
+Errors:                 1 (retrying may help)
+Transferred:          153 / 10165, 2%
+Elapsed time:      1m37.5s
+Transferring:
+ * venv/lib/python3.13/si…96.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….96.dist-info/METADATA:  0% /1.653Ki, 0/s, -
+ * venv/lib/python3.13/si….0.96.dist-info/RECORD:  0% /9.666Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.650 MiB / 4.644 GiB, 0%, 13.475 KiB/s, ETA 4d4h19m
+Errors:                 1 (retrying may help)
+Transferred:          153 / 10165, 2%
+Elapsed time:      1m38.0s
+Transferring:
+ * venv/lib/python3.13/si…96.dist-info/INSTALLER:100% /4, 2/s, 0s
+ * venv/lib/python3.13/si….96.dist-info/METADATA:100% /1.653Ki, 846/s, 0s
+ * venv/lib/python3.13/si….0.96.dist-info/RECORD:100% /9.666Ki, 4.833Ki/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 3/s, 0sTransferred:   	    2.650 MiB / 4.644 GiB, 0%, 13.475 KiB/s, ETA 4d4h19m
+Errors:                 1 (retrying may help)
+Transferred:          157 / 10169, 2%
+Elapsed time:      1m38.5s
+Transferring:
+ * venv/lib/python3.13/si…3.0.96.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:  0% /819, 0/s, -Transferred:   	    2.650 MiB / 4.644 GiB, 0%, 12.632 KiB/s, ETA 4d11h34s
+Errors:                 1 (retrying may help)
+Transferred:          157 / 10169, 2%
+Elapsed time:      1m39.0s
+Transferring:
+ * venv/lib/python3.13/si…3.0.96.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:  0% /819, 0/s, -Transferred:   	    2.650 MiB / 4.644 GiB, 0%, 12.632 KiB/s, ETA 4d11h34s
+Errors:                 1 (retrying may help)
+Transferred:          157 / 10169, 2%
+Elapsed time:      1m39.5s
+Transferring:
+ * venv/lib/python3.13/si…3.0.96.dist-info/WHEEL:100% /144, 143/s, 0s
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:  0% /819, 0/s, -Transferred:   	    2.650 MiB / 4.644 GiB, 0%, 11.852 KiB/s, ETA 4d18h3m
+Errors:                 1 (retrying may help)
+Transferred:          157 / 10169, 2%
+Elapsed time:      1m40.0s
+Transferring:
+ * venv/lib/python3.13/si…3.0.96.dist-info/WHEEL:100% /144, 143/s, 0s
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:  0% /819, 0/s, -Transferred:   	    2.650 MiB / 4.644 GiB, 0%, 11.852 KiB/s, ETA 4d18h3m
+Errors:                 1 (retrying may help)
+Transferred:          158 / 10170, 2%
+Elapsed time:      1m40.5s
+Transferring:
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:  0% /819, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.651 MiB / 4.644 GiB, 0%, 11.852 KiB/s, ETA 4d18h3m
+Errors:                 1 (retrying may help)
+Transferred:          158 / 10170, 2%
+Elapsed time:      1m41.0s
+Transferring:
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:  0% /1.652Ki, 0/s, -
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:100% /819, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 0/s, -Transferred:   	    2.652 MiB / 4.644 GiB, 0%, 11.161 KiB/s, ETA 5d1h6m
+Errors:                 1 (retrying may help)
+Transferred:          158 / 10170, 2%
+Elapsed time:      1m41.5s
+Transferring:
+ * venv/lib/python3.13/si….6.dist-info/INSTALLER:100% /4, 1/s, 0s
+ * venv/lib/python3.13/si…1.6.dist-info/METADATA:100% /1.652Ki, 563/s, 0s
+ * venv/lib/python3.13/si…5.1.6.dist-info/RECORD:100% /819, 273/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0sTransferred:   	    2.652 MiB / 4.644 GiB, 0%, 11.161 KiB/s, ETA 5d1h6m
+Errors:                 1 (retrying may help)
+Transferred:          162 / 10174, 2%
+Elapsed time:      1m42.0s
+Transferring:
+ * venv/lib/python3.13/si…15.1.6.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:  0% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:  0% /2.232Ki, 0/s, -Transferred:   	    2.652 MiB / 4.644 GiB, 0%, 10.567 KiB/s, ETA 5d7h55m
+Errors:                 1 (retrying may help)
+Transferred:          162 / 10174, 2%
+Elapsed time:      1m42.5s
+Transferring:
+ * venv/lib/python3.13/si…15.1.6.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:  0% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:  0% /2.232Ki, 0/s, -Transferred:   	    2.652 MiB / 4.644 GiB, 0%, 10.567 KiB/s, ETA 5d7h55m
+Errors:                 1 (retrying may help)
+Transferred:          162 / 10174, 2%
+Elapsed time:      1m43.0s
+Transferring:
+ * venv/lib/python3.13/si…15.1.6.dist-info/WHEEL:100% /144, 0/s, -
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:  0% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:  0% /2.232Ki, 0/s, -Transferred:   	    2.652 MiB / 4.644 GiB, 0%, 9.915 KiB/s, ETA 5d16h19m
+Errors:                 1 (retrying may help)
+Transferred:          163 / 10175, 2%
+Elapsed time:      1m43.5s
+Transferring:
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:  0% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:  0% /2.232Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.652 MiB / 4.644 GiB, 0%, 9.296 KiB/s, ETA 6d1h25m
+Errors:                 1 (retrying may help)
+Transferred:          163 / 10175, 2%
+Elapsed time:      1m44.0s
+Transferring:
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:  0% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:  0% /2.232Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.656 MiB / 4.644 GiB, 0%, 9.296 KiB/s, ETA 6d1h25m
+Errors:                 1 (retrying may help)
+Transferred:          163 / 10175, 2%
+Elapsed time:      1m44.5s
+Transferring:
+ * venv/lib/python3.13/si…35.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si….35.dist-info/METADATA:100% /1.663Ki, 0/s, -
+ * venv/lib/python3.13/si….0.35.dist-info/RECORD:100% /2.232Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0sTransferred:   	    2.656 MiB / 4.644 GiB, 0%, 9.296 KiB/s, ETA 6d1h25m
+Errors:                 1 (retrying may help)
+Transferred:          167 / 10179, 2%
+Elapsed time:      1m45.0s
+Transferring:
+ * venv/lib/python3.13/si…4.0.35.dist-info/WHEEL:  0% /109, 0/s, -
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:  0% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -Transferred:   	    2.656 MiB / 4.644 GiB, 0%, 8.959 KiB/s, ETA 6d6h53m
+Errors:                 1 (retrying may help)
+Transferred:          167 / 10179, 2%
+Elapsed time:      1m45.5s
+Transferring:
+ * venv/lib/python3.13/si…4.0.35.dist-info/WHEEL:  0% /109, 0/s, -
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:  0% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -Transferred:   	    2.656 MiB / 4.644 GiB, 0%, 8.959 KiB/s, ETA 6d6h53m
+Errors:                 1 (retrying may help)
+Transferred:          167 / 10179, 2%
+Elapsed time:      1m46.0s
+Transferring:
+ * venv/lib/python3.13/si…4.0.35.dist-info/WHEEL:100% /109, 0/s, -
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:  0% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -Transferred:   	    2.656 MiB / 4.644 GiB, 0%, 8.405 KiB/s, ETA 6d16h49m
+Errors:                 1 (retrying may help)
+Transferred:          168 / 10180, 2%
+Elapsed time:      1m46.5s
+Transferring:
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:  0% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -
+ * venv/lib/python3.13/si…0.8.0.dist-info/RECORD:  0% /755, 0/s, -Transferred:   	    2.656 MiB / 4.644 GiB, 0%, 7.880 KiB/s, ETA 1w3h32m
+Errors:                 1 (retrying may help)
+Transferred:          168 / 10180, 2%
+Elapsed time:      1m47.0s
+Transferring:
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:  0% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -
+ * venv/lib/python3.13/si…0.8.0.dist-info/RECORD:  0% /755, 0/s, -Transferred:   	    2.658 MiB / 4.644 GiB, 0%, 7.880 KiB/s, ETA 1w3h32m
+Errors:                 1 (retrying may help)
+Transferred:          168 / 10180, 2%
+Elapsed time:      1m47.5s
+Transferring:
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:100% /1.369Ki, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -
+ * venv/lib/python3.13/si…0.8.0.dist-info/RECORD:  0% /755, 0/s, -Transferred:   	    2.658 MiB / 4.644 GiB, 0%, 7.880 KiB/s, ETA 1w3h32m
+Errors:                 1 (retrying may help)
+Transferred:          168 / 10180, 2%
+Elapsed time:      1m48.0s
+Transferring:
+ * venv/lib/python3.13/si…ages/_yaml/__init__.py:100% /1.369Ki, 467/s, 0s
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -
+ * venv/lib/python3.13/si…0.8.0.dist-info/RECORD:  0% /755, 0/s, -Transferred:   	    2.658 MiB / 4.644 GiB, 0%, 7.473 KiB/s, ETA 1w12h53m
+Errors:                 1 (retrying may help)
+Transferred:          169 / 10181, 2%
+Elapsed time:      1m48.5s
+Transferring:
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:  0% /12.345Ki, 0/s, -
+ * venv/lib/python3.13/si…0.8.0.dist-info/RECORD:100% /755, 377/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /18, 0/s, -Transferred:   	    2.670 MiB / 4.644 GiB, 0%, 7.473 KiB/s, ETA 1w12h53m
+Errors:                 1 (retrying may help)
+Transferred:          170 / 10182, 2%
+Elapsed time:      1m49.0s
+Transferring:
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:100% /4, 1/s, 0s
+ * venv/lib/python3.13/si…8.0.dist-info/METADATA:100% /12.345Ki, 3.086Ki/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /18, 0/s, -
+ * venv/lib/python3.13/si…-0.8.0.dist-info/WHEEL:  0% /108, 0/s, -Transferred:   	    2.670 MiB / 4.644 GiB, 0%, 7.824 KiB/s, ETA 1w4h46m
+Errors:                 1 (retrying may help)
+Transferred:          172 / 10184, 2%
+Elapsed time:      1m49.5s
+Transferring:
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /18, 0/s, -
+ * venv/lib/python3.13/si…-0.8.0.dist-info/WHEEL:  0% /108, 0/s, -
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:  0% /1.501Ki, 0/s, -Transferred:   	    2.670 MiB / 4.644 GiB, 0%, 7.824 KiB/s, ETA 1w4h46m
+Errors:                 1 (retrying may help)
+Transferred:          172 / 10184, 2%
+Elapsed time:      1m50.0s
+Transferring:
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /18, 0/s, -
+ * venv/lib/python3.13/si…-0.8.0.dist-info/WHEEL:100% /108, 107/s, 0s
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:  0% /1.501Ki, 0/s, -Transferred:   	    2.670 MiB / 4.644 GiB, 0%, 7.343 KiB/s, ETA 1w16h6m
+Errors:                 1 (retrying may help)
+Transferred:          174 / 10186, 2%
+Elapsed time:      1m50.5s
+Transferring:
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:  0% /1.501Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.dist-info/METADATA:  0% /8.428Ki, 0/s, -
+ * venv/lib/python3.13/si…1.3.0.dist-info/RECORD:  0% /12.389Ki, 0/s, -Transferred:   	    2.670 MiB / 4.644 GiB, 0%, 6.884 KiB/s, ETA 1w1d4h
+Errors:                 1 (retrying may help)
+Transferred:          174 / 10186, 2%
+Elapsed time:      1m51.0s
+Transferring:
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:  0% /1.501Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.dist-info/METADATA:  0% /8.428Ki, 0/s, -
+ * venv/lib/python3.13/si…1.3.0.dist-info/RECORD:  0% /12.389Ki, 0/s, -Transferred:   	    2.691 MiB / 4.644 GiB, 0%, 6.884 KiB/s, ETA 1w1d4h
+Errors:                 1 (retrying may help)
+Transferred:          174 / 10186, 2%
+Elapsed time:      1m51.5s
+Transferring:
+ * venv/lib/python3.13/si….0.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:  0% /1.501Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.dist-info/METADATA:100% /8.428Ki, 8.427Ki/s, 0s
+ * venv/lib/python3.13/si…1.3.0.dist-info/RECORD:100% /12.389Ki, 12.388Ki/s, 0Transferred:   	    2.692 MiB / 4.644 GiB, 0%, 6.884 KiB/s, ETA 1w1d4h
+Errors:                 1 (retrying may help)
+Transferred:          176 / 10188, 2%
+Elapsed time:      1m52.0s
+Transferring:
+ * venv/lib/python3.13/si….3.0.dist-info/LICENSE:100% /1.501Ki, 0/s, -
+ * venv/lib/python3.13/si…1.3.0.dist-info/RECORD:100% /12.389Ki, 12.388Ki/s, 0
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -
+ * venv/lib/python3.13/si…-1.3.0.dist-info/WHEEL:  0% /92, 0/s, -Transferred:   	    2.692 MiB / 4.644 GiB, 0%, 7.849 KiB/s, ETA 1w4h15m
+Errors:                 1 (retrying may help)
+Transferred:          178 / 10190, 2%
+Elapsed time:      1m52.5s
+Transferring:
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -
+ * venv/lib/python3.13/si…-1.3.0.dist-info/WHEEL:  0% /92, 0/s, -
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:  0% /1.674Ki, 0/s, -Transferred:   	    2.692 MiB / 4.644 GiB, 0%, 7.364 KiB/s, ETA 1w15h35m
+Errors:                 1 (retrying may help)
+Transferred:          178 / 10190, 2%
+Elapsed time:      1m53.0s
+Transferring:
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0s
+ * venv/lib/python3.13/si…-1.3.0.dist-info/WHEEL:100% /92, 91/s, 0s
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:  0% /1.674Ki, 0/s, -Transferred:   	    2.692 MiB / 4.644 GiB, 0%, 7.364 KiB/s, ETA 1w15h35m
+Errors:                 1 (retrying may help)
+Transferred:          179 / 10191, 2%
+Elapsed time:      1m53.5s
+Transferring:
+ * venv/lib/python3.13/si…-1.3.0.dist-info/WHEEL:100% /92, 91/s, 0s
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:  0% /1.674Ki, 0/s, -
+ * venv/lib/python3.13/si….0.88.dist-info/RECORD:  0% /745, 0/s, -Transferred:   	    2.692 MiB / 4.644 GiB, 0%, 6.903 KiB/s, ETA 1w1d3h
+Errors:                 1 (retrying may help)
+Transferred:          180 / 10192, 2%
+Elapsed time:      1m54.0s
+Transferring:
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:  0% /1.674Ki, 0/s, -
+ * venv/lib/python3.13/si….0.88.dist-info/RECORD:  0% /745, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.695 MiB / 4.644 GiB, 0%, 6.903 KiB/s, ETA 1w1d3h
+Errors:                 1 (retrying may help)
+Transferred:          180 / 10192, 2%
+Elapsed time:      1m54.5s
+Transferring:
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:100% /1.674Ki, 0/s, -
+ * venv/lib/python3.13/si….0.88.dist-info/RECORD:100% /745, 744/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    2.695 MiB / 4.644 GiB, 0%, 6.623 KiB/s, ETA 1w1d12h
+Errors:                 1 (retrying may help)
+Transferred:          180 / 10192, 2%
+Elapsed time:      1m55.0s
+Transferring:
+ * venv/lib/python3.13/si…88.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si….88.dist-info/METADATA:100% /1.674Ki, 0/s, -
+ * venv/lib/python3.13/si….0.88.dist-info/RECORD:100% /745, 744/s, 0s
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0sTransferred:   	    2.695 MiB / 4.644 GiB, 0%, 6.623 KiB/s, ETA 1w1d12h
+Errors:                 1 (retrying may help)
+Transferred:          184 / 10196, 2%
+Elapsed time:      1m55.5s
+Transferring:
+ * venv/lib/python3.13/si…3.0.88.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/__init__.py:  0% /8.560Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:  0% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_fp.py:  0% /6.418Ki, 0/s, -Transferred:   	    2.695 MiB / 4.644 GiB, 0%, 6.218 KiB/s, ETA 1w2d1h
+Errors:                 1 (retrying may help)
+Transferred:          184 / 10196, 2%
+Elapsed time:      1m56.0s
+Transferring:
+ * venv/lib/python3.13/si…3.0.88.dist-info/WHEEL:100% /144, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/__init__.py:  0% /8.560Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:  0% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_fp.py:  0% /6.418Ki, 0/s, -Transferred:   	    2.695 MiB / 4.644 GiB, 0%, 6.218 KiB/s, ETA 1w2d1h
+Errors:                 1 (retrying may help)
+Transferred:          184 / 10196, 2%
+Elapsed time:      1m56.5s
+Transferring:
+ * venv/lib/python3.13/si…3.0.88.dist-info/WHEEL:100% /144, 143/s, 0s
+ * venv/lib/python3.13/si…ges/mpmath/__init__.py:  0% /8.560Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:  0% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_fp.py:  0% /6.418Ki, 0/s, -Transferred:   	    2.703 MiB / 4.644 GiB, 0%, 6.364 KiB/s, ETA 1w1d20h
+Errors:                 1 (retrying may help)
+Transferred:          185 / 10197, 2%
+Elapsed time:      1m57.0s
+Transferring:
+ * venv/lib/python3.13/si…ges/mpmath/__init__.py:100% /8.560Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:  0% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_fp.py:  0% /6.418Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_iv.py:  0% /16.808Ki, 0/s, -Transferred:   	    2.709 MiB / 4.644 GiB, 0%, 6.364 KiB/s, ETA 1w1d20h
+Errors:                 1 (retrying may help)
+Transferred:          186 / 10198, 2%
+Elapsed time:      1m57.5s
+Transferring:
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:  0% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_fp.py:100% /6.418Ki, 3.209Ki/s, 0s
+ * venv/lib/python3.13/si…kages/mpmath/ctx_iv.py:  0% /16.808Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_mp.py:  0% /48.293Ki, 0/s, -Transferred:   	    2.741 MiB / 4.644 GiB, 0%, 8.394 KiB/s, ETA 6d17h4m
+Errors:                 1 (retrying may help)
+Transferred:          187 / 10199, 2%
+Elapsed time:      1m58.0s
+Transferring:
+ * venv/lib/python3.13/si…ges/mpmath/ctx_base.py:100% /15.610Ki, 0/s, -
+ * venv/lib/python3.13/si…kages/mpmath/ctx_iv.py:100% /16.808Ki, 16.807Ki/s, 0
+ * venv/lib/python3.13/si…kages/mpmath/ctx_mp.py:  0% /48.293Ki, 0/s, -
+ * venv/lib/python3.13/si…pmath/ctx_mp_python.py:  0% /36.929Ki, 0/s, -Transferred:   	    2.788 MiB / 4.645 GiB, 0%, 8.394 KiB/s, ETA 6d17h4m
+Errors:                 1 (retrying may help)
+Transferred:          189 / 10201, 2%
+Elapsed time:      1m58.5s
+Transferring:
+ * venv/lib/python3.13/si…kages/mpmath/ctx_mp.py:100% /48.293Ki, 48.290Ki/s, 0
+ * venv/lib/python3.13/si…pmath/ctx_mp_python.py:  0% /36.929Ki, 0/s, -
+ * venv/lib/python3.13/si…pmath/function_docs.py:  0% /276.867Ki, 0/s, -
+ * venv/lib/python3.13/si…math/identification.py:  0% /28.567Ki, 0/s, -Transferred:   	    3.095 MiB / 4.645 GiB, 0%, 8.394 KiB/s, ETA 6d17h3m
+Errors:                 1 (retrying may help)
+Transferred:          190 / 10202, 2%
+Elapsed time:      1m59.0s
+Transferring:
+ * venv/lib/python3.13/si…pmath/ctx_mp_python.py:100% /36.929Ki, 36.926Ki/s, 0
+ * venv/lib/python3.13/si…pmath/function_docs.py:100% /276.867Ki, 0/s, -
+ * venv/lib/python3.13/si…math/identification.py:  0% /28.567Ki, 0/s, -
+ * venv/lib/python3.13/si…ckages/mpmath/math2.py:  0% /18.126Ki, 0/s, -Transferred:   	    3.123 MiB / 4.645 GiB, 0%, 30.499 KiB/s, ETA 1d20h19m
+Errors:                 1 (retrying may help)
+Transferred:          191 / 10203, 2%
+Elapsed time:      1m59.5s
+Transferring:
+ * venv/lib/python3.13/si…pmath/function_docs.py:100% /276.867Ki, 276.857Ki/s,
+ * venv/lib/python3.13/si…math/identification.py:100% /28.567Ki, 28.565Ki/s, 0
+ * venv/lib/python3.13/si…ckages/mpmath/math2.py:  0% /18.126Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/mpmath/rational.py:  0% /5.836Ki, 0/s, -Transferred:   	    3.146 MiB / 4.645 GiB, 0%, 30.499 KiB/s, ETA 1d20h19m
+Errors:                 1 (retrying may help)
+Transferred:          193 / 10205, 2%
+Elapsed time:       2m0.0s
+Transferring:
+ * venv/lib/python3.13/si…ckages/mpmath/math2.py:100% /18.126Ki, 18.124Ki/s, 0
+ * venv/lib/python3.13/si…ges/mpmath/rational.py:100% /5.836Ki, 0/s, -
+ * venv/lib/python3.13/si…es/mpmath/usertools.py:  0% /2.958Ki, 0/s, -
+ * venv/lib/python3.13/si…pmath/visualization.py:  0% /10.378Ki, 0/s, -Transferred:   	    3.146 MiB / 4.645 GiB, 0%, 31.876 KiB/s, ETA 1d18h24m
+Errors:                 1 (retrying may help)
+Transferred:          193 / 10205, 2%
+Elapsed time:       2m0.5s
+Transferring:
+ * venv/lib/python3.13/si…ckages/mpmath/math2.py:100% /18.126Ki, 18.124Ki/s, 0
+ * venv/lib/python3.13/si…ges/mpmath/rational.py:100% /5.836Ki, 5.835Ki/s, 0s
+ * venv/lib/python3.13/si…es/mpmath/usertools.py:  0% /2.958Ki, 0/s, -
+ * venv/lib/python3.13/si…pmath/visualization.py:  0% /10.378Ki, 0/s, -Transferred:   	    3.159 MiB / 4.645 GiB, 0%, 30.718 KiB/s, ETA 1d20h38s
+Errors:                 1 (retrying may help)
+Transferred:          195 / 10207, 2%
+Elapsed time:       2m1.0s
+Transferring:
+ * venv/lib/python3.13/si…es/mpmath/usertools.py:100% /2.958Ki, 2.957Ki/s, 0s
+ * venv/lib/python3.13/si…pmath/visualization.py:100% /10.378Ki, 10.377Ki/s, 0
+ * venv/lib/python3.13/si….9.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.9.dist-info/METADATA:  0% /1.979Ki, 0/s, -Transferred:   	    3.159 MiB / 4.645 GiB, 0%, 30.718 KiB/s, ETA 1d20h42s
+Errors:                 1 (retrying may help)
+Transferred:          196 / 10208, 2%
+Elapsed time:       2m1.5s
+Transferring:
+ * venv/lib/python3.13/si…pmath/visualization.py:100% /10.378Ki, 10.377Ki/s, 0
+ * venv/lib/python3.13/si….9.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.9.dist-info/METADATA:  0% /1.979Ki, 0/s, -
+ * venv/lib/python3.13/si….28.9.dist-info/RECORD:  0% /5.549Ki, 0/s, -Transferred:   	    3.159 MiB / 4.645 GiB, 0%, 28.798 KiB/s, ETA 1d22h56m
+Errors:                 1 (retrying may help)
+Transferred:          197 / 10209, 2%
+Elapsed time:       2m2.0s
+Transferring:
+ * venv/lib/python3.13/si….9.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…8.9.dist-info/METADATA:  0% /1.979Ki, 0/s, -
+ * venv/lib/python3.13/si….28.9.dist-info/RECORD:  0% /5.549Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    3.166 MiB / 4.645 GiB, 0%, 28.798 KiB/s, ETA 1d22h56m
+Errors:                 1 (retrying may help)
+Transferred:          197 / 10209, 2%
+Elapsed time:       2m2.5s
+Transferring:
+ * venv/lib/python3.13/si….9.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…8.9.dist-info/METADATA:100% /1.979Ki, 0/s, -
+ * venv/lib/python3.13/si….28.9.dist-info/RECORD:100% /5.549Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    3.166 MiB / 4.645 GiB, 0%, 28.798 KiB/s, ETA 1d22h56m
+Errors:                 1 (retrying may help)
+Transferred:          197 / 10209, 2%
+Elapsed time:       2m3.0s
+Transferring:
+ * venv/lib/python3.13/si….9.dist-info/INSTALLER:100% /4, 2/s, 0s
+ * venv/lib/python3.13/si…8.9.dist-info/METADATA:100% /1.979Ki, 1012/s, 0s
+ * venv/lib/python3.13/si….28.9.dist-info/RECORD:100% /5.549Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0sTransferred:   	    3.166 MiB / 4.645 GiB, 0%, 27.469 KiB/s, ETA 2d1h13m
+Errors:                 1 (retrying may help)
+Transferred:          201 / 10213, 2%
+Elapsed time:       2m3.5s
+Transferring:
+ * venv/lib/python3.13/si…2.28.9.dist-info/WHEEL:  0% /109, 0/s, -
+ * venv/lib/python3.13/si….5.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…4.5.dist-info/METADATA:  0% /2.045Ki, 0/s, -
+ * venv/lib/python3.13/si…3.4.5.dist-info/RECORD:  0% /7.005Ki, 0/s, -Transferred:   	    3.166 MiB / 4.645 GiB, 0%, 25.759 KiB/s, ETA 2d4h29m
+Errors:                 1 (retrying may help)
+Transferred:          201 / 10213, 2%
+Elapsed time:       2m4.0s
+Transferring:
+ * venv/lib/python3.13/si…2.28.9.dist-info/WHEEL:100% /109, 0/s, -
+ * venv/lib/python3.13/si….5.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…4.5.dist-info/METADATA:  0% /2.045Ki, 0/s, -
+ * venv/lib/python3.13/si…3.4.5.dist-info/RECORD:  0% /7.005Ki, 0/s, -Transferred:   	    3.166 MiB / 4.645 GiB, 0%, 25.759 KiB/s, ETA 2d4h29m
+Errors:                 1 (retrying may help)
+Transferred:          202 / 10214, 2%
+Elapsed time:       2m4.5s
+Transferring:
+ * venv/lib/python3.13/si….5.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…4.5.dist-info/METADATA:  0% /2.045Ki, 0/s, -
+ * venv/lib/python3.13/si…3.4.5.dist-info/RECORD:  0% /7.005Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 25.759 KiB/s, ETA 2d4h29m
+Errors:                 1 (retrying may help)
+Transferred:          202 / 10214, 2%
+Elapsed time:       2m5.0s
+Transferring:
+ * venv/lib/python3.13/si….5.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…4.5.dist-info/METADATA:100% /2.045Ki, 0/s, -
+ * venv/lib/python3.13/si…3.4.5.dist-info/RECORD:100% /7.005Ki, 0/s, -
+ * venv/lib/python3.13/si…ist-info/top_level.txt:  0% /7, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 24.715 KiB/s, ETA 2d6h42m
+Errors:                 1 (retrying may help)
+Transferred:          205 / 10217, 2%
+Elapsed time:       2m5.5s
+Transferring:
+ * venv/lib/python3.13/si…ist-info/top_level.txt:100% /7, 6/s, 0s
+ * venv/lib/python3.13/si…-3.4.5.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:  0% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 24.715 KiB/s, ETA 2d6h42m
+Errors:                 1 (retrying may help)
+Transferred:          206 / 10218, 2%
+Elapsed time:       2m6.0s
+Transferring:
+ * venv/lib/python3.13/si…-3.4.5.dist-info/WHEEL:  0% /144, 0/s, -
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:  0% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:  0% /44, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 23.170 KiB/s, ETA 2d10h20m
+Errors:                 1 (retrying may help)
+Transferred:          206 / 10218, 2%
+Elapsed time:       2m6.5s
+Transferring:
+ * venv/lib/python3.13/si…-3.4.5.dist-info/WHEEL:100% /144, 143/s, 0s
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:  0% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:  0% /44, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 23.170 KiB/s, ETA 2d10h20m
+Errors:                 1 (retrying may help)
+Transferred:          207 / 10219, 2%
+Elapsed time:       2m7.0s
+Transferring:
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:  0% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:  0% /44, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.175 MiB / 4.645 GiB, 0%, 21.731 KiB/s, ETA 2d14h12m
+Errors:                 1 (retrying may help)
+Transferred:          207 / 10219, 2%
+Elapsed time:       2m7.5s
+Transferring:
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:  0% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:  0% /44, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.193 MiB / 4.645 GiB, 0%, 21.731 KiB/s, ETA 2d14h12m
+Errors:                 1 (retrying may help)
+Transferred:          207 / 10219, 2%
+Elapsed time:       2m8.0s
+Transferring:
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:100% /17.527Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:  0% /44, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.193 MiB / 4.645 GiB, 0%, 21.468 KiB/s, ETA 2d14h58m
+Errors:                 1 (retrying may help)
+Transferred:          207 / 10219, 2%
+Elapsed time:       2m8.5s
+Transferring:
+ * venv/lib/python3.13/si…cusparselt/LICENSE.txt:100% /17.527Ki, 5.842Ki/s, 0s
+ * venv/lib/python3.13/si…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…utils_hack/override.py:100% /44, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.199 MiB / 4.645 GiB, 0%, 21.468 KiB/s, ETA 2d14h58m
+Errors:                 1 (retrying may help)
+Transferred:          209 / 10221, 2%
+Elapsed time:       2m9.0s
+Transferring:
+ * venv/lib/python3.13/si…utils_hack/__init__.py:100% /6.597Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.256 MiB / 4.645 GiB, 0%, 20.541 KiB/s, ETA 2d17h48m
+Errors:                 1 (retrying may help)
+Transferred:          209 / 10221, 2%
+Elapsed time:       2m9.5s
+Transferring:
+ * venv/lib/python3.13/si…utils_hack/__init__.py:100% /6.597Ki, 1.648Ki/s, 0s
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -Transferred:   	    3.256 MiB / 4.645 GiB, 0%, 20.541 KiB/s, ETA 2d17h48m
+Errors:                 1 (retrying may help)
+Transferred:          211 / 10223, 2%
+Elapsed time:      2m10.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -Transferred:   	    3.312 MiB / 4.645 GiB, 0%, 22.875 KiB/s, ETA 2d11h6m
+Errors:                 1 (retrying may help)
+Transferred:          211 / 10223, 2%
+Elapsed time:      2m10.5s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -Transferred:   	    3.369 MiB / 4.645 GiB, 0%, 22.875 KiB/s, ETA 2d11h6m
+Errors:                 1 (retrying may help)
+Transferred:          212 / 10224, 2%
+Elapsed time:      2m11.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 28.937Ki/s, 0
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…6.2.dist-info/METADATA:  0% /3.460Ki, 0/s, -Transferred:   	    3.425 MiB / 4.645 GiB, 0%, 28.679 KiB/s, ETA 1d23h8m
+Errors:                 1 (retrying may help)
+Transferred:          212 / 10224, 2%
+Elapsed time:      2m11.5s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 28.937Ki/s, 0
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 0/s, -
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…6.2.dist-info/METADATA:  0% /3.460Ki, 0/s, -Transferred:   	    3.425 MiB / 4.645 GiB, 0%, 30.504 KiB/s, ETA 1d20h19m
+Errors:                 1 (retrying may help)
+Transferred:          213 / 10225, 2%
+Elapsed time:      2m12.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /57.873Ki, 28.936Ki/s, 0
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…6.2.dist-info/METADATA:  0% /3.460Ki, 0/s, -
+ * venv/lib/python3.13/si…-26.2.dist-info/RECORD:  0% /3.247Ki, 0/s, -Transferred:   	    3.432 MiB / 4.645 GiB, 0%, 30.504 KiB/s, ETA 1d20h19m
+Errors:                 1 (retrying may help)
+Transferred:          214 / 10226, 2%
+Elapsed time:      2m12.5s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…6.2.dist-info/METADATA:100% /3.460Ki, 0/s, -
+ * venv/lib/python3.13/si…-26.2.dist-info/RECORD:100% /3.247Ki, 0/s, -
+ * venv/lib/python3.13/si…g-26.2.dist-info/WHEEL:  0% /82, 0/s, -Transferred:   	    3.432 MiB / 4.645 GiB, 0%, 30.504 KiB/s, ETA 1d20h19m
+Errors:                 1 (retrying may help)
+Transferred:          215 / 10227, 2%
+Elapsed time:      2m13.0s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:100% /4, 1/s, 0s
+ * venv/lib/python3.13/si…-26.2.dist-info/RECORD:100% /3.247Ki, 3.246Ki/s, 0s
+ * venv/lib/python3.13/si…g-26.2.dist-info/WHEEL:  0% /82, 0/s, -
+ * venv/lib/python3.13/si…ckages/pip/__init__.py:  0% /355, 0/s, -Transferred:   	    3.432 MiB / 4.645 GiB, 0%, 29.017 KiB/s, ETA 1d22h35m
+Errors:                 1 (retrying may help)
+Transferred:          217 / 10229, 2%
+Elapsed time:      2m13.5s
+Transferring:
+ * venv/lib/python3.13/si…g-26.2.dist-info/WHEEL:100% /82, 81/s, 0s
+ * venv/lib/python3.13/si…ckages/pip/__init__.py:  0% /355, 0/s, -
+ * venv/lib/python3.13/si…ckages/pip/__main__.py:  0% /854, 0/s, -
+ * venv/lib/python3.13/si…/pip/__pip-runner__.py:  0% /1.416Ki, 0/s, -Transferred:   	    3.432 MiB / 4.645 GiB, 0%, 27.208 KiB/s, ETA 2d1h41m
+Errors:                 1 (retrying may help)
+Transferred:          218 / 10230, 2%
+Elapsed time:      2m14.0s
+Transferring:
+ * venv/lib/python3.13/si…ckages/pip/__init__.py:  0% /355, 0/s, -
+ * venv/lib/python3.13/si…ckages/pip/__main__.py:  0% /854, 0/s, -
+ * venv/lib/python3.13/si…/pip/__pip-runner__.py:  0% /1.416Ki, 0/s, -
+ * venv/lib/python3.13/si…-packages/pip/py.typed:  0% /286, 0/s, -Transferred:   	    3.434 MiB / 4.645 GiB, 0%, 27.208 KiB/s, ETA 2d1h41m
+Errors:                 1 (retrying may help)
+Transferred:          218 / 10230, 2%
+Elapsed time:      2m14.5s
+Transferring:
+ * venv/lib/python3.13/si…ckages/pip/__init__.py:100% /355, 0/s, -
+ * venv/lib/python3.13/si…ckages/pip/__main__.py:100% /854, 0/s, -
+ * venv/lib/python3.13/si…/pip/__pip-runner__.py:100% /1.416Ki, 0/s, -
+ * venv/lib/python3.13/si…-packages/pip/py.typed:  0% /286, 0/s, -Transferred:   	    3.435 MiB / 4.645 GiB, 0%, 27.208 KiB/s, ETA 2d1h41m
+Errors:                 1 (retrying may help)
+Transferred:          220 / 10232, 2%
+Elapsed time:      2m15.0s
+Transferring:
+ * venv/lib/python3.13/si…/pip/__pip-runner__.py:100% /1.416Ki, 0/s, -
+ * venv/lib/python3.13/si…-packages/pip/py.typed:100% /286, 285/s, 0s
+ * venv/lib/python3.13/si…_resources/__init__.py:  0% /123.275Ki, 0/s, -
+ * venv/lib/python3.13/si…esources/api_tests.txt:  0% /12.300Ki, 0/s, -Transferred:   	    3.435 MiB / 4.645 GiB, 0%, 25.688 KiB/s, ETA 2d4h37m
+Errors:                 1 (retrying may help)
+Transferred:          222 / 10234, 2%
+Elapsed time:      2m15.5s
+Transferring:
+ * venv/lib/python3.13/si…_resources/__init__.py:  0% /123.275Ki, 0/s, -
+ * venv/lib/python3.13/si…esources/api_tests.txt:  0% /12.300Ki, 0/s, -
+ * venv/lib/python3.13/si…pkg_resources/py.typed:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…-info/entry_points.txt:  0% /84, 0/s, -Transferred:   	    3.435 MiB / 4.645 GiB, 0%, 25.688 KiB/s, ETA 2d4h37m
+Errors:                 1 (retrying may help)
+Transferred:          222 / 10234, 2%
+Elapsed time:      2m16.0s
+Transferring:
+ * venv/lib/python3.13/si…_resources/__init__.py:  0% /123.275Ki, 0/s, -
+ * venv/lib/python3.13/si…esources/api_tests.txt:  0% /12.300Ki, 0/s, -
+ * venv/lib/python3.13/si…pkg_resources/py.typed:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…-info/entry_points.txt:  0% /84, 0/s, -Transferred:   	    3.567 MiB / 4.645 GiB, 0%, 24.082 KiB/s, ETA 2d8h8m
+Errors:                 1 (retrying may help)
+Transferred:          222 / 10234, 2%
+Elapsed time:      2m16.5s
+Transferring:
+ * venv/lib/python3.13/si…_resources/__init__.py:100% /123.275Ki, 0/s, -
+ * venv/lib/python3.13/si…esources/api_tests.txt:100% /12.300Ki, 0/s, -
+ * venv/lib/python3.13/si…pkg_resources/py.typed:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…-info/entry_points.txt:  0% /84, 0/s, -Transferred:   	    3.567 MiB / 4.645 GiB, 0%, 24.082 KiB/s, ETA 2d8h8m
+Errors:                 1 (retrying may help)
+Transferred:          224 / 10236, 2%
+Elapsed time:      2m17.0s
+Transferring:
+ * venv/lib/python3.13/si…_resources/__init__.py:100% /123.275Ki, 61.638Ki/s, 
+ * venv/lib/python3.13/si…-info/entry_points.txt:  0% /84, 0/s, -
+ * venv/lib/python3.13/si….1.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…0.1.dist-info/METADATA:  0% /4.565Ki, 0/s, -Transferred:   	    3.567 MiB / 4.645 GiB, 0%, 31.050 KiB/s, ETA 1d19h32m
+Errors:                 1 (retrying may help)
+Transferred:          225 / 10237, 2%
+Elapsed time:      2m17.5s
+Transferring:
+ * venv/lib/python3.13/si…-info/entry_points.txt:100% /84, 41/s, 0s
+ * venv/lib/python3.13/si….1.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…0.1.dist-info/METADATA:  0% /4.565Ki, 0/s, -
+ * venv/lib/python3.13/si…6.0.1.dist-info/RECORD:  0% /66.634Ki, 0/s, -Transferred:   	    3.637 MiB / 4.645 GiB, 0%, 33.564 KiB/s, ETA 1d16h16m
+Errors:                 1 (retrying may help)
+Transferred:          226 / 10238, 2%
+Elapsed time:      2m18.0s
+Transferring:
+ * venv/lib/python3.13/si….1.dist-info/INSTALLER:100% /4, 3/s, 0s
+ * venv/lib/python3.13/si…0.1.dist-info/METADATA:100% /4.565Ki, 4.564Ki/s, 0s
+ * venv/lib/python3.13/si…6.0.1.dist-info/RECORD:100% /66.634Ki, 0/s, -
+ * venv/lib/python3.13/si….1.dist-info/REQUESTED:  0% /0, 0/s, -Transferred:   	    3.637 MiB / 4.645 GiB, 0%, 33.564 KiB/s, ETA 1d16h16m
+Errors:                 1 (retrying may help)
+Transferred:          228 / 10240, 2%
+Elapsed time:      2m18.5s
+Transferring:
+ * venv/lib/python3.13/si…6.0.1.dist-info/RECORD:100% /66.634Ki, 66.630Ki/s, 0
+ * venv/lib/python3.13/si….1.dist-info/REQUESTED:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…26.0.1.dist-info/WHEEL:  0% /82, 0/s, -
+ * venv/lib/python3.13/si…/packaging/__init__.py:  0% /494, 0/s, -Transferred:   	    3.637 MiB / 4.645 GiB, 0%, 31.472 KiB/s, ETA 1d18h57m
+Errors:                 1 (retrying may help)
+Transferred:          229 / 10241, 2%
+Elapsed time:      2m19.0s
+Transferring:
+ * venv/lib/python3.13/si….1.dist-info/REQUESTED:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…26.0.1.dist-info/WHEEL:100% /82, 0/s, -
+ * venv/lib/python3.13/si…/packaging/__init__.py:  0% /494, 0/s, -
+ * venv/lib/python3.13/si…/packaging/_elffile.py:  0% /3.136Ki, 0/s, -Transferred:   	    3.637 MiB / 4.645 GiB, 0%, 31.472 KiB/s, ETA 1d18h57m
+Errors:                 1 (retrying may help)
+Transferred:          230 / 10242, 2%
+Elapsed time:      2m19.5s
+Transferring:
+ * venv/lib/python3.13/si…26.0.1.dist-info/WHEEL:100% /82, 81/s, 0s
+ * venv/lib/python3.13/si…/packaging/__init__.py:  0% /494, 0/s, -
+ * venv/lib/python3.13/si…/packaging/_elffile.py:  0% /3.136Ki, 0/s, -
+ * venv/lib/python3.13/si…ackaging/_manylinux.py:  0% /9.335Ki, 0/s, -Transferred:   	    3.649 MiB / 4.645 GiB, 0%, 30.314 KiB/s, ETA 1d20h35m
+Errors:                 1 (retrying may help)
+Transferred:          231 / 10243, 2%
+Elapsed time:      2m20.0s
+Transferring:
+ * venv/lib/python3.13/si…/packaging/__init__.py:100% /494, 0/s, -
+ * venv/lib/python3.13/si…/packaging/_elffile.py:100% /3.136Ki, 3.135Ki/s, 0s
+ * venv/lib/python3.13/si…ackaging/_manylinux.py:100% /9.335Ki, 0/s, -
+ * venv/lib/python3.13/si…ackaging/_musllinux.py:  0% /2.644Ki, 0/s, -Transferred:   	    3.652 MiB / 4.645 GiB, 0%, 30.314 KiB/s, ETA 1d20h35m
+Errors:                 1 (retrying may help)
+Transferred:          233 / 10245, 2%
+Elapsed time:      2m20.5s
+Transferring:
+ * venv/lib/python3.13/si…ackaging/_manylinux.py:100% /9.335Ki, 9.334Ki/s, 0s
+ * venv/lib/python3.13/si…ackaging/_musllinux.py:100% /2.644Ki, 0/s, -
+ * venv/lib/python3.13/si…s/packaging/_parser.py:  0% /11.424Ki, 0/s, -
+ * venv/lib/python3.13/si…ckaging/_structures.py:  0% /1.083Ki, 0/s, -Transferred:   	    3.652 MiB / 4.645 GiB, 0%, 28.585 KiB/s, ETA 1d23h17m
+Errors:                 1 (retrying may help)
+Transferred:          235 / 10247, 2%
+Elapsed time:      2m21.0s
+Transferring:
+ * venv/lib/python3.13/si…s/packaging/_parser.py:  0% /11.424Ki, 0/s, -
+ * venv/lib/python3.13/si…ckaging/_structures.py:  0% /1.083Ki, 0/s, -
+ * venv/lib/python3.13/si…ackaging/_tokenizer.py:  0% /5.265Ki, 0/s, -
+ * venv/lib/python3.13/si…g/dependency_groups.py:  0% /9.979Ki, 0/s, -Transferred:   	    3.669 MiB / 4.645 GiB, 0%, 28.585 KiB/s, ETA 1d23h17m
+Errors:                 1 (retrying may help)
+Transferred:          235 / 10247, 2%
+Elapsed time:      2m21.5s
+Transferring:
+ * venv/lib/python3.13/si…s/packaging/_parser.py:100% /11.424Ki, 11.423Ki/s, 0
+ * venv/lib/python3.13/si…ckaging/_structures.py:100% /1.083Ki, 1.082Ki/s, 0s
+ * venv/lib/python3.13/si…ackaging/_tokenizer.py:100% /5.265Ki, 0/s, -
+ * venv/lib/python3.13/si…g/dependency_groups.py:  0% /9.979Ki, 0/s, -Transferred:   	    3.679 MiB / 4.645 GiB, 0%, 28.585 KiB/s, ETA 1d23h17m
+Errors:                 1 (retrying may help)
+Transferred:          237 / 10249, 2%
+Elapsed time:      2m22.0s
+Transferring:
+ * venv/lib/python3.13/si…ackaging/_tokenizer.py:100% /5.265Ki, 5.264Ki/s, 0s
+ * venv/lib/python3.13/si…g/dependency_groups.py:100% /9.979Ki, 9.978Ki/s, 0s
+ * venv/lib/python3.13/si…ackaging/direct_url.py:  0% /10.661Ki, 0/s, -
+ * venv/lib/python3.13/si…es/packaging/errors.py:  0% /2.617Ki, 0/s, -Transferred:   	    3.679 MiB / 4.646 GiB, 0%, 28.533 KiB/s, ETA 1d23h23m
+Errors:                 1 (retrying may help)
+Transferred:          239 / 10251, 2%
+Elapsed time:      2m22.5s
+Transferring:
+ * venv/lib/python3.13/si…ackaging/direct_url.py:  0% /10.661Ki, 0/s, -
+ * venv/lib/python3.13/si…es/packaging/errors.py:  0% /2.617Ki, 0/s, -
+ * venv/lib/python3.13/si…s/packaging/markers.py:  0% /16.655Ki, 0/s, -
+ * venv/lib/python3.13/si…/packaging/metadata.py:  0% /37.861Ki, 0/s, -Transferred:   	    3.708 MiB / 4.646 GiB, 0%, 28.620 KiB/s, ETA 1d23h14m
+Errors:                 1 (retrying may help)
+Transferred:          239 / 10251, 2%
+Elapsed time:      2m23.0s
+Transferring:
+ * venv/lib/python3.13/si…ackaging/direct_url.py:100% /10.661Ki, 10.660Ki/s, 0
+ * venv/lib/python3.13/si…es/packaging/errors.py:100% /2.617Ki, 2.616Ki/s, 0s
+ * venv/lib/python3.13/si…s/packaging/markers.py:100% /16.655Ki, 0/s, -
+ * venv/lib/python3.13/si…/packaging/metadata.py:  0% /37.861Ki, 0/s, -Transferred:   	    3.745 MiB / 4.646 GiB, 0%, 28.620 KiB/s, ETA 1d23h14m
+Errors:                 1 (retrying may help)
+Transferred:          241 / 10253, 2%
+Elapsed time:      2m23.5s
+Transferring:
+ * venv/lib/python3.13/si…s/packaging/markers.py:100% /16.655Ki, 16.654Ki/s, 0
+ * venv/lib/python3.13/si…/packaging/metadata.py:100% /37.861Ki, 37.858Ki/s, 0
+ * venv/lib/python3.13/si…ges/packaging/py.typed:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…es/packaging/pylock.py:  0% /33.096Ki, 0/s, -Transferred:   	    3.778 MiB / 4.647 GiB, 0%, 28.620 KiB/s, ETA 1d23h14m
+Errors:                 1 (retrying may help)
+Transferred:          243 / 10255, 2%
+Elapsed time:      2m24.0s
+Transferring:
+ * venv/lib/python3.13/si…ges/packaging/py.typed:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…es/packaging/pylock.py:100% /33.096Ki, 0/s, -
+ * venv/lib/python3.13/si…kaging/requirements.py:  0% /4.280Ki, 0/s, -
+ * venv/lib/python3.13/si…ackaging/specifiers.py:  0% /69.838Ki, 0/s, -Transferred:   	    3.850 MiB / 4.647 GiB, 0%, 31.267 KiB/s, ETA 1d19h15m
+Errors:                 1 (retrying may help)
+Transferred:          244 / 10256, 2%
+Elapsed time:      2m24.5s
+Transferring:
+ * venv/lib/python3.13/si…es/packaging/pylock.py:100% /33.096Ki, 33.095Ki/s, 0
+ * venv/lib/python3.13/si…kaging/requirements.py:100% /4.280Ki, 0/s, -
+ * venv/lib/python3.13/si…ackaging/specifiers.py:100% /69.838Ki, 0/s, -
+ * venv/lib/python3.13/si…ages/packaging/tags.py:  0% /33.422Ki, 0/s, -Transferred:   	    3.883 MiB / 4.647 GiB, 0%, 36.033 KiB/s, ETA 1d13h31m
+Errors:                 1 (retrying may help)
+Transferred:          246 / 10258, 2%
+Elapsed time:      2m25.0s
+Transferring:
+ * venv/lib/python3.13/si…ackaging/specifiers.py:100% /69.838Ki, 69.833Ki/s, 0
+ * venv/lib/python3.13/si…ages/packaging/tags.py:100% /33.422Ki, 0/s, -
+ * venv/lib/python3.13/si…ges/packaging/utils.py:  0% /9.617Ki, 0/s, -
+ * venv/lib/python3.13/si…s/packaging/version.py:  0% /37.470Ki, 0/s, -Transferred:   	    3.892 MiB / 4.647 GiB, 0%, 36.033 KiB/s, ETA 1d13h31m
+Errors:                 1 (retrying may help)
+Transferred:          248 / 10260, 2%
+Elapsed time:      2m25.5s
+Transferring:
+ * venv/lib/python3.13/si…ges/packaging/utils.py:100% /9.617Ki, 0/s, -
+ * venv/lib/python3.13/si…s/packaging/version.py:  0% /37.470Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/AUTHORS.txt:  0% /11.456Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/LICENSE.txt:  0% /1.067Ki, 0/s, -Transferred:   	    3.929 MiB / 4.647 GiB, 0%, 36.725 KiB/s, ETA 1d12h49m
+Errors:                 1 (retrying may help)
+Transferred:          248 / 10260, 2%
+Elapsed time:      2m26.0s
+Transferring:
+ * venv/lib/python3.13/si…ges/packaging/utils.py:100% /9.617Ki, 9.616Ki/s, 0s
+ * venv/lib/python3.13/si…s/packaging/version.py:100% /37.470Ki, 37.460Ki/s, 0
+ * venv/lib/python3.13/si…o/licenses/AUTHORS.txt:  0% /11.456Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/LICENSE.txt:  0% /1.067Ki, 0/s, -Transferred:   	    3.929 MiB / 4.647 GiB, 0%, 36.725 KiB/s, ETA 1d12h49m
+Errors:                 1 (retrying may help)
+Transferred:          249 / 10261, 2%
+Elapsed time:      2m26.5s
+Transferring:
+ * venv/lib/python3.13/si…s/packaging/version.py:100% /37.470Ki, 37.460Ki/s, 0
+ * venv/lib/python3.13/si…o/licenses/AUTHORS.txt:  0% /11.456Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/LICENSE.txt:  0% /1.067Ki, 0/s, -
+ * venv/lib/python3.13/si…g/licenses/__init__.py:  0% /7.122Ki, 0/s, -Transferred:   	    3.941 MiB / 4.647 GiB, 0%, 35.212 KiB/s, ETA 1d14h24m
+Errors:                 1 (retrying may help)
+Transferred:          250 / 10262, 2%
+Elapsed time:      2m27.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/AUTHORS.txt:100% /11.456Ki, 0/s, -
+ * venv/lib/python3.13/si…o/licenses/LICENSE.txt:100% /1.067Ki, 0/s, -
+ * venv/lib/python3.13/si…g/licenses/__init__.py:  0% /7.122Ki, 0/s, -
+ * venv/lib/python3.13/si…ging/licenses/_spdx.py:  0% /49.924Ki, 0/s, -Transferred:   	    3.941 MiB / 4.647 GiB, 0%, 35.212 KiB/s, ETA 1d14h24m
+Errors:                 1 (retrying may help)
+Transferred:          252 / 10264, 2%
+Elapsed time:      2m27.5s
+Transferring:
+ * venv/lib/python3.13/si…g/licenses/__init__.py:  0% /7.122Ki, 0/s, -
+ * venv/lib/python3.13/si…ging/licenses/_spdx.py:  0% /49.924Ki, 0/s, -
+ * venv/lib/python3.13/si…/_internal/__init__.py:  0% /511, 0/s, -
+ * venv/lib/python3.13/si…_internal/build_env.py:  0% /21.397Ki, 0/s, -Transferred:   	    3.996 MiB / 4.647 GiB, 0%, 35.212 KiB/s, ETA 1d14h24m
+Errors:                 1 (retrying may help)
+Transferred:          252 / 10264, 2%
+Elapsed time:      2m28.0s
+Transferring:
+ * venv/lib/python3.13/si…g/licenses/__init__.py:100% /7.122Ki, 0/s, -
+ * venv/lib/python3.13/si…ging/licenses/_spdx.py:100% /49.924Ki, 0/s, -
+ * venv/lib/python3.13/si…/_internal/__init__.py:  0% /511, 0/s, -
+ * venv/lib/python3.13/si…_internal/build_env.py:  0% /21.397Ki, 0/s, -Transferred:   	    3.996 MiB / 4.647 GiB, 0%, 36.576 KiB/s, ETA 1d12h58m
+Errors:                 1 (retrying may help)
+Transferred:          254 / 10266, 2%
+Elapsed time:      2m28.5s
+Transferring:
+ * venv/lib/python3.13/si…/_internal/__init__.py:  0% /511, 0/s, -
+ * venv/lib/python3.13/si…_internal/build_env.py:  0% /21.397Ki, 0/s, -
+ * venv/lib/python3.13/si…pip/_internal/cache.py:  0% /10.103Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/configuration.py:  0% /14.227Ki, 0/s, -Transferred:   	    4.028 MiB / 4.647 GiB, 0%, 36.576 KiB/s, ETA 1d12h58m
+Errors:                 1 (retrying may help)
+Transferred:          254 / 10266, 2%
+Elapsed time:      2m29.0s
+Transferring:
+ * venv/lib/python3.13/si…/_internal/__init__.py:100% /511, 0/s, -
+ * venv/lib/python3.13/si…_internal/build_env.py:100% /21.397Ki, 0/s, -
+ * venv/lib/python3.13/si…pip/_internal/cache.py:100% /10.103Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/configuration.py:  0% /14.227Ki, 0/s, -Transferred:   	    4.042 MiB / 4.647 GiB, 0%, 36.290 KiB/s, ETA 1d13h15m
+Errors:                 1 (retrying may help)
+Transferred:          254 / 10266, 2%
+Elapsed time:      2m29.5s
+Transferring:
+ * venv/lib/python3.13/si…/_internal/__init__.py:100% /511, 255/s, 0s
+ * venv/lib/python3.13/si…_internal/build_env.py:100% /21.397Ki, 10.698Ki/s, 0
+ * venv/lib/python3.13/si…pip/_internal/cache.py:100% /10.103Ki, 10.102Ki/s, 0
+ * venv/lib/python3.13/si…ernal/configuration.py:100% /14.227Ki, 14.225Ki/s, 0Transferred:   	    4.042 MiB / 4.647 GiB, 0%, 36.290 KiB/s, ETA 1d13h16m
+Errors:                 1 (retrying may help)
+Transferred:          258 / 10270, 3%
+Elapsed time:      2m30.0s
+Transferring:
+ * venv/lib/python3.13/si…internal/exceptions.py:  0% /31.411Ki, 0/s, -
+ * venv/lib/python3.13/si…/pip/_internal/main.py:  0% /338, 0/s, -
+ * venv/lib/python3.13/si…ip/_vendor/__init__.py:  0% /4.792Ki, 0/s, -
+ * venv/lib/python3.13/si…_internal/pyproject.py:  0% /4.448Ki, 0/s, -Transferred:   	    4.073 MiB / 4.647 GiB, 0%, 34.911 KiB/s, ETA 1d14h44m
+Errors:                 1 (retrying may help)
+Transferred:          258 / 10270, 3%
+Elapsed time:      2m30.5s
+Transferring:
+ * venv/lib/python3.13/si…internal/exceptions.py:100% /31.411Ki, 0/s, -
+ * venv/lib/python3.13/si…/pip/_internal/main.py:100% /338, 0/s, -
+ * venv/lib/python3.13/si…ip/_vendor/__init__.py:  0% /4.792Ki, 0/s, -
+ * venv/lib/python3.13/si…_internal/pyproject.py:  0% /4.448Ki, 0/s, -Transferred:   	    4.073 MiB / 4.647 GiB, 0%, 34.713 KiB/s, ETA 1d14h57m
+Errors:                 1 (retrying may help)
+Transferred:          260 / 10272, 3%
+Elapsed time:      2m31.0s
+Transferring:
+ * venv/lib/python3.13/si…ip/_vendor/__init__.py:  0% /4.792Ki, 0/s, -
+ * venv/lib/python3.13/si…_internal/pyproject.py:  0% /4.448Ki, 0/s, -
+ * venv/lib/python3.13/si…self_outdated_check.py:  0% /8.090Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/wheel_builder.py:  0% /8.799Ki, 0/s, -Transferred:   	    4.082 MiB / 4.647 GiB, 0%, 34.713 KiB/s, ETA 1d14h57m
+Errors:                 1 (retrying may help)
+Transferred:          260 / 10272, 3%
+Elapsed time:      2m31.5s
+Transferring:
+ * venv/lib/python3.13/si…ip/_vendor/__init__.py:100% /4.792Ki, 0/s, -
+ * venv/lib/python3.13/si…_internal/pyproject.py:100% /4.448Ki, 0/s, -
+ * venv/lib/python3.13/si…self_outdated_check.py:  0% /8.090Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/wheel_builder.py:  0% /8.799Ki, 0/s, -Transferred:   	    4.098 MiB / 4.647 GiB, 0%, 34.713 KiB/s, ETA 1d14h57m
+Errors:                 1 (retrying may help)
+Transferred:          261 / 10273, 3%
+Elapsed time:      2m32.0s
+Transferring:
+ * venv/lib/python3.13/si…ip/_vendor/__init__.py:100% /4.792Ki, 2.396Ki/s, 0s
+ * venv/lib/python3.13/si…self_outdated_check.py:100% /8.090Ki, 8.089Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/wheel_builder.py:100% /8.799Ki, 8.798Ki/s, 0s
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -Transferred:   	    4.098 MiB / 4.647 GiB, 0%, 34.177 KiB/s, ETA 1d15h34m
+Errors:                 1 (retrying may help)
+Transferred:          264 / 10276, 3%
+Elapsed time:      2m32.5s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…0.2.dist-info/METADATA:  0% /9.203Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.2.dist-info/RECORD:  0% /322, 0/s, -
+ * venv/lib/python3.13/si…13.0.2.dist-info/WHEEL:  0% /105, 0/s, -Transferred:   	    4.098 MiB / 4.647 GiB, 0%, 34.177 KiB/s, ETA 1d15h34m
+Errors:                 1 (retrying may help)
+Transferred:          264 / 10276, 3%
+Elapsed time:      2m33.0s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:  0% /4, 0/s, -
+ * venv/lib/python3.13/si…0.2.dist-info/METADATA:  0% /9.203Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.2.dist-info/RECORD:  0% /322, 0/s, -
+ * venv/lib/python3.13/si…13.0.2.dist-info/WHEEL:  0% /105, 0/s, -Transferred:   	    4.108 MiB / 4.647 GiB, 0%, 32.040 KiB/s, ETA 1d18h12m
+Errors:                 1 (retrying may help)
+Transferred:          264 / 10276, 3%
+Elapsed time:      2m33.5s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:100% /4, 0/s, -
+ * venv/lib/python3.13/si…0.2.dist-info/METADATA:100% /9.203Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.2.dist-info/RECORD:100% /322, 0/s, -
+ * venv/lib/python3.13/si…13.0.2.dist-info/WHEEL:100% /105, 0/s, -Transferred:   	    4.108 MiB / 4.647 GiB, 0%, 32.040 KiB/s, ETA 1d18h12m
+Errors:                 1 (retrying may help)
+Transferred:          264 / 10276, 3%
+Elapsed time:      2m34.0s
+Transferring:
+ * venv/lib/python3.13/si….2.dist-info/INSTALLER:100% /4, 2/s, 0s
+ * venv/lib/python3.13/si…0.2.dist-info/METADATA:100% /9.203Ki, 0/s, -
+ * venv/lib/python3.13/si…3.0.2.dist-info/RECORD:100% /322, 0/s, -
+ * venv/lib/python3.13/si…13.0.2.dist-info/WHEEL:100% /105, 0/s, -Transferred:   	    4.108 MiB / 4.647 GiB, 0%, 30.640 KiB/s, ETA 1d20h8m
+Errors:                 1 (retrying may help)
+Transferred:          268 / 10280, 3%
+Elapsed time:      2m34.5s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /1.851Ki, 0/s, -
+ * venv/lib/python3.13/si…tributions/__init__.py:  0% /858, 0/s, -
+ * venv/lib/python3.13/si…/distributions/base.py:  0% /1.787Ki, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:  0% /929, 0/s, -Transferred:   	    4.108 MiB / 4.647 GiB, 0%, 28.725 KiB/s, ETA 1d23h5m
+Errors:                 1 (retrying may help)
+Transferred:          268 / 10280, 3%
+Elapsed time:      2m35.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:  0% /1.851Ki, 0/s, -
+ * venv/lib/python3.13/si…tributions/__init__.py:  0% /858, 0/s, -
+ * venv/lib/python3.13/si…/distributions/base.py:  0% /1.787Ki, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:  0% /929, 0/s, -Transferred:   	    4.109 MiB / 4.647 GiB, 0%, 28.725 KiB/s, ETA 1d23h5m
+Errors:                 1 (retrying may help)
+Transferred:          268 / 10280, 3%
+Elapsed time:      2m35.5s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /1.851Ki, 0/s, -
+ * venv/lib/python3.13/si…tributions/__init__.py:  0% /858, 0/s, -
+ * venv/lib/python3.13/si…/distributions/base.py:  0% /1.787Ki, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:  0% /929, 0/s, -Transferred:   	    4.109 MiB / 4.647 GiB, 0%, 28.725 KiB/s, ETA 1d23h5m
+Errors:                 1 (retrying may help)
+Transferred:          268 / 10280, 3%
+Elapsed time:      2m36.0s
+Transferring:
+ * venv/lib/python3.13/si…o/licenses/License.txt:100% /1.851Ki, 0/s, -
+ * venv/lib/python3.13/si…tributions/__init__.py:  0% /858, 0/s, -
+ * venv/lib/python3.13/si…/distributions/base.py:  0% /1.787Ki, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:  0% /929, 0/s, -Transferred:   	    4.111 MiB / 4.647 GiB, 0%, 27.045 KiB/s, ETA 2d2h28s
+Errors:                 1 (retrying may help)
+Transferred:          269 / 10281, 3%
+Elapsed time:      2m36.5s
+Transferring:
+ * venv/lib/python3.13/si…tributions/__init__.py:  0% /858, 0/s, -
+ * venv/lib/python3.13/si…/distributions/base.py:100% /1.787Ki, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:  0% /929, 0/s, -
+ * venv/lib/python3.13/si…distributions/sdist.py:  0% /6.472Ki, 0/s, -Transferred:   	    4.113 MiB / 4.647 GiB, 0%, 25.575 KiB/s, ETA 2d4h52m
+Errors:                 1 (retrying may help)
+Transferred:          270 / 10282, 3%
+Elapsed time:      2m37.0s
+Transferring:
+ * venv/lib/python3.13/si…tributions/__init__.py:100% /858, 0/s, -
+ * venv/lib/python3.13/si…ributions/installed.py:100% /929, 0/s, -
+ * venv/lib/python3.13/si…distributions/sdist.py:  0% /6.472Ki, 0/s, -
+ * venv/lib/python3.13/si…distributions/wheel.py:  0% /1.332Ki, 0/s, -Transferred:   	    4.119 MiB / 4.647 GiB, 0%, 25.575 KiB/s, ETA 2d4h52m
+Errors:                 1 (retrying may help)
+Transferred:          271 / 10283, 3%
+Elapsed time:      2m37.5s
+Transferring:
+ * venv/lib/python3.13/si…tributions/__init__.py:100% /858, 285/s, 0s
+ * venv/lib/python3.13/si…distributions/sdist.py:100% /6.472Ki, 6.471Ki/s, 0s
+ * venv/lib/python3.13/si…distributions/wheel.py:  0% /1.332Ki, 0/s, -
+ * venv/lib/python3.13/si…ternal/cli/__init__.py:  0% /131, 0/s, -Transferred:   	    4.120 MiB / 4.647 GiB, 0%, 25.575 KiB/s, ETA 2d4h52m
+Errors:                 1 (retrying may help)
+Transferred:          273 / 10285, 3%
+Elapsed time:      2m38.0s
+Transferring:
+ * venv/lib/python3.13/si…distributions/wheel.py:100% /1.332Ki, 1.331Ki/s, 0s
+ * venv/lib/python3.13/si…ternal/cli/__init__.py:  0% /131, 0/s, -
+ * venv/lib/python3.13/si…/cli/autocompletion.py:  0% /7.024Ki, 0/s, -
+ * venv/lib/python3.13/si…al/cli/base_command.py:  0% /8.953Ki, 0/s, -Transferred:   	    4.120 MiB / 4.647 GiB, 0%, 24.465 KiB/s, ETA 2d7h17m
+Errors:                 1 (retrying may help)
+Transferred:          274 / 10286, 3%
+Elapsed time:      2m38.5s
+Transferring:
+ * venv/lib/python3.13/si…ternal/cli/__init__.py:  0% /131, 0/s, -
+ * venv/lib/python3.13/si…/cli/autocompletion.py:  0% /7.024Ki, 0/s, -
+ * venv/lib/python3.13/si…al/cli/base_command.py:  0% /8.953Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/cli/cmdoptions.py:  0% /35.315Ki, 0/s, -Transferred:   	    4.162 MiB / 4.647 GiB, 0%, 25.590 KiB/s, ETA 2d4h51m
+Errors:                 1 (retrying may help)
+Transferred:          274 / 10286, 3%
+Elapsed time:      2m39.0s
+Transferring:
+ * venv/lib/python3.13/si…ternal/cli/__init__.py:100% /131, 0/s, -
+ * venv/lib/python3.13/si…/cli/autocompletion.py:100% /7.024Ki, 0/s, -
+ * venv/lib/python3.13/si…al/cli/base_command.py:  0% /8.953Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/cli/cmdoptions.py:100% /35.315Ki, 0/s, -Transferred:   	    4.171 MiB / 4.647 GiB, 0%, 25.590 KiB/s, ETA 2d4h51m
+Errors:                 1 (retrying may help)
+Transferred:          274 / 10286, 3%
+Elapsed time:      2m39.5s
+Transferring:
+ * venv/lib/python3.13/si…ternal/cli/__init__.py:100% /131, 65/s, 0s
+ * venv/lib/python3.13/si…/cli/autocompletion.py:100% /7.024Ki, 0/s, -
+ * venv/lib/python3.13/si…al/cli/base_command.py:100% /8.953Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/cli/cmdoptions.py:100% /35.315Ki, 35.313Ki/s, 0Transferred:   	    4.171 MiB / 4.648 GiB, 0%, 25.590 KiB/s, ETA 2d4h51m
+Errors:                 1 (retrying may help)
+Transferred:          278 / 10290, 3%
+Elapsed time:      2m40.0s
+Transferring:
+ * venv/lib/python3.13/si…cli/command_context.py:  0% /817, 0/s, -
+ * venv/lib/python3.13/si…l/cli/index_command.py:  0% /6.332Ki, 0/s, -
+ * venv/lib/python3.13/si…/_internal/cli/main.py:  0% /3.063Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/cli/main_parser.py:  0% /4.300Ki, 0/s, -Transferred:   	    4.178 MiB / 4.648 GiB, 0%, 24.550 KiB/s, ETA 2d7h5m
+Errors:                 1 (retrying may help)
+Transferred:          278 / 10290, 3%
+Elapsed time:      2m40.5s
+Transferring:
+ * venv/lib/python3.13/si…cli/command_context.py:100% /817, 0/s, -
+ * venv/lib/python3.13/si…l/cli/index_command.py:100% /6.332Ki, 0/s, -
+ * venv/lib/python3.13/si…/_internal/cli/main.py:  0% /3.063Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/cli/main_parser.py:  0% /4.300Ki, 0/s, -Transferred:   	    4.185 MiB / 4.648 GiB, 0%, 24.550 KiB/s, ETA 2d7h5m
+Errors:                 1 (retrying may help)
+Transferred:          280 / 10292, 3%
+Elapsed time:      2m41.0s
+Transferring:
+ * venv/lib/python3.13/si…/_internal/cli/main.py:100% /3.063Ki, 3.062Ki/s, 0s
+ * venv/lib/python3.13/si…nal/cli/main_parser.py:100% /4.300Ki, 4.299Ki/s, 0s
+ * venv/lib/python3.13/si…internal/cli/parser.py:  0% /13.503Ki, 0/s, -
+ * venv/lib/python3.13/si…l/cli/progress_bars.py:  0% /4.596Ki, 0/s, -Transferred:   	    4.185 MiB / 4.648 GiB, 0%, 23.921 KiB/s, ETA 2d8h32m
+Errors:                 1 (retrying may help)
+Transferred:          282 / 10294, 3%
+Elapsed time:      2m41.5s
+Transferring:
+ * venv/lib/python3.13/si…internal/cli/parser.py:  0% /13.503Ki, 0/s, -
+ * venv/lib/python3.13/si…l/cli/progress_bars.py:  0% /4.596Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/cli/req_command.py:  0% /16.096Ki, 0/s, -
+ * venv/lib/python3.13/si…ternal/cli/spinners.py:  0% /7.189Ki, 0/s, -Transferred:   	    4.218 MiB / 4.648 GiB, 0%, 24.563 KiB/s, ETA 2d7h3m
+Errors:                 1 (retrying may help)
+Transferred:          282 / 10294, 3%
+Elapsed time:      2m42.0s
+Transferring:
+ * venv/lib/python3.13/si…internal/cli/parser.py:100% /13.503Ki, 13.502Ki/s, 0
+ * venv/lib/python3.13/si…l/cli/progress_bars.py:100% /4.596Ki, 4.595Ki/s, 0s
+ * venv/lib/python3.13/si…nal/cli/req_command.py:100% /16.096Ki, 0/s, -
+ * venv/lib/python3.13/si…ternal/cli/spinners.py:  0% /7.189Ki, 0/s, -Transferred:   	    4.225 MiB / 4.648 GiB, 0%, 24.563 KiB/s, ETA 2d7h3m
+Errors:                 1 (retrying may help)
+Transferred:          285 / 10297, 3%
+Elapsed time:      2m42.5s
+Transferring:
+ * venv/lib/python3.13/si…ternal/cli/spinners.py:100% /7.189Ki, 7.188Ki/s, 0s
+ * venv/lib/python3.13/si…al/cli/status_codes.py:  0% /116, 0/s, -
+ * venv/lib/python3.13/si…rnal/index/__init__.py:  0% /29, 0/s, -
+ * venv/lib/python3.13/si…nal/index/collector.py:  0% /15.766Ki, 0/s, -Transferred:   	    4.225 MiB / 4.648 GiB, 0%, 24.563 KiB/s, ETA 2d7h3m
+Errors:                 1 (retrying may help)
+Transferred:          286 / 10298, 3%
+Elapsed time:      2m43.0s
+Transferring:
+ * venv/lib/python3.13/si…al/cli/status_codes.py:  0% /116, 0/s, -
+ * venv/lib/python3.13/si…rnal/index/__init__.py:  0% /29, 0/s, -
+ * venv/lib/python3.13/si…nal/index/collector.py:  0% /15.766Ki, 0/s, -
+ * venv/lib/python3.13/si…ndex/package_finder.py:  0% /40.797Ki, 0/s, -Transferred:   	    4.225 MiB / 4.648 GiB, 0%, 23.478 KiB/s, ETA 2d9h36m
+Errors:                 1 (retrying may help)
+Transferred:          286 / 10298, 3%
+Elapsed time:      2m43.5s
+Transferring:
+ * venv/lib/python3.13/si…al/cli/status_codes.py:100% /116, 115/s, 0s
+ * venv/lib/python3.13/si…rnal/index/__init__.py:  0% /29, 0/s, -
+ * venv/lib/python3.13/si…nal/index/collector.py:  0% /15.766Ki, 0/s, -
+ * venv/lib/python3.13/si…ndex/package_finder.py:  0% /40.797Ki, 0/s, -Transferred:   	    4.281 MiB / 4.648 GiB, 0%, 25.554 KiB/s, ETA 2d4h55m
+Errors:                 1 (retrying may help)
+Transferred:          287 / 10299, 3%
+Elapsed time:      2m44.0s
+Transferring:
+ * venv/lib/python3.13/si…rnal/index/__init__.py:100% /29, 0/s, -
+ * venv/lib/python3.13/si…nal/index/collector.py:100% /15.766Ki, 0/s, -
+ * venv/lib/python3.13/si…ndex/package_finder.py:100% /40.797Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/index/sources.py:  0% /8.437Ki, 0/s, -Transferred:   	    4.281 MiB / 4.648 GiB, 0%, 25.554 KiB/s, ETA 2d4h55m
+Errors:                 1 (retrying may help)
+Transferred:          290 / 10302, 3%
+Elapsed time:      2m44.5s
+Transferring:
+ * venv/lib/python3.13/si…ernal/index/sources.py:  0% /8.437Ki, 0/s, -
+ * venv/lib/python3.13/si…/locations/__init__.py:  0% /13.825Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_distutils.py:  0% /5.835Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_sysconfig.py:  0% /7.597Ki, 0/s, -Transferred:   	    4.289 MiB / 4.648 GiB, 0%, 25.554 KiB/s, ETA 2d4h55m
+Errors:                 1 (retrying may help)
+Transferred:          290 / 10302, 3%
+Elapsed time:      2m45.0s
+Transferring:
+ * venv/lib/python3.13/si…ernal/index/sources.py:100% /8.437Ki, 8.436Ki/s, 0s
+ * venv/lib/python3.13/si…/locations/__init__.py:  0% /13.825Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_distutils.py:  0% /5.835Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_sysconfig.py:  0% /7.597Ki, 0/s, -Transferred:   	    4.289 MiB / 4.648 GiB, 0%, 24.484 KiB/s, ETA 2d7h14m
+Errors:                 1 (retrying may help)
+Transferred:          291 / 10303, 3%
+Elapsed time:      2m45.5s
+Transferring:
+ * venv/lib/python3.13/si…/locations/__init__.py:  0% /13.825Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_distutils.py:  0% /5.835Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_sysconfig.py:  0% /7.597Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/locations/base.py:  0% /2.490Ki, 0/s, -Transferred:   	    4.315 MiB / 4.648 GiB, 0%, 24.657 KiB/s, ETA 2d6h51m
+Errors:                 1 (retrying may help)
+Transferred:          291 / 10303, 3%
+Elapsed time:      2m46.0s
+Transferring:
+ * venv/lib/python3.13/si…/locations/__init__.py:100% /13.825Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_distutils.py:100% /5.835Ki, 0/s, -
+ * venv/lib/python3.13/si…ocations/_sysconfig.py:100% /7.597Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/locations/base.py:  0% /2.490Ki, 0/s, -Transferred:   	    4.318 MiB / 4.648 GiB, 0%, 24.657 KiB/s, ETA 2d6h51m
+Errors:                 1 (retrying may help)
+Transferred:          294 / 10306, 3%
+Elapsed time:      2m46.5s
+Transferring:
+ * venv/lib/python3.13/si…rnal/locations/base.py:100% /2.490Ki, 2.489Ki/s, 0s
+ * venv/lib/python3.13/si…l/metadata/__init__.py:  0% /5.688Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/metadata/_json.py:  0% /2.647Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/metadata/base.py:  0% /24.824Ki, 0/s, -Transferred:   	    4.318 MiB / 4.648 GiB, 0%, 23.271 KiB/s, ETA 2d10h7m
+Errors:                 1 (retrying may help)
+Transferred:          295 / 10307, 3%
+Elapsed time:      2m47.0s
+Transferring:
+ * venv/lib/python3.13/si…l/metadata/__init__.py:  0% /5.688Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/metadata/_json.py:  0% /2.647Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/metadata/base.py:  0% /24.824Ki, 0/s, -
+ * venv/lib/python3.13/si…adata/pkg_resources.py:  0% /10.297Ki, 0/s, -Transferred:   	    4.318 MiB / 4.648 GiB, 0%, 23.271 KiB/s, ETA 2d10h7m
+Errors:                 1 (retrying may help)
+Transferred:          295 / 10307, 3%
+Elapsed time:      2m47.5s
+Transferring:
+ * venv/lib/python3.13/si…l/metadata/__init__.py:  0% /5.688Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/metadata/_json.py:  0% /2.647Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/metadata/base.py:  0% /24.824Ki, 0/s, -
+ * venv/lib/python3.13/si…adata/pkg_resources.py:  0% /10.297Ki, 0/s, -Transferred:   	    4.345 MiB / 4.648 GiB, 0%, 23.271 KiB/s, ETA 2d10h7m
+Errors:                 1 (retrying may help)
+Transferred:          295 / 10307, 3%
+Elapsed time:      2m48.0s
+Transferring:
+ * venv/lib/python3.13/si…l/metadata/__init__.py:  0% /5.688Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/metadata/_json.py:100% /2.647Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/metadata/base.py:100% /24.824Ki, 0/s, -
+ * venv/lib/python3.13/si…adata/pkg_resources.py:  0% /10.297Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 23.534 KiB/s, ETA 2d9h28m
+Errors:                 1 (retrying may help)
+Transferred:          295 / 10307, 3%
+Elapsed time:      2m48.5s
+Transferring:
+ * venv/lib/python3.13/si…l/metadata/__init__.py:100% /5.688Ki, 2.843Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/metadata/_json.py:100% /2.647Ki, 1.323Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/metadata/base.py:100% /24.824Ki, 12.411Ki/s, 0
+ * venv/lib/python3.13/si…adata/pkg_resources.py:100% /10.297Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 23.534 KiB/s, ETA 2d9h28m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m49.0s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 23.062 KiB/s, ETA 2d10h38m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m49.5s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 21.621 KiB/s, ETA 2d14h33m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m50.0s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 21.621 KiB/s, ETA 2d14h33m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m50.5s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 20.270 KiB/s, ETA 2d18h43m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m51.0s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    4.360 MiB / 4.648 GiB, 0%, 20.270 KiB/s, ETA 2d18h43m
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m51.5s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /423.281Ki, 0/s, -
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:  0% /340.578Ki, 0/s, -
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:  0% /151, 0/s, -
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:  0% /9.917Ki, 0/s, -Transferred:   	    5.116 MiB / 4.648 GiB, 0%, 67.373 KiB/s, ETA 20h4m22s
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m52.0s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:100% /423.281Ki, 141.094Ki/s,
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:100% /340.578Ki, 113.525Ki/s,
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:100% /151, 50/s, 0s
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:100% /9.917Ki, 3.306Ki/s, 0sTransferred:   	    5.116 MiB / 4.648 GiB, 0%, 67.373 KiB/s, ETA 20h4m22s
+Errors:                 1 (retrying may help)
+Transferred:          299 / 10311, 3%
+Elapsed time:      2m52.5s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:100% /423.281Ki, 141.094Ki/s,
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:100% /340.578Ki, 113.525Ki/s,
+ * glasseye-venv/lib/pyth…stutils-precedence.pth:100% /151, 50/s, 0s
+ * glasseye-venv/lib/pyth…oogle_auth_httplib2.py:100% /9.917Ki, 3.306Ki/s, 0sTransferred:   	    5.116 MiB / 4.648 GiB, 0%, 63.162 KiB/s, ETA 21h24m42s
+Errors:                 1 (retrying may help)
+Transferred:          302 / 10314, 3%
+Elapsed time:      2m53.0s
+Transferring:
+ * glasseye-venv/lib/pyth…13-x86_64-linux-gnu.so:100% /340.578Ki, 85.144Ki/s, 
+ * glasseye-venv/lib/pyth…0.8.6-py3.13-nspkg.pth:  0% /467, 0/s, -
+ * glasseye-venv/lib/pyth…ite-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ * glasseye-venv/lib/pyth…ckages/open_mythos.pth:  0% /25, 0/s, -Transferred:   	    5.116 MiB / 4.648 GiB, 0%, 63.162 KiB/s, ETA 21h24m42s
+Errors:                 1 (retrying may help)
+Transferred:          303 / 10315, 3%
+Elapsed time:      2m53.5s
+Transferring:
+ * glasseye-venv/lib/pyth…0.8.6-py3.13-nspkg.pth:  0% /467, 0/s, -
+ * glasseye-venv/lib/pyth…ite-packages/isympy.py:  0% /10.957Ki, 0/s, -
+ * glasseye-venv/lib/pyth…ckages/open_mythos.pth:  0% /25, 0/s, -
+ * venv/lib/python3.13/si…operations/__init__.py:  0% /0, 0/s, -Transferred:   	    5.127 MiB / 4.648 GiB, 0%, 59.930 KiB/s, ETA 22h34m
+Errors:                 1 (retrying may help)
+Transferred:          303 / 10315, 3%
+Elapsed time:      2m54.0s
+Transferring:
+ * glasseye-venv/lib/pyth…0.8.6-py3.13-nspkg.pth:100% /467, 466/s, 0s
+ * glasseye-venv/lib/pyth…ite-packages/isympy.py:100% /10.957Ki, 10.956Ki/s, 0
+ * glasseye-venv/lib/pyth…ckages/open_mythos.pth:100% /25, 24/s, 0s
+ * venv/lib/python3.13/si…operations/__init__.py:  0% /0, 0/s, -Transferred:   	    5.127 MiB / 4.648 GiB, 0%, 59.930 KiB/s, ETA 22h34m1s
+Errors:                 1 (retrying may help)
+Transferred:          306 / 10318, 3%
+Elapsed time:      2m54.5s
+Transferring:
+ * venv/lib/python3.13/si…operations/__init__.py:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…al/operations/check.py:  0% /5.756Ki, 0/s, -
+ * venv/lib/python3.13/si…l/operations/freeze.py:  0% /9.623Ki, 0/s, -
+ * venv/lib/python3.13/si…/operations/prepare.py:  0% /28.154Ki, 0/s, -Transferred:   	    5.127 MiB / 4.648 GiB, 0%, 56.184 KiB/s, ETA 1d4m17s
+Errors:                 1 (retrying may help)
+Transferred:          306 / 10318, 3%
+Elapsed time:      2m55.0s
+Transferring:
+ * venv/lib/python3.13/si…operations/__init__.py:  0% /0, 0/s, -
+ * venv/lib/python3.13/si…al/operations/check.py:  0% /5.756Ki, 0/s, -
+ * venv/lib/python3.13/si…l/operations/freeze.py:  0% /9.623Ki, 0/s, -
+ * venv/lib/python3.13/si…/operations/prepare.py:  0% /28.154Ki, 0/s, -Transferred:   	    5.170 MiB / 4.648 GiB, 0%, 56.184 KiB/s, ETA 1d4m16s
+Errors:                 1 (retrying may help)
+Transferred:          307 / 10319, 3%
+Elapsed time:      2m55.5s
+Transferring:
+ * venv/lib/python3.13/si…al/operations/check.py:100% /5.756Ki, 5.755Ki/s, 0s
+ * venv/lib/python3.13/si…l/operations/freeze.py:100% /9.623Ki, 9.622Ki/s, 0s
+ * venv/lib/python3.13/si…/operations/prepare.py:100% /28.154Ki, 28.153Ki/s, 0
+ * glasseye-venv/lib/pyth…3/site-packages/six.py:  0% /33.890Ki, 0/s, -Transferred:   	    5.170 MiB / 4.648 GiB, 0%, 56.184 KiB/s, ETA 1d4m16s
+Errors:                 1 (retrying may help)
+Transferred:          310 / 10322, 3%
+Elapsed time:      2m56.0s
+Transferring:
+ * glasseye-venv/lib/pyth…3/site-packages/six.py:  0% /33.890Ki, 0/s, -
+ * glasseye-venv/lib/pyth…s/typing_extensions.py:  0% /156.669Ki, 0/s, -
+ * venv/lib/python3.13/si…l/commands/__init__.py:  0% /3.932Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/cache.py:  0% /8.928Ki, 0/s, -Transferred:   	    5.356 MiB / 4.648 GiB, 0%, 55.393 KiB/s, ETA 1d24m50s
+Errors:                 1 (retrying may help)
+Transferred:          310 / 10322, 3%
+Elapsed time:      2m56.5s
+Transferring:
+ * glasseye-venv/lib/pyth…3/site-packages/six.py:100% /33.890Ki, 33.888Ki/s, 0
+ * glasseye-venv/lib/pyth…s/typing_extensions.py:100% /156.669Ki, 0/s, -
+ * venv/lib/python3.13/si…l/commands/__init__.py:  0% /3.932Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/cache.py:  0% /8.928Ki, 0/s, -Transferred:   	    5.356 MiB / 4.648 GiB, 0%, 55.393 KiB/s, ETA 1d24m50s
+Errors:                 1 (retrying may help)
+Transferred:          311 / 10323, 3%
+Elapsed time:      2m57.0s
+Transferring:
+ * glasseye-venv/lib/pyth…s/typing_extensions.py:100% /156.669Ki, 156.662Ki/s,
+ * venv/lib/python3.13/si…l/commands/__init__.py:  0% /3.932Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/cache.py:  0% /8.928Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/check.py:  0% /2.191Ki, 0/s, -Transferred:   	    5.368 MiB / 4.648 GiB, 0%, 63.841 KiB/s, ETA 21h11m
+Errors:                 1 (retrying may help)
+Transferred:          312 / 10324, 3%
+Elapsed time:      2m57.5s
+Transferring:
+ * venv/lib/python3.13/si…l/commands/__init__.py:100% /3.932Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/cache.py:100% /8.928Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/check.py:  0% /2.191Ki, 0/s, -
+ * venv/lib/python3.13/si…commands/completion.py:  0% /4.458Ki, 0/s, -Transferred:   	    5.371 MiB / 4.648 GiB, 0%, 60.791 KiB/s, ETA 22h14m45s
+Errors:                 1 (retrying may help)
+Transferred:          313 / 10325, 3%
+Elapsed time:      2m58.0s
+Transferring:
+ * venv/lib/python3.13/si…rnal/commands/cache.py:100% /8.928Ki, 4.463Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/commands/check.py:100% /2.191Ki, 2.190Ki/s, 0s
+ * venv/lib/python3.13/si…commands/completion.py:  0% /4.458Ki, 0/s, -
+ * venv/lib/python3.13/si…mands/configuration.py:  0% /9.868Ki, 0/s, -Transferred:   	    5.375 MiB / 4.648 GiB, 0%, 60.791 KiB/s, ETA 22h14m45s
+Errors:                 1 (retrying may help)
+Transferred:          315 / 10327, 3%
+Elapsed time:      2m58.5s
+Transferring:
+ * venv/lib/python3.13/si…commands/completion.py:100% /4.458Ki, 4.457Ki/s, 0s
+ * venv/lib/python3.13/si…mands/configuration.py:  0% /9.868Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/debug.py:  0% /6.646Ki, 0/s, -
+ * venv/lib/python3.13/si…l/commands/download.py:  0% /5.057Ki, 0/s, -Transferred:   	    5.391 MiB / 4.648 GiB, 0%, 60.791 KiB/s, ETA 22h14m45s
+Errors:                 1 (retrying may help)
+Transferred:          316 / 10328, 3%
+Elapsed time:      2m59.0s
+Transferring:
+ * venv/lib/python3.13/si…mands/configuration.py:100% /9.868Ki, 9.867Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/commands/debug.py:100% /6.646Ki, 0/s, -
+ * venv/lib/python3.13/si…l/commands/download.py:  0% /5.057Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/commands/freeze.py:  0% /3.096Ki, 0/s, -Transferred:   	    5.399 MiB / 4.648 GiB, 0%, 58.303 KiB/s, ETA 23h11m46s
+Errors:                 1 (retrying may help)
+Transferred:          318 / 10330, 3%
+Elapsed time:      2m59.5s
+Transferring:
+ * venv/lib/python3.13/si…l/commands/download.py:100% /5.057Ki, 5.056Ki/s, 0s
+ * venv/lib/python3.13/si…nal/commands/freeze.py:100% /3.096Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/hash.py:  0% /1.640Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/help.py:  0% /1.082Ki, 0/s, -Transferred:   	    5.399 MiB / 4.648 GiB, 0%, 58.303 KiB/s, ETA 23h11m46s
+Errors:                 1 (retrying may help)
+Transferred:          319 / 10331, 3%
+Elapsed time:       3m0.0s
+Transferring:
+ * venv/lib/python3.13/si…nal/commands/freeze.py:100% /3.096Ki, 3.095Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/commands/hash.py:  0% /1.640Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/help.py:  0% /1.082Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/index.py:  0% /5.391Ki, 0/s, -Transferred:   	    5.402 MiB / 4.648 GiB, 0%, 55.168 KiB/s, ETA 1d30m51s
+Errors:                 1 (retrying may help)
+Transferred:          320 / 10332, 3%
+Elapsed time:       3m0.5s
+Transferring:
+ * venv/lib/python3.13/si…ernal/commands/hash.py:100% /1.640Ki, 1.639Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/commands/help.py:100% /1.082Ki, 1.081Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/commands/index.py:  0% /5.391Ki, 0/s, -
+ * venv/lib/python3.13/si…al/commands/inspect.py:  0% /3.103Ki, 0/s, -Transferred:   	    5.407 MiB / 4.648 GiB, 0%, 55.168 KiB/s, ETA 1d30m51s
+Errors:                 1 (retrying may help)
+Transferred:          320 / 10332, 3%
+Elapsed time:       3m1.0s
+Transferring:
+ * venv/lib/python3.13/si…ernal/commands/hash.py:100% /1.640Ki, 1.639Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/commands/help.py:100% /1.082Ki, 1.081Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/commands/index.py:100% /5.391Ki, 5.390Ki/s, 0s
+ * venv/lib/python3.13/si…al/commands/inspect.py:  0% /3.103Ki, 0/s, -Transferred:   	    5.410 MiB / 4.648 GiB, 0%, 52.228 KiB/s, ETA 1d1h53m
+Errors:                 1 (retrying may help)
+Transferred:          323 / 10335, 3%
+Elapsed time:       3m1.5s
+Transferring:
+ * venv/lib/python3.13/si…al/commands/inspect.py:100% /3.103Ki, 0/s, -
+ * venv/lib/python3.13/si…al/commands/install.py:  0% /29.871Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/list.py:  0% /13.275Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/lock.py:  0% /5.886Ki, 0/s, -Transferred:   	    5.452 MiB / 4.648 GiB, 0%, 51.854 KiB/s, ETA 1d2h4m
+Errors:                 1 (retrying may help)
+Transferred:          324 / 10336, 3%
+Elapsed time:       3m2.0s
+Transferring:
+ * venv/lib/python3.13/si…al/commands/install.py:100% /29.871Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/list.py:100% /13.275Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/commands/lock.py:  0% /5.886Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/commands/search.py:  0% /5.646Ki, 0/s, -Transferred:   	    5.458 MiB / 4.648 GiB, 0%, 51.854 KiB/s, ETA 1d2h4m
+Errors:                 1 (retrying may help)
+Transferred:          324 / 10336, 3%
+Elapsed time:       3m2.5s
+Transferring:
+ * venv/lib/python3.13/si…al/commands/install.py:100% /29.871Ki, 29.870Ki/s, 0
+ * venv/lib/python3.13/si…ernal/commands/list.py:100% /13.275Ki, 13.274Ki/s, 0
+ * venv/lib/python3.13/si…ernal/commands/lock.py:100% /5.886Ki, 5.885Ki/s, 0s
+ * venv/lib/python3.13/si…nal/commands/search.py:  0% /5.646Ki, 0/s, -Transferred:   	    5.463 MiB / 4.648 GiB, 0%, 51.854 KiB/s, ETA 1d2h4m
+Errors:                 1 (retrying may help)
+Transferred:          327 / 10339, 3%
+Elapsed time:       3m3.0s
+Transferring:
+ * venv/lib/python3.13/si…nal/commands/search.py:100% /5.646Ki, 5.646Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/commands/show.py:  0% /7.877Ki, 0/s, -
+ * venv/lib/python3.13/si…/commands/uninstall.py:  0% /3.777Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/wheel.py:  0% /5.742Ki, 0/s, -Transferred:   	    5.471 MiB / 4.648 GiB, 0%, 49.333 KiB/s, ETA 1d3h24m
+Errors:                 1 (retrying may help)
+Transferred:          328 / 10340, 3%
+Elapsed time:       3m3.5s
+Transferring:
+ * venv/lib/python3.13/si…ernal/commands/show.py:100% /7.877Ki, 0/s, -
+ * venv/lib/python3.13/si…/commands/uninstall.py:  0% /3.777Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/commands/wheel.py:  0% /5.742Ki, 0/s, -
+ * venv/lib/python3.13/si…al/network/__init__.py:  0% /49, 0/s, -Transferred:   	    5.480 MiB / 4.648 GiB, 0%, 47.337 KiB/s, ETA 1d4h34m
+Errors:                 1 (retrying may help)
+Transferred:          328 / 10340, 3%
+Elapsed time:       3m4.0s
+Transferring:
+ * venv/lib/python3.13/si…ernal/commands/show.py:100% /7.877Ki, 7.876Ki/s, 0s
+ * venv/lib/python3.13/si…/commands/uninstall.py:100% /3.777Ki, 3.776Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/commands/wheel.py:100% /5.742Ki, 5.741Ki/s, 0s
+ * venv/lib/python3.13/si…al/network/__init__.py:  0% /49, 0/s, -Transferred:   	    5.480 MiB / 4.648 GiB, 0%, 47.337 KiB/s, ETA 1d4h34m
+Errors:                 1 (retrying may help)
+Transferred:          331 / 10343, 3%
+Elapsed time:       3m4.5s
+Transferring:
+ * venv/lib/python3.13/si…al/network/__init__.py:  0% /49, 0/s, -
+ * venv/lib/python3.13/si…ternal/network/auth.py:  0% /20.318Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/network/cache.py:  0% /4.748Ki, 0/s, -
+ * venv/lib/python3.13/si…al/network/download.py:  0% /12.370Ki, 0/s, -Transferred:   	    5.505 MiB / 4.648 GiB, 0%, 45.948 KiB/s, ETA 1d5h25m
+Errors:                 1 (retrying may help)
+Transferred:          331 / 10343, 3%
+Elapsed time:       3m5.0s
+Transferring:
+ * venv/lib/python3.13/si…al/network/__init__.py:100% /49, 0/s, -
+ * venv/lib/python3.13/si…ternal/network/auth.py:100% /20.318Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/network/cache.py:100% /4.748Ki, 0/s, -
+ * venv/lib/python3.13/si…al/network/download.py:  0% /12.370Ki, 0/s, -Transferred:   	    5.517 MiB / 4.649 GiB, 0%, 45.948 KiB/s, ETA 1d5h25m
+Errors:                 1 (retrying may help)
+Transferred:          332 / 10344, 3%
+Elapsed time:       3m5.5s
+Transferring:
+ * venv/lib/python3.13/si…ternal/network/auth.py:100% /20.318Ki, 20.317Ki/s, 0
+ * venv/lib/python3.13/si…ernal/network/cache.py:100% /4.748Ki, 4.747Ki/s, 0s
+ * venv/lib/python3.13/si…al/network/download.py:100% /12.370Ki, 12.369Ki/s, 0
+ * venv/lib/python3.13/si…/network/lazy_wheel.py:  0% /7.467Ki, 0/s, -Transferred:   	    5.517 MiB / 4.649 GiB, 0%, 45.948 KiB/s, ETA 1d5h25m
+Errors:                 1 (retrying may help)
+Transferred:          335 / 10347, 3%
+Elapsed time:       3m6.0s
+Transferring:
+ * venv/lib/python3.13/si…/network/lazy_wheel.py:  0% /7.467Ki, 0/s, -
+ * venv/lib/python3.13/si…nal/network/session.py:  0% /19.097Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/network/utils.py:  0% /3.995Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/network/xmlrpc.py:  0% /1.787Ki, 0/s, -Transferred:   	    5.549 MiB / 4.649 GiB, 0%, 43.850 KiB/s, ETA 1d6h50m
+Errors:                 1 (retrying may help)
+Transferred:          335 / 10347, 3%
+Elapsed time:       3m6.5s
+Transferring:
+ * venv/lib/python3.13/si…/network/lazy_wheel.py:100% /7.467Ki, 7.466Ki/s, 0s
+ * venv/lib/python3.13/si…nal/network/session.py:100% /19.097Ki, 0/s, -
+ * venv/lib/python3.13/si…ernal/network/utils.py:100% /3.995Ki, 0/s, -
+ * venv/lib/python3.13/si…rnal/network/xmlrpc.py:100% /1.787Ki, 0/s, -Transferred:   	    5.549 MiB / 4.649 GiB, 0%, 43.131 KiB/s, ETA 1d7h21m
+Errors:                 1 (retrying may help)
+Transferred:          336 / 10348, 3%
+Elapsed time:       3m7.0s
+Transferring:
+ * venv/lib/python3.13/si…nal/network/session.py:100% /19.097Ki, 19.096Ki/s, 0
+ * venv/lib/python3.13/si…ernal/network/utils.py:100% /3.995Ki, 3.994Ki/s, 0s
+ * venv/lib/python3.13/si…rnal/network/xmlrpc.py:100% /1.787Ki, 1.786Ki/s, 0s
+ * glasseye-venv/lib/pyth…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -Transferred:   	    5.549 MiB / 4.649 GiB, 0%, 43.131 KiB/s, ETA 1d7h21m
+Errors:                 1 (retrying may help)
+Transferred:          339 / 10351, 3%
+Elapsed time:       3m7.5s
+Transferring:
+ * glasseye-venv/lib/pyth…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * glasseye-venv/lib/pyth…utils_hack/override.py:  0% /44, 0/s, -
+ * glasseye-venv/lib/pyth…ltiprocess/__init__.py:  0% /321, 0/s, -
+ * venv/lib/python3.13/si…nal/models/__init__.py:  0% /62, 0/s, -Transferred:   	    5.549 MiB / 4.649 GiB, 0%, 40.435 KiB/s, ETA 1d9h26m
+Errors:                 1 (retrying may help)
+Transferred:          339 / 10351, 3%
+Elapsed time:       3m8.0s
+Transferring:
+ * glasseye-venv/lib/pyth…utils_hack/__init__.py:  0% /6.597Ki, 0/s, -
+ * glasseye-venv/lib/pyth…utils_hack/override.py:  0% /44, 0/s, -
+ * glasseye-venv/lib/pyth…ltiprocess/__init__.py:  0% /321, 0/s, -
+ * venv/lib/python3.13/si…nal/models/__init__.py:  0% /62, 0/s, -Transferred:   	    5.555 MiB / 4.649 GiB, 0%, 40.435 KiB/s, ETA 1d9h26m
+Errors:                 1 (retrying may help)
+Transferred:          339 / 10351, 3%
+Elapsed time:       3m8.5s
+Transferring:
+ * glasseye-venv/lib/pyth…utils_hack/__init__.py:100% /6.597Ki, 0/s, -
+ * glasseye-venv/lib/pyth…utils_hack/override.py:100% /44, 0/s, -
+ * glasseye-venv/lib/pyth…ltiprocess/__init__.py:  0% /321, 0/s, -
+ * venv/lib/python3.13/si…nal/models/__init__.py:  0% /62, 0/s, -Transferred:   	    5.555 MiB / 4.649 GiB, 0%, 38.322 KiB/s, ETA 1d11h17m
+Errors:                 1 (retrying may help)
+Transferred:          341 / 10353, 3%
+Elapsed time:       3m9.0s
+Transferring:
+ * glasseye-venv/lib/pyth…ltiprocess/__init__.py:  0% /321, 0/s, -
+ * venv/lib/python3.13/si…nal/models/__init__.py:  0% /62, 0/s, -
+ * venv/lib/python3.13/si…al/models/candidate.py:  0% /753, 0/s, -
+ * venv/lib/python3.13/si…l/models/direct_url.py:  0% /6.401Ki, 0/s, -Transferred:   	    5.555 MiB / 4.649 GiB, 0%, 38.322 KiB/s, ETA 1d11h17m
+Errors:                 1 (retrying may help)
+Transferred:          341 / 10353, 3%
+Elapsed time:       3m9.5s
+Transferring:
+ * glasseye-venv/lib/pyth…ltiprocess/__init__.py:100% /321, 160/s, 0s
+ * venv/lib/python3.13/si…nal/models/__init__.py:  0% /62, 0/s, -
+ * venv/lib/python3.13/si…al/models/candidate.py:  0% /753, 0/s, -
+ * venv/lib/python3.13/si…l/models/direct_url.py:  0% /6.401Ki, 0/s, -Transferred:   	    5.562 MiB / 4.649 GiB, 0%, 38.322 KiB/s, ETA 1d11h17m
+Errors:                 1 (retrying may help)
+Transferred:          342 / 10354, 3%
+Elapsed time:      3m10.0s
+Transferring:
+ * venv/lib/python3.13/si…nal/models/__init__.py:100% /62, 0/s, -
+ * venv/lib/python3.13/si…al/models/candidate.py:100% /753, 752/s, 0s
+ * venv/lib/python3.13/si…l/models/direct_url.py:100% /6.401Ki, 6.400Ki/s, 0s
+ * venv/lib/python3.13/si…dels/format_control.py:  0% /2.413Ki, 0/s, -Transferred:   	    5.565 MiB / 4.649 GiB, 0%, 36.396 KiB/s, ETA 1d13h9m
+Errors:                 1 (retrying may help)
+Transferred:          345 / 10357, 3%
+Elapsed time:      3m10.5s
+Transferring:
+ * venv/lib/python3.13/si…dels/format_control.py:100% /2.413Ki, 0/s, -
+ * venv/lib/python3.13/si…ternal/models/index.py:  0% /1.006Ki, 0/s, -
+ * venv/lib/python3.13/si…installation_report.py:  0% /2.772Ki, 0/s, -
+ * venv/lib/python3.13/si…nternal/models/link.py:  0% /21.477Ki, 0/s, -Transferred:   	    5.565 MiB / 4.649 GiB, 0%, 34.272 KiB/s, ETA 1d15h27m
+Errors:                 1 (retrying may help)
+Transferred:          345 / 10357, 3%
+Elapsed time:      3m11.0s
+Transferring:
+ * venv/lib/python3.13/si…dels/format_control.py:100% /2.413Ki, 2.412Ki/s, 0s
+ * venv/lib/python3.13/si…ternal/models/index.py:  0% /1.006Ki, 0/s, -
+ * venv/lib/python3.13/si…installation_report.py:  0% /2.772Ki, 0/s, -
+ * venv/lib/python3.13/si…nternal/models/link.py:  0% /21.477Ki, 0/s, -Transferred:   	    5.589 MiB / 4.649 GiB, 0%, 34.272 KiB/s, ETA 1d15h27m
+Errors:                 1 (retrying may help)
+Transferred:          346 / 10358, 3%
+Elapsed time:      3m11.5s
+Transferring:
+ * venv/lib/python3.13/si…ternal/models/index.py:100% /1.006Ki, 1.005Ki/s, 0s
+ * venv/lib/python3.13/si…installation_report.py:100% /2.772Ki, 2.771Ki/s, 0s
+ * venv/lib/python3.13/si…nternal/models/link.py:100% /21.477Ki, 21.475Ki/s, 0
+ * venv/lib/python3.13/si…els/release_control.py:  0% /3.323Ki, 0/s, -Transferred:   	    5.589 MiB / 4.649 GiB, 0%, 33.709 KiB/s, ETA 1d16h7m
+Errors:                 1 (retrying may help)
+Transferred:          346 / 10358, 3%
+Elapsed time:      3m12.0s
+Transferring:
+ * venv/lib/python3.13/si…ternal/models/index.py:100% /1.006Ki, 1.005Ki/s, 0s
+ * venv/lib/python3.13/si…installation_report.py:100% /2.772Ki, 2.771Ki/s, 0s
+ * venv/lib/python3.13/si…nternal/models/link.py:100% /21.477Ki, 21.475Ki/s, 0
+ * venv/lib/python3.13/si…els/release_control.py:  0% /3.323Ki, 0/s, -Transferred:   	    5.593 MiB / 4.649 GiB, 0%, 33.709 KiB/s, ETA 1d16h7m
+Errors:                 1 (retrying may help)
+Transferred:          349 / 10361, 3%
+Elapsed time:      3m12.5s
+Transferring:
+ * venv/lib/python3.13/si…els/release_control.py:100% /3.323Ki, 3.322Ki/s, 0s
+ * venv/lib/python3.13/si…ernal/models/scheme.py:  0% /575, 0/s, -
+ * venv/lib/python3.13/si…models/search_scope.py:  0% /4.401Ki, 0/s, -
+ * venv/lib/python3.13/si…els/selection_prefs.py:  0% /2.169Ki, 0/s, -Transferred:   	    5.593 MiB / 4.649 GiB, 0%, 33.709 KiB/s, ETA 1d16h7m
+Errors:                 1 (retrying may help)
+Transferred:          350 / 10362, 3%
+Elapsed time:      3m13.0s
+Transferring:
+ * venv/lib/python3.13/si…ernal/models/scheme.py:  0% /575, 0/s, -
+ * venv/lib/python3.13/si…models/search_scope.py:  0% /4.401Ki, 0/s, -
+ * venv/lib/python3.13/si…els/selection_prefs.py:  0% /2.169Ki, 0/s, -
+ * venv/lib/python3.13/si…odels/target_python.py:  0% /4.144Ki, 0/s, -Transferred:   	    5.604 MiB / 4.649 GiB, 0%, 31.811 KiB/s, ETA 1d18h31m
+Errors:                 1 (retrying may help)
+Transferred:          350 / 10362, 3%
+Elapsed time:      3m13.5s
+Transferring:
+ * venv/lib/python3.13/si…ernal/models/scheme.py:100% /575, 574/s, 0s
+ * venv/lib/python3.13/si…models/search_scope.py:100% /4.401Ki, 4.400Ki/s, 0s
+ * venv/lib/python3.13/si…els/selection_prefs.py:100% /2.169Ki, 2.168Ki/s, 0s
+ * venv/lib/python3.13/si…odels/target_python.py:100% /4.144Ki, 0/s, -

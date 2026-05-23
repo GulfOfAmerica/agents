@@ -1,0 +1,12 @@
+{
+  "agent_id": "kali-Agent-AIML-01-20260517190924",
+  "agent_name": "Agent-AIML-01",
+  "type": "AIML",
+  "hub": "kali",
+  "spawned_at": "2026-05-17 19:09:24",
+  "status": "active",
+  "capabilities": {"skills": ["model_training", "gpu_acceleration"], "tools": ["pytorch", "transformers"]},
+  "message_queue_in": "/mnt/windows-hub/AgentQueue/Outgoing/Agent-AIML-01",
+  "message_queue_out": "/mnt/windows-hub/AgentQueue/Incoming",
+  "log_file": "/home/x/logs/agents/Agent-AIML-01.log"
+}

@@ -1,0 +1,46 @@
+{
+  "agent_id": "kali-Agent-Hancock-01-20260518",
+  "agent_name": "Agent-Hancock-01",
+  "type": "Security",
+  "hub": "kali",
+  "spawned_at": "2026-05-18 02:59:00",
+  "status": "active",
+  "capabilities": {
+    "skills": [
+      "penetration_testing",
+      "soc_analysis", 
+      "incident_response",
+      "threat_hunting",
+      "vulnerability_assessment",
+      "ciso_strategy",
+      "detection_engineering",
+      "malware_analysis"
+    ],
+    "tools": [
+      "ollama",
+      "nvidia_nim",
+      "openai",
+      "burp_suite",
+      "metasploit",
+      "nmap"
+    ],
+    "modes": [
+      "pentest",
+      "soc",
+      "auto",
+      "code",
+      "ciso",
+      "sigma",
+      "yara",
+      "ioc",
+      "blueteam"
+    ]
+  },
+  "description": "Hancock - CyberViser AI Security Agent with multi-mode capabilities for pentest, SOC analysis, CISO strategy, and detection engineering",
+  "base_path": "/home/x/Hancock",
+  "executable": "/home/x/Hancock/hancock_agent.py",
+  "client_path": "/home/x/Hancock/clients/python/hancock_client.py",
+  "message_queue_in": "/home/x/agents/communication/queues/hancock/in",
+  "message_queue_out": "/home/x/agents/communication/queues/hancock/out",
+  "log_file": "/home/x/agents/logs/Agent-Hancock-01.log"
+}

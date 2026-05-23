@@ -1,0 +1,8 @@
+[2026-05-18 03:47:02] 🔗 Mounting OneDrive at /mnt/onedrive...
+[2026-05-18 03:47:08] ✅ OneDrive mounted successfully
+[2026-05-18 03:47:08] Access at: /mnt/onedrive
+total 1129
+drwxr-xr-x  1 x    x          0 May 18 03:47 .
+drwxr-xr-x 18 root root    4096 May 18 03:40 ..
+drwxr-xr-x  1 x    x          0 May 18 03:46 Documents
+-rw-r--r--  1 x    x    1151898 May 18 03:46 Getting started with OneDrive.pdf
