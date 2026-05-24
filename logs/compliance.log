@@ -1,0 +1,48 @@
+2026-05-24 02:26:02,754 - ComplianceEnforcer - INFO - ✓ Real-time monitor started
+2026-05-24 02:26:02,754 - ComplianceEnforcer - INFO - ✓ Enhanced Compliance Enforcer initialized
+2026-05-24 02:36:51,041 - ComplianceEnforcer - INFO - ✓ Real-time monitor started
+2026-05-24 02:36:51,041 - ComplianceEnforcer - INFO - ✓ Enhanced Compliance Enforcer initialized
+2026-05-24 03:19:06,320 - ComplianceEnforcer - INFO - ✓ Real-time monitor started
+2026-05-24 03:19:06,320 - ComplianceEnforcer - INFO - ✓ Enhanced Compliance Enforcer initialized
+2026-05-24 03:19:06,321 - ComplianceEnforcer - INFO - Verifying safe harbor for: Passive reconnaissance on https://copilot.github.com
+2026-05-24 03:19:06,321 - ComplianceEnforcer - INFO - ✓ Safe harbor verification passed for: passive_reconnaissance
+2026-05-24 03:19:06,321 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com
+2026-05-24 03:19:06,321 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com
+2026-05-24 03:19:06,323 - ComplianceEnforcer - INFO - Audit log entry: approved=True, reason='All compliance checks passed'
+2026-05-24 03:19:06,883 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/v1/
+2026-05-24 03:19:06,883 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/v1/
+2026-05-24 03:19:06,890 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/graphql
+2026-05-24 03:19:06,890 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/graphql
+2026-05-24 03:19:06,894 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/
+2026-05-24 03:19:06,894 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/
+2026-05-24 03:19:06,898 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/rest/
+2026-05-24 03:19:06,898 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/rest/
+2026-05-24 03:19:06,902 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/users
+2026-05-24 03:19:06,902 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/users
+2026-05-24 03:19:06,906 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/auth
+2026-05-24 03:19:06,906 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/auth
+2026-05-24 03:19:06,910 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/session
+2026-05-24 03:19:06,910 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/session
+2026-05-24 03:19:09,074 - ComplianceEnforcer - INFO - ✓ Real-time monitor started
+2026-05-24 03:19:09,075 - ComplianceEnforcer - INFO - ✓ Enhanced Compliance Enforcer initialized
+2026-05-24 03:20:01,775 - ComplianceEnforcer - INFO - ✓ Real-time monitor started
+2026-05-24 03:20:01,775 - ComplianceEnforcer - INFO - ✓ Enhanced Compliance Enforcer initialized
+2026-05-24 03:20:01,776 - ComplianceEnforcer - INFO - Verifying safe harbor for: Passive reconnaissance on https://copilot.github.com
+2026-05-24 03:20:01,776 - ComplianceEnforcer - INFO - ✓ Safe harbor verification passed for: passive_reconnaissance
+2026-05-24 03:20:01,776 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com
+2026-05-24 03:20:01,776 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com
+2026-05-24 03:20:01,778 - ComplianceEnforcer - INFO - Audit log entry: approved=True, reason='All compliance checks passed'
+2026-05-24 03:20:02,277 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/v1/
+2026-05-24 03:20:02,277 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/v1/
+2026-05-24 03:20:02,282 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/graphql
+2026-05-24 03:20:02,282 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/graphql
+2026-05-24 03:20:02,286 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/
+2026-05-24 03:20:02,286 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/
+2026-05-24 03:20:02,289 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/rest/
+2026-05-24 03:20:02,289 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/rest/
+2026-05-24 03:20:02,293 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/users
+2026-05-24 03:20:02,293 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/users
+2026-05-24 03:20:02,297 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/auth
+2026-05-24 03:20:02,297 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/auth
+2026-05-24 03:20:02,301 - ComplianceEnforcer - INFO - Checking scope for target: https://copilot.github.com/api/session
+2026-05-24 03:20:02,301 - ComplianceEnforcer - INFO - ✓ Target in scope (subdomain match): https://copilot.github.com/api/session

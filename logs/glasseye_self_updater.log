@@ -1,0 +1,7 @@
+2026-05-24 02:25:46,738 - SelfUpdater - INFO - Checking for updates from all sources...
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: NVD CVE Feed
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: GitHub Security Advisories
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: HackerOne Disclosed Reports
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: PortSwigger Research
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: arXiv Security Papers
+2026-05-24 02:25:46,739 - SelfUpdater - INFO - Updates available from: MITRE CVE Database

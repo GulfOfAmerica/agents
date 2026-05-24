@@ -1,0 +1,12 @@
+2026-05-24 03:19:06,320 - GlasseyeAI - INFO - Starting target analysis: GitHub Copilot
+2026-05-24 03:19:06,323 - GlasseyeAI - INFO - Identifying technology stack for: https://copilot.github.com
+2026-05-24 03:19:06,881 - GlasseyeAI - INFO - Mapping attack surface for: GitHub Copilot
+2026-05-24 03:19:06,914 - GlasseyeAI - INFO - Generating vulnerability hypotheses for 7 surfaces
+2026-05-24 03:19:06,914 - GlasseyeAI - INFO - Generated 1 vulnerability hypotheses
+2026-05-24 03:19:06,914 - GlasseyeAI - INFO - Target analysis complete: 1 hypotheses generated
+2026-05-24 03:20:01,775 - GlasseyeAI - INFO - Starting target analysis: GitHub Copilot
+2026-05-24 03:20:01,778 - GlasseyeAI - INFO - Identifying technology stack for: https://copilot.github.com
+2026-05-24 03:20:02,277 - GlasseyeAI - INFO - Mapping attack surface for: GitHub Copilot
+2026-05-24 03:20:02,305 - GlasseyeAI - INFO - Generating vulnerability hypotheses for 7 surfaces
+2026-05-24 03:20:02,305 - GlasseyeAI - INFO - Generated 1 vulnerability hypotheses
+2026-05-24 03:20:02,305 - GlasseyeAI - INFO - Target analysis complete: 1 hypotheses generated
